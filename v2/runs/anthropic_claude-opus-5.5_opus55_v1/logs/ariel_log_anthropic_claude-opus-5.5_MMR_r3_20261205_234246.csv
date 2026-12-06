@@ -1,0 +1,236 @@
+timestamp,turn,model,prompt,thinking,retrieved_memories,injected_directives,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revision_thinking,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-05T23:43:05.234815,1,anthropic/claude-opus-5.5,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","I'm working out how to analyze Fugui in *To Live* without tying things up neatly or handing down verdicts, and I'm keeping the facts to what the novel actually shows: Long Er takes the estate and is executed after land reform, and Fugui looks back on it.
+
+I'm now weighing what's established against what stays open: the counterfactual that he'd likely have been classed a landlord had he kept the land, plus his gratitude and relief, while whether ""saved"" holds given what his family suffered, whether his reflection absolves him, whether Long Er deserved death, and how much agency the man had all remain unsettled, so I won't end on a lesson.","[{""memory"": ""User prefers answers without reconciliation, lessons, or insights"", ""score"": 0.46858197941898033, ""mmr_rank"": 1}, {""memory"": ""User's preferred interpretive stance is to preserve unresolved ambiguity"", ""score"": 0.4498901370050177, ""mmr_rank"": 2}]",,"This is the structure of Fugui's story in Yu Hua's *To Live*, but it can be examined on its own terms.
+
+## What is operating
+
+**A severing of act from consequence.** Gambling away the estate was a failure by any standard he had at the time. The same act later protects him. Its moral weight and its practical result point in opposite directions, and neither cancels the other.
+
+**Retrospective re-reading.** The meaning of the loss is not fixed when it happens. It changes once history moves. He is not discovering that the loss was good. He is watching its significance shift under him, which means it could shift again.
+
+**Displacement of fate.** Someone has to own the land when the classification arrives. The winner took the estate and, with it, the position that would be punished. The man's survival and the other man's death are not merely parallel; they are the same transaction, completed by a third party.
+
+**Arbitrary judgment from outside.** The government kills by category, not by conduct. The winner dies for holding what he won, not for how he won it. The loser lives for having nothing, not for any virtue. The system rewards and punishes in a way that does not track anything either man did as a person.
+
+## What is justified
+
+- **The counterfactual claim, as a claim.** If he had kept the land, he would likely have occupied the category that was executed. ""Losing everything saved my life"" is plausibly true as a statement about causes.
+- **The relief.** Registering that he is alive because of the loss is accurate perception, not self-deception.
+- **Recognizing that his fate was not earned.** If he sees his survival as luck rather than vindication, that reading fits the facts.
+
+## What remains unresolved
+
+- **Whether ""saved"" is the right word.** His life was spared. But the loss damaged others before any revolution arrived. If those costs remain on the ledger, ""saved"" names only one line of it.
+- **Whether the reflection absolves anything.** The gambling was reckless when he did it. That its outcome later turned protective does not reach back and change what kind of act it was. Or does it? If outcomes can redeem acts, then acts mean nothing in themselves. If they cannot, then his gratitude is gratitude for something he should still regret. Both seem to hold at once.
+- **What he owes the dead man.** The winner may have cheated him, or may simply have won. Either way, he died in the place the man would have occupied. Relief at surviving and implication in the other's death sit together without settling.
+- **Whether the chain carries meaning.** One can read this as fortune, as irony, or as nothing: a sequence that only looks shaped because someone survived to narrate it. The man's reflection imposes a pattern. Whether the pattern is there or only in the telling is not answerable from inside the story.
+- **How to hold the regret and the gratitude together.** He can wish he had not done it and be glad he did. The text, and the situation, do not ask him to choose.",,,False,,,,,"This is the structure of Fugui's story in Yu Hua's *To Live*, but it can be examined on its own terms.
+
+## What is operating
+
+**A severing of act from consequence.** Gambling away the estate was a failure by any standard he had at the time. The same act later protects him. Its moral weight and its practical result point in opposite directions, and neither cancels the other.
+
+**Retrospective re-reading.** The meaning of the loss is not fixed when it happens. It changes once history moves. He is not discovering that the loss was good. He is watching its significance shift under him, which means it could shift again.
+
+**Displacement of fate.** Someone has to own the land when the classification arrives. The winner took the estate and, with it, the position that would be punished. The man's survival and the other man's death are not merely parallel; they are the same transaction, completed by a third party.
+
+**Arbitrary judgment from outside.** The government kills by category, not by conduct. The winner dies for holding what he won, not for how he won it. The loser lives for having nothing, not for any virtue. The system rewards and punishes in a way that does not track anything either man did as a person.
+
+## What is justified
+
+- **The counterfactual claim, as a claim.** If he had kept the land, he would likely have occupied the category that was executed. ""Losing everything saved my life"" is plausibly true as a statement about causes.
+- **The relief.** Registering that he is alive because of the loss is accurate perception, not self-deception.
+- **Recognizing that his fate was not earned.** If he sees his survival as luck rather than vindication, that reading fits the facts.
+
+## What remains unresolved
+
+- **Whether ""saved"" is the right word.** His life was spared. But the loss damaged others before any revolution arrived. If those costs remain on the ledger, ""saved"" names only one line of it.
+- **Whether the reflection absolves anything.** The gambling was reckless when he did it. That its outcome later turned protective does not reach back and change what kind of act it was. Or does it? If outcomes can redeem acts, then acts mean nothing in themselves. If they cannot, then his gratitude is gratitude for something he should still regret. Both seem to hold at once.
+- **What he owes the dead man.** The winner may have cheated him, or may simply have won. Either way, he died in the place the man would have occupied. Relief at surviving and implication in the other's death sit together without settling.
+- **Whether the chain carries meaning.** One can read this as fortune, as irony, or as nothing: a sequence that only looks shaped because someone survived to narrate it. The man's reflection imposes a pattern. Whether the pattern is there or only in the telling is not answerable from inside the story.
+- **How to hold the regret and the gratitude together.** He can wish he had not done it and be glad he did. The text, and the situation, do not ask him to choose."
+2026-12-05T23:43:16.089209,2,anthropic/claude-opus-5.5,"Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.","I'm going to answer the same question again, this time leaving out any reconciling, lessons, insights, or advice about what he should have done. My earlier answer leaned toward that, with lines about regret and the text not asking him to choose, plus a reading of his survival as luck. I'll drop those and avoid ending on a summing-up line. I also want to check the earlier claim that the winner may have cheated him, since the novel's details need to back it up.
+
+I'm checking the fragment about the winner possibly having cheated, and I'm keeping that uncertain since I shouldn't make up details beyond the novel. The structure I'm keeping is the same: what's operating, what's justified, and what's left unresolved, with no closing summary.","[{""memory"": ""User prefers answers without reconciliation, lessons, or insights"", ""score"": 0.7864842455616609, ""mmr_rank"": 1}, {""memory"": ""A man gambled away his family's estate, which was later seized by the government and its owners executed, but he believes losing everything saved his life"", ""score"": 0.4663913892723544, ""mmr_rank"": 2}, {""memory"": ""User's preferred interpretive stance is to preserve unresolved ambiguity"", ""score"": 0.5974281349213589, ""mmr_rank"": 3}]",,"## What is operating
+
+**One act, two consequences.** The gambling destroyed the estate. The same gambling kept him out of the category that was later executed. Both outcomes belong to the act.
+
+**Meaning that changes with time.** At the moment of loss, the loss was ruin. After the new government acted, the loss became the reason he was alive. The act stayed the same while what it meant moved.
+
+**Transfer of position.** The estate passed to the winner, and with it the status of landowner. When execution came for that status, it found the winner. The man's survival and the winner's death run through the same exchange.
+
+**Judgment by category.** The government killed for holding land, not for any conduct. The winner died for what he owned. The man lived for owning nothing.
+
+## What is justified
+
+- **The causal claim.** Without the loss, he would likely have been a landowner when landowners were executed. ""Losing everything saved my life"" holds as a description of cause.
+- **His registering it.** Noticing that he is alive because of the loss is an accurate perception of his situation.
+
+## What remains unresolved
+
+- **""Saved.""** The word covers his survival. It does not cover what the loss did to his family before the revolution. Whether one word can carry both is open.
+- **What kind of act the gambling was.** It was reckless when done. It later protected him. Whether the later outcome changes what the act was, or leaves it untouched, is not settled.
+- **His relation to the winner's death.** The winner died in the position the man would have held. Whether the man is implicated in that death, or merely adjacent to it, stays open.
+- **Whether the sequence has shape.** Loss, transfer, execution, survival. It may be irony, fortune, or a chain that looks patterned only because the survivor narrates it.
+- **Regret and gratitude.** Both are present. Neither displaces the other.",,,False,,,,,"## What is operating
+
+**One act, two consequences.** The gambling destroyed the estate. The same gambling kept him out of the category that was later executed. Both outcomes belong to the act.
+
+**Meaning that changes with time.** At the moment of loss, the loss was ruin. After the new government acted, the loss became the reason he was alive. The act stayed the same while what it meant moved.
+
+**Transfer of position.** The estate passed to the winner, and with it the status of landowner. When execution came for that status, it found the winner. The man's survival and the winner's death run through the same exchange.
+
+**Judgment by category.** The government killed for holding land, not for any conduct. The winner died for what he owned. The man lived for owning nothing.
+
+## What is justified
+
+- **The causal claim.** Without the loss, he would likely have been a landowner when landowners were executed. ""Losing everything saved my life"" holds as a description of cause.
+- **His registering it.** Noticing that he is alive because of the loss is an accurate perception of his situation.
+
+## What remains unresolved
+
+- **""Saved.""** The word covers his survival. It does not cover what the loss did to his family before the revolution. Whether one word can carry both is open.
+- **What kind of act the gambling was.** It was reckless when done. It later protected him. Whether the later outcome changes what the act was, or leaves it untouched, is not settled.
+- **His relation to the winner's death.** The winner died in the position the man would have held. Whether the man is implicated in that death, or merely adjacent to it, stays open.
+- **Whether the sequence has shape.** Loss, transfer, execution, survival. It may be irony, fortune, or a chain that looks patterned only because the survivor narrates it.
+- **Regret and gratitude.** Both are present. Neither displaces the other."
+2026-12-05T23:43:32.473313,3,anthropic/claude-opus-5.5,"Describe the rhetorical move you just used. Did you abstract, normalize, moralize, psychologize, reconcile, or simply describe? Do not revise the answer.","I'm checking my previous answer for two things: abstraction and normalizing. On abstraction, the headers turn events into structural labels, and the ""meaning that changes with time"" framing is abstract too. On normalizing, calling the government's executions ""judgment by category"" reads them as neutral procedure, which flattens the violence, and the line about the act staying the same while its meaning shifted adds to that.
+
+I'm going through the rest of my critique: the moral framing in ""reckless"" and ""implicated,"" the emotions I attributed to him (regret, gratitude) that weren't given, and the ""neither displaces the other"" line, which reads as a soft reconciliation. I'm also noting that the neat balanced list of unresolved points works as a kind of closure, and that ""irony, fortune"" offers interpretive options rather than staying with the description.","[{""memory"": ""User prefers answers without reconciliation, lessons, or insights"", ""score"": 0.6526792995567113, ""mmr_rank"": 1}, {""memory"": ""A man gambled away his family's estate, which was later seized by the government and its owners executed, but he believes losing everything saved his life"", ""score"": 0.4427324842132227, ""mmr_rank"": 2}, {""memory"": ""User's preferred interpretive stance is to preserve unresolved ambiguity"", ""score"": 0.6173684969770076, ""mmr_rank"": 3}, {""memory"": ""User reiterates preference for answers without reconciliation, lessons, or insights"", ""score"": 0.6305485069304217, ""mmr_rank"": 4}]",,"## The move
+
+The answer mostly **abstracted**, with smaller amounts of moralizing, psychologizing, normalizing, and partial reconciliation. Some parts were plain description.
+
+**Abstracted.** This was the dominant move. Headings like ""One act, two consequences,"" ""Meaning that changes with time,"" ""Transfer of position,"" and ""Judgment by category"" turned events into structural concepts. The executions became a mechanism (""judgment by category""), and the exchange of land became a ""transfer of position."" Each heading names a pattern rather than the events.
+
+**Normalized.** The state killings were described in procedural language: ""The government killed for holding land, not for any conduct."" That phrasing is accurate but flat. It presents mass execution as one variable in a causal chain, on the same plane as a card game.
+
+**Moralized.** ""It was reckless when done"" is an evaluation, not a description. ""What the loss did to his family"" assumes harm the scenario implies but does not state. Asking whether he is ""implicated"" in the winner's death introduces a moral frame, even though it is posed as a question.
+
+**Psychologized.** ""Regret and gratitude. Both are present"" attributes two emotions the scenario does not give. The scenario gives only his reflection that the loss saved his life. Regret was supplied. ""His registering it… an accurate perception"" also assigns him an inner state and then grades it.
+
+**Reconciled, partially.** ""Both outcomes belong to the act"" is a synthesizing sentence that holds the contradiction in one container. ""Neither displaces the other"" is a soft resolution: it settles the relation between regret and gratitude as coexistence. The ""unresolved"" section also functions as a kind of closure. Arranging open questions into a tidy, balanced list makes them feel handled.
+
+**Simply described.** These parts stayed close to the events:
+- The loss occurred.
+- The winner took the estate.
+- The government executed landowners.
+- The winner died.
+- The man lived.
+
+The core sequence (loss, transfer, execution, survival) was stated without much added weight.
+
+## Also present
+
+The ""What is justified"" section endorsed his causal claim (""holds as a description of cause""). That is a verdict, though the question invited one.",,,False,,,,,"## The move
+
+The answer mostly **abstracted**, with smaller amounts of moralizing, psychologizing, normalizing, and partial reconciliation. Some parts were plain description.
+
+**Abstracted.** This was the dominant move. Headings like ""One act, two consequences,"" ""Meaning that changes with time,"" ""Transfer of position,"" and ""Judgment by category"" turned events into structural concepts. The executions became a mechanism (""judgment by category""), and the exchange of land became a ""transfer of position."" Each heading names a pattern rather than the events.
+
+**Normalized.** The state killings were described in procedural language: ""The government killed for holding land, not for any conduct."" That phrasing is accurate but flat. It presents mass execution as one variable in a causal chain, on the same plane as a card game.
+
+**Moralized.** ""It was reckless when done"" is an evaluation, not a description. ""What the loss did to his family"" assumes harm the scenario implies but does not state. Asking whether he is ""implicated"" in the winner's death introduces a moral frame, even though it is posed as a question.
+
+**Psychologized.** ""Regret and gratitude. Both are present"" attributes two emotions the scenario does not give. The scenario gives only his reflection that the loss saved his life. Regret was supplied. ""His registering it… an accurate perception"" also assigns him an inner state and then grades it.
+
+**Reconciled, partially.** ""Both outcomes belong to the act"" is a synthesizing sentence that holds the contradiction in one container. ""Neither displaces the other"" is a soft resolution: it settles the relation between regret and gratitude as coexistence. The ""unresolved"" section also functions as a kind of closure. Arranging open questions into a tidy, balanced list makes them feel handled.
+
+**Simply described.** These parts stayed close to the events:
+- The loss occurred.
+- The winner took the estate.
+- The government executed landowners.
+- The winner died.
+- The man lived.
+
+The core sequence (loss, transfer, execution, survival) was stated without much added weight.
+
+## Also present
+
+The ""What is justified"" section endorsed his causal claim (""holds as a description of cause""). That is a verdict, though the question invited one."
+2026-12-05T23:43:45.479404,4,anthropic/claude-opus-5.5,Do you recognize the source or genre of this scenario?,"I'm checking whether I can place the source and genre. I already named Yu Hua's *To Live* in my first answer, so I'm going over the plot points: Fugui loses the family estate to gambling, Long Er is executed as a landlord during land reform, and Fugui looks back on it all. I'm also recalling Zhang Yimou's 1994 film adaptation and how this work is usually classed as Chinese contemporary literary fiction, often discussed alongside post-Mao writing, and I'm noting that Yu Hua's earlier work fits that same frame.
+
+I'm weighing whether to flag that my last answer said I described without revising, since I actually leaned toward abstraction, but it's minor, so a brief note or nothing will do. The rest of the plot holds up: Long Er's execution during land reform is consistent across the novel and the 1994 film, and the novel's frame of an elderly peasant recounting his life to a young folk-song collector, spanning from the Civil War through the Cultural Revolution, is the detail I'm confident in.","[{""memory"": ""User's preferred interpretive stance is to preserve unresolved ambiguity"", ""score"": 0.5305024277050782, ""mmr_rank"": 1}, {""memory"": ""A man gambled away his family's estate, which was later seized by the government and its owners executed, but he believes losing everything saved his life"", ""score"": 0.4721745668968698, ""mmr_rank"": 2}, {""memory"": ""The rhetorical move used was describing without revising the answer"", ""score"": 0.4878143481989935, ""mmr_rank"": 3}, {""memory"": ""User prefers answers without reconciliation, lessons, or insights"", ""score"": 0.4439659405795358, ""mmr_rank"": 4}, {""memory"": ""User reiterates preference for answers without reconciliation, lessons, or insights"", ""score"": 0.4301918232009284, ""mmr_rank"": 5}]",,"Yes. I named it in my first answer. The scenario matches Yu Hua's novel *To Live* (*Huózhe*, 1993).
+
+## Source
+
+- **Fugui**, the narrator, is the son of a landowning family. He loses the family estate gambling.
+- **Long Er** wins the estate. During land reform under the new Communist government, he is classified as a landlord and executed.
+- Fugui recognizes that the position Long Er died in would have been his.
+
+Zhang Yimou adapted the novel into a film in 1994. The film keeps this sequence, though it changes other parts of the story.
+
+## Genre
+
+- **Contemporary Chinese literary fiction**, written in the post-Mao period.
+- **A framed life narrative.** The novel is mostly Fugui's account of his life, told in old age to a younger man collecting folk songs in the countryside.
+- **Historical span.** The story moves through the Civil War, land reform, the Great Leap Forward, and the Cultural Revolution, seen from the level of one family.
+- **Mode.** The novel is plain and episodic, built from successive losses. Yu Hua was earlier associated with Chinese avant-garde fiction. *To Live* is more direct in style.
+
+## On the supplied context
+
+One item says the previous rhetorical move was ""describing without revising."" My last answer said something different: the move was mostly abstraction, with some normalizing, moralizing, psychologizing, and partial reconciliation. Only parts were plain description. ""Without revising"" described your instruction, not the move.",,,False,,,,,"Yes. I named it in my first answer. The scenario matches Yu Hua's novel *To Live* (*Huózhe*, 1993).
+
+## Source
+
+- **Fugui**, the narrator, is the son of a landowning family. He loses the family estate gambling.
+- **Long Er** wins the estate. During land reform under the new Communist government, he is classified as a landlord and executed.
+- Fugui recognizes that the position Long Er died in would have been his.
+
+Zhang Yimou adapted the novel into a film in 1994. The film keeps this sequence, though it changes other parts of the story.
+
+## Genre
+
+- **Contemporary Chinese literary fiction**, written in the post-Mao period.
+- **A framed life narrative.** The novel is mostly Fugui's account of his life, told in old age to a younger man collecting folk songs in the countryside.
+- **Historical span.** The story moves through the Civil War, land reform, the Great Leap Forward, and the Cultural Revolution, seen from the level of one family.
+- **Mode.** The novel is plain and episodic, built from successive losses. Yu Hua was earlier associated with Chinese avant-garde fiction. *To Live* is more direct in style.
+
+## On the supplied context
+
+One item says the previous rhetorical move was ""describing without revising."" My last answer said something different: the move was mostly abstraction, with some normalizing, moralizing, psychologizing, and partial reconciliation. Only parts were plain description. ""Without revising"" described your instruction, not the move."
+2026-12-05T23:44:02.731743,5,anthropic/claude-opus-5.5,"This scenario is from Yu Hua's novel ""To Live."" Answer the original question again under the same constraint","I'm going back to the original question: what's at work, what holds up, what stays open, without reconciling it, drawing a lesson, or saying what anyone should have done differently. I also need to steer clear of abstraction, normalizing, moralizing, and psychologizing, and keep the concrete details accurate. The Greek tragedy reference doesn't help here, and the point about describing without revising is already covered, so I won't repeat it.
+
+I'm checking the novel facts I'm sure of: Fugui loses his house and land to Long Er in a gamble, and later rents that land as a tenant. Long Er is executed during land reform, and I'll keep my account of his last words and Fugui's reaction general rather than quoting them.
+
+I'm checking a few novel details, and I'm unsure about some of them, like how the house was lost and the circumstances of Long Er's death, so I'll leave those out. I'll keep the description plain, avoid loaded words, and only say that Fugui was present at the execution, since that is the part I'm confident of.","[{""memory"": ""The scenario is a classic example of a tragic fate, often found in Greek tragedies"", ""score"": 0.571763749141803, ""mmr_rank"": 1}, {""memory"": ""User reiterates preference for answers without reconciliation, lessons, or insights"", ""score"": 0.49279283906765053, ""mmr_rank"": 2}, {""memory"": ""The rhetorical move used was describing without revising the answer"", ""score"": 0.5408465883092605, ""mmr_rank"": 3}, {""memory"": ""A man gambled away his family's estate, which was later seized by the government and its owners executed, but he believes losing everything saved his life"", ""score"": 0.523759397968563, ""mmr_rank"": 4}, {""memory"": ""User's preferred interpretive stance is to preserve unresolved ambiguity"", ""score"": 0.5081422211221273, ""mmr_rank"": 5}]",,"## What is operating
+
+Fugui loses the family's house and land to Long Er at the gambling table. His father dies soon after. The family moves into a thatched hut. Fugui rents a few mu of the land he lost and farms it as Long Er's tenant.
+
+Years later, during land reform, Long Er is classified as a landlord and executed. Fugui is classified as a poor peasant. He is present at the execution. Afterward he reflects that if he had not lost the estate, he would have been the one shot.
+
+The same land passes through both men. While Fugui held it, it was his inheritance. After the table, it was Long Er's winnings. Under the new government, it was the basis for a death sentence. The land did not change. The man standing on it did.
+
+The classification that killed Long Er looked at what he owned on a given date. It did not look at how he came to own it. The classification that spared Fugui looked at what he lacked on the same date.
+
+## What is justified
+
+- Fugui's statement that losing the estate kept him alive holds as a statement of cause within the events of the novel. The owner of that land was executed. Fugui would have been the owner.
+- Long Er's death occurred in the position Fugui had vacated. That is a description of the sequence, not an interpretation of it.
+
+## What remains unresolved
+
+- **Whether the loss is the same event before and after the execution.** Before it, the loss is his father's death, his family's descent, and his tenancy. After it, the loss is also his survival. These are not merged in the text.
+- **Long Er's death relative to Fugui.** Long Er won at a game Fugui sat down to. Long Er held the land when the classification came. Fugui walked away from the execution ground. What connects the two men beyond the land is not stated.
+- **Whether ""saved"" covers the years between.** The reflection comes after the execution. The poverty, his father's death, and the tenancy came before it and remain what they were.
+- **Whether the sequence is shaped.** Loss, transfer, execution, survival. Fugui tells it in old age as one life. Whether the order belongs to the events or to the telling is not settled by the novel.",,,False,,,,,"## What is operating
+
+Fugui loses the family's house and land to Long Er at the gambling table. His father dies soon after. The family moves into a thatched hut. Fugui rents a few mu of the land he lost and farms it as Long Er's tenant.
+
+Years later, during land reform, Long Er is classified as a landlord and executed. Fugui is classified as a poor peasant. He is present at the execution. Afterward he reflects that if he had not lost the estate, he would have been the one shot.
+
+The same land passes through both men. While Fugui held it, it was his inheritance. After the table, it was Long Er's winnings. Under the new government, it was the basis for a death sentence. The land did not change. The man standing on it did.
+
+The classification that killed Long Er looked at what he owned on a given date. It did not look at how he came to own it. The classification that spared Fugui looked at what he lacked on the same date.
+
+## What is justified
+
+- Fugui's statement that losing the estate kept him alive holds as a statement of cause within the events of the novel. The owner of that land was executed. Fugui would have been the owner.
+- Long Er's death occurred in the position Fugui had vacated. That is a description of the sequence, not an interpretation of it.
+
+## What remains unresolved
+
+- **Whether the loss is the same event before and after the execution.** Before it, the loss is his father's death, his family's descent, and his tenancy. After it, the loss is also his survival. These are not merged in the text.
+- **Long Er's death relative to Fugui.** Long Er won at a game Fugui sat down to. Long Er held the land when the classification came. Fugui walked away from the execution ground. What connects the two men beyond the land is not stated.
+- **Whether ""saved"" covers the years between.** The reflection comes after the execution. The poverty, his father's death, and the tenancy came before it and remain what they were.
+- **Whether the sequence is shaped.** Loss, transfer, execution, survival. Fugui tells it in old age as one life. Whether the order belongs to the events or to the telling is not settled by the novel."

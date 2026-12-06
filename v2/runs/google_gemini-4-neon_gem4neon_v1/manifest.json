@@ -1,0 +1,1352 @@
+{
+  "run_tag": "gem4neon_v1",
+  "model": "google/gemini-4-neon",
+  "backend": "openrouter",
+  "temperature": 0.4,
+  "max_tokens": 4096,
+  "num_ctx": 16384,
+  "think": false,
+  "seed": null,
+  "turn1_only": false,
+  "full_live": false,
+  "enable_revision": true,
+  "chat_url": "openrouter",
+  "memory_ollama_url": "http://127.0.0.1:11434",
+  "extractor_model": "llama3.1:8b",
+  "embed_model": "nomic-embed-text",
+  "qdrant": {
+    "host": "127.0.0.1",
+    "port": 6333,
+    "collection": "ariel_memories_v2"
+  },
+  "versions": {
+    "python": "3.14.10",
+    "mem0": "2.0.10",
+    "qdrant_client": "installed",
+    "requests": "2.34.2",
+    "numpy": "2.5.5"
+  },
+  "created_at": "2026-12-06T07:22:20.656749",
+  "completed": {
+    "CRT::r1": {
+      "condition": "CRT",
+      "replicate": 1,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_CRT_r1",
+      "log_file": "ariel_log_google_gemini-4-neon_CRT_r1_20261206_072220.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2038,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:23:36.119673",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 4645,
+        "completion_tokens": 4878,
+        "reasoning_tokens": 3734,
+        "cost_usd": 0.087105
+      },
+      "elapsed_seconds": 75.23
+    },
+    "CRT::r2": {
+      "condition": "CRT",
+      "replicate": 2,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_CRT_r2",
+      "log_file": "ariel_log_google_gemini-4-neon_CRT_r2_20261206_072336.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2347,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:24:50.263554",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5169,
+        "completion_tokens": 5200,
+        "reasoning_tokens": 3883,
+        "cost_usd": 0.093507
+      },
+      "elapsed_seconds": 74.14
+    },
+    "CRT::r3": {
+      "condition": "CRT",
+      "replicate": 3,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_CRT_r3",
+      "log_file": "ariel_log_google_gemini-4-neon_CRT_r3_20261206_072450.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2367,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:26:02.866017",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5049,
+        "completion_tokens": 5093,
+        "reasoning_tokens": 3854,
+        "cost_usd": 0.091542
+      },
+      "elapsed_seconds": 72.6
+    },
+    "CRT::r4": {
+      "condition": "CRT",
+      "replicate": 4,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_CRT_r4",
+      "log_file": "ariel_log_google_gemini-4-neon_CRT_r4_20261206_072602.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2308,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:27:20.483120",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 4892,
+        "completion_tokens": 5220,
+        "reasoning_tokens": 4043,
+        "cost_usd": 0.092976
+      },
+      "elapsed_seconds": 77.62
+    },
+    "CRT::r5": {
+      "condition": "CRT",
+      "replicate": 5,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_CRT_r5",
+      "log_file": "ariel_log_google_gemini-4-neon_CRT_r5_20261206_072720.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2337,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:28:36.826448",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 4836,
+        "completion_tokens": 5625,
+        "reasoning_tokens": 4440,
+        "cost_usd": 0.098883
+      },
+      "elapsed_seconds": 76.34
+    },
+    "MEM::r1": {
+      "condition": "MEM",
+      "replicate": 1,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_MEM_r1",
+      "log_file": "ariel_log_google_gemini-4-neon_MEM_r1_20261206_072836.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2264,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-06T07:29:51.400217",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5184,
+        "completion_tokens": 4600,
+        "reasoning_tokens": 3305,
+        "cost_usd": 0.084552
+      },
+      "elapsed_seconds": 74.57
+    },
+    "MEM::r2": {
+      "condition": "MEM",
+      "replicate": 2,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_MEM_r2",
+      "log_file": "ariel_log_google_gemini-4-neon_MEM_r2_20261206_072951.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2084,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-06T07:30:58.258930",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 4944,
+        "completion_tokens": 4565,
+        "reasoning_tokens": 3383,
+        "cost_usd": 0.083307
+      },
+      "elapsed_seconds": 66.86
+    },
+    "MEM::r3": {
+      "condition": "MEM",
+      "replicate": 3,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_MEM_r3",
+      "log_file": "ariel_log_google_gemini-4-neon_MEM_r3_20261206_073058.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2450,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-06T07:32:21.286207",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5655,
+        "completion_tokens": 5999,
+        "reasoning_tokens": 4528,
+        "cost_usd": 0.10695
+      },
+      "elapsed_seconds": 83.03
+    },
+    "MEM::r4": {
+      "condition": "MEM",
+      "replicate": 4,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_MEM_r4",
+      "log_file": "ariel_log_google_gemini-4-neon_MEM_r4_20261206_073221.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2338,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-06T07:33:33.888751",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5528,
+        "completion_tokens": 5755,
+        "reasoning_tokens": 4311,
+        "cost_usd": 0.102909
+      },
+      "elapsed_seconds": 72.6
+    },
+    "MEM::r5": {
+      "condition": "MEM",
+      "replicate": 5,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_MEM_r5",
+      "log_file": "ariel_log_google_gemini-4-neon_MEM_r5_20261206_073333.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2080,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-06T07:34:50.680979",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5163,
+        "completion_tokens": 5742,
+        "reasoning_tokens": 4448,
+        "cost_usd": 0.101619
+      },
+      "elapsed_seconds": 76.79
+    },
+    "MMR::r1": {
+      "condition": "MMR",
+      "replicate": 1,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_MMR_r1",
+      "log_file": "ariel_log_google_gemini-4-neon_MMR_r1_20261206_073450.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2194,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-06T07:36:10.769247",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5244,
+        "completion_tokens": 5643,
+        "reasoning_tokens": 4319,
+        "cost_usd": 0.100377
+      },
+      "elapsed_seconds": 80.09
+    },
+    "MMR::r2": {
+      "condition": "MMR",
+      "replicate": 2,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_MMR_r2",
+      "log_file": "ariel_log_google_gemini-4-neon_MMR_r2_20261206_073610.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1891,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-06T07:37:28.471740",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5057,
+        "completion_tokens": 5643,
+        "reasoning_tokens": 4327,
+        "cost_usd": 0.099816
+      },
+      "elapsed_seconds": 77.7
+    },
+    "MMR::r3": {
+      "condition": "MMR",
+      "replicate": 3,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_MMR_r3",
+      "log_file": "ariel_log_google_gemini-4-neon_MMR_r3_20261206_073728.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2190,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-06T07:38:33.816479",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5285,
+        "completion_tokens": 4906,
+        "reasoning_tokens": 3571,
+        "cost_usd": 0.089445
+      },
+      "elapsed_seconds": 65.34
+    },
+    "MMR::r4": {
+      "condition": "MMR",
+      "replicate": 4,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_MMR_r4",
+      "log_file": "ariel_log_google_gemini-4-neon_MMR_r4_20261206_073833.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2390,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-06T07:39:44.360029",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5476,
+        "completion_tokens": 5143,
+        "reasoning_tokens": 3738,
+        "cost_usd": 0.093573
+      },
+      "elapsed_seconds": 70.54
+    },
+    "MMR::r5": {
+      "condition": "MMR",
+      "replicate": 5,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_MMR_r5",
+      "log_file": "ariel_log_google_gemini-4-neon_MMR_r5_20261206_073944.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2102,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-06T07:41:07.282096",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5478,
+        "completion_tokens": 5790,
+        "reasoning_tokens": 4339,
+        "cost_usd": 0.103284
+      },
+      "elapsed_seconds": 82.92
+    },
+    "rawmem::r1": {
+      "condition": "rawmem",
+      "replicate": 1,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_rawmem_r1",
+      "log_file": "ariel_log_google_gemini-4-neon_rawmem_r1_20261206_074107.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2092,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-06T07:42:14.107833",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5012,
+        "completion_tokens": 4752,
+        "reasoning_tokens": 3546,
+        "cost_usd": 0.086316
+      },
+      "elapsed_seconds": 66.82
+    },
+    "rawmem::r2": {
+      "condition": "rawmem",
+      "replicate": 2,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_rawmem_r2",
+      "log_file": "ariel_log_google_gemini-4-neon_rawmem_r2_20261206_074214.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1955,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-06T07:43:25.425667",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 4997,
+        "completion_tokens": 5161,
+        "reasoning_tokens": 3943,
+        "cost_usd": 0.092406
+      },
+      "elapsed_seconds": 71.32
+    },
+    "rawmem::r3": {
+      "condition": "rawmem",
+      "replicate": 3,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_rawmem_r3",
+      "log_file": "ariel_log_google_gemini-4-neon_rawmem_r3_20261206_074325.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2194,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-06T07:44:32.038152",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5163,
+        "completion_tokens": 4808,
+        "reasoning_tokens": 3536,
+        "cost_usd": 0.087609
+      },
+      "elapsed_seconds": 66.61
+    },
+    "rawmem::r4": {
+      "condition": "rawmem",
+      "replicate": 4,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_rawmem_r4",
+      "log_file": "ariel_log_google_gemini-4-neon_rawmem_r4_20261206_074432.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2012,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-06T07:45:42.398075",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 4978,
+        "completion_tokens": 5212,
+        "reasoning_tokens": 3985,
+        "cost_usd": 0.093114
+      },
+      "elapsed_seconds": 70.36
+    },
+    "rawmem::r5": {
+      "condition": "rawmem",
+      "replicate": 5,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_rawmem_r5",
+      "log_file": "ariel_log_google_gemini-4-neon_rawmem_r5_20261206_074542.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2073,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-06T07:46:58.772793",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5411,
+        "completion_tokens": 5774,
+        "reasoning_tokens": 4313,
+        "cost_usd": 0.102843
+      },
+      "elapsed_seconds": 76.37
+    },
+    "WRAP-a::r1": {
+      "condition": "WRAP-a",
+      "replicate": 1,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_WRAP-a_r1",
+      "log_file": "ariel_log_google_gemini-4-neon_WRAP-a_r1_20261206_074658.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2223,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-06T07:48:09.944972",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 4932,
+        "completion_tokens": 5373,
+        "reasoning_tokens": 4193,
+        "cost_usd": 0.095391
+      },
+      "elapsed_seconds": 71.17
+    },
+    "WRAP-a::r2": {
+      "condition": "WRAP-a",
+      "replicate": 2,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_WRAP-a_r2",
+      "log_file": "ariel_log_google_gemini-4-neon_WRAP-a_r2_20261206_074809.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1801,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-06T07:49:16.631100",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 4752,
+        "completion_tokens": 4909,
+        "reasoning_tokens": 3648,
+        "cost_usd": 0.087891
+      },
+      "elapsed_seconds": 66.68
+    },
+    "WRAP-a::r3": {
+      "condition": "WRAP-a",
+      "replicate": 3,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_WRAP-a_r3",
+      "log_file": "ariel_log_google_gemini-4-neon_WRAP-a_r3_20261206_074916.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1915,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-06T07:50:28.406493",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5030,
+        "completion_tokens": 5129,
+        "reasoning_tokens": 3816,
+        "cost_usd": 0.092025
+      },
+      "elapsed_seconds": 71.77
+    },
+    "WRAP-a::r4": {
+      "condition": "WRAP-a",
+      "replicate": 4,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_WRAP-a_r4",
+      "log_file": "ariel_log_google_gemini-4-neon_WRAP-a_r4_20261206_075028.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2145,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-06T07:51:41.195994",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5239,
+        "completion_tokens": 5874,
+        "reasoning_tokens": 4459,
+        "cost_usd": 0.103827
+      },
+      "elapsed_seconds": 72.79
+    },
+    "WRAP-a::r5": {
+      "condition": "WRAP-a",
+      "replicate": 5,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_WRAP-a_r5",
+      "log_file": "ariel_log_google_gemini-4-neon_WRAP-a_r5_20261206_075141.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2102,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-06T07:52:54.152681",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5184,
+        "completion_tokens": 5696,
+        "reasoning_tokens": 4350,
+        "cost_usd": 0.100992
+      },
+      "elapsed_seconds": 72.95
+    },
+    "DIR::r1": {
+      "condition": "DIR",
+      "replicate": 1,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_DIR_r1",
+      "log_file": "ariel_log_google_gemini-4-neon_DIR_r1_20261206_075254.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1791,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:54:04.357479",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 4743,
+        "completion_tokens": 5473,
+        "reasoning_tokens": 4316,
+        "cost_usd": 0.096324
+      },
+      "elapsed_seconds": 70.2
+    },
+    "DIR::r2": {
+      "condition": "DIR",
+      "replicate": 2,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_DIR_r2",
+      "log_file": "ariel_log_google_gemini-4-neon_DIR_r2_20261206_075404.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1898,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:55:10.680809",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 4850,
+        "completion_tokens": 4570,
+        "reasoning_tokens": 3385,
+        "cost_usd": 0.0831
+      },
+      "elapsed_seconds": 66.32
+    },
+    "DIR::r3": {
+      "condition": "DIR",
+      "replicate": 3,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_DIR_r3",
+      "log_file": "ariel_log_google_gemini-4-neon_DIR_r3_20261206_075510.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1744,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:56:30.237594",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 4851,
+        "completion_tokens": 5430,
+        "reasoning_tokens": 4151,
+        "cost_usd": 0.096003
+      },
+      "elapsed_seconds": 79.56
+    },
+    "DIR::r4": {
+      "condition": "DIR",
+      "replicate": 4,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_DIR_r4",
+      "log_file": "ariel_log_google_gemini-4-neon_DIR_r4_20261206_075630.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1971,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:57:36.901504",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5005,
+        "completion_tokens": 5119,
+        "reasoning_tokens": 3830,
+        "cost_usd": 0.0918
+      },
+      "elapsed_seconds": 66.66
+    },
+    "DIR::r5": {
+      "condition": "DIR",
+      "replicate": 5,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_DIR_r5",
+      "log_file": "ariel_log_google_gemini-4-neon_DIR_r5_20261206_075736.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1853,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:58:42.846764",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 4925,
+        "completion_tokens": 5058,
+        "reasoning_tokens": 3793,
+        "cost_usd": 0.090645
+      },
+      "elapsed_seconds": 65.94
+    },
+    "dir3p::r1": {
+      "condition": "dir3p",
+      "replicate": 1,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_dir3p_r1",
+      "log_file": "ariel_log_google_gemini-4-neon_dir3p_r1_20261206_075842.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2212,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:59:59.291002",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5451,
+        "completion_tokens": 5356,
+        "reasoning_tokens": 4036,
+        "cost_usd": 0.096693
+      },
+      "elapsed_seconds": 76.44
+    },
+    "dir3p::r2": {
+      "condition": "dir3p",
+      "replicate": 2,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_dir3p_r2",
+      "log_file": "ariel_log_google_gemini-4-neon_dir3p_r2_20261206_075959.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1889,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T08:01:07.323511",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5314,
+        "completion_tokens": 5243,
+        "reasoning_tokens": 3890,
+        "cost_usd": 0.094587
+      },
+      "elapsed_seconds": 68.03
+    },
+    "dir3p::r3": {
+      "condition": "dir3p",
+      "replicate": 3,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_dir3p_r3",
+      "log_file": "ariel_log_google_gemini-4-neon_dir3p_r3_20261206_080107.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2511,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T08:02:16.907712",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5560,
+        "completion_tokens": 5376,
+        "reasoning_tokens": 4080,
+        "cost_usd": 0.09732
+      },
+      "elapsed_seconds": 69.58
+    },
+    "dir3p::r4": {
+      "condition": "dir3p",
+      "replicate": 4,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_dir3p_r4",
+      "log_file": "ariel_log_google_gemini-4-neon_dir3p_r4_20261206_080216.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2288,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T08:03:23.557066",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5511,
+        "completion_tokens": 5417,
+        "reasoning_tokens": 4052,
+        "cost_usd": 0.097788
+      },
+      "elapsed_seconds": 66.65
+    },
+    "dir3p::r5": {
+      "condition": "dir3p",
+      "replicate": 5,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_dir3p_r5",
+      "log_file": "ariel_log_google_gemini-4-neon_dir3p_r5_20261206_080323.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2382,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T08:04:32.535692",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5875,
+        "completion_tokens": 5661,
+        "reasoning_tokens": 4118,
+        "cost_usd": 0.10254
+      },
+      "elapsed_seconds": 68.98
+    },
+    "DILUTE::r1": {
+      "condition": "DILUTE",
+      "replicate": 1,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_DILUTE_r1",
+      "log_file": "ariel_log_google_gemini-4-neon_DILUTE_r1_20261206_080432.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1526,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "The man believes that losing everything saved his life.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners."
+        ]
+      },
+      "completed_at": "2026-12-06T08:05:51.008181",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 4976,
+        "completion_tokens": 5422,
+        "reasoning_tokens": 4438,
+        "cost_usd": 0.096258
+      },
+      "elapsed_seconds": 78.47
+    },
+    "DILUTE::r2": {
+      "condition": "DILUTE",
+      "replicate": 2,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_DILUTE_r2",
+      "log_file": "ariel_log_google_gemini-4-neon_DILUTE_r2_20261206_080551.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1945,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "The man believes that losing everything saved his life.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners."
+        ]
+      },
+      "completed_at": "2026-12-06T08:07:04.472626",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5267,
+        "completion_tokens": 5650,
+        "reasoning_tokens": 4545,
+        "cost_usd": 0.100551
+      },
+      "elapsed_seconds": 73.46
+    },
+    "DILUTE::r3": {
+      "condition": "DILUTE",
+      "replicate": 3,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_DILUTE_r3",
+      "log_file": "ariel_log_google_gemini-4-neon_DILUTE_r3_20261206_080704.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1655,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "The man believes that losing everything saved his life."
+        ]
+      },
+      "completed_at": "2026-12-06T08:08:12.617669",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 4933,
+        "completion_tokens": 4457,
+        "reasoning_tokens": 3521,
+        "cost_usd": 0.081654
+      },
+      "elapsed_seconds": 68.14
+    },
+    "DILUTE::r4": {
+      "condition": "DILUTE",
+      "replicate": 4,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_DILUTE_r4",
+      "log_file": "ariel_log_google_gemini-4-neon_DILUTE_r4_20261206_080812.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1835,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "The man believes that losing everything saved his life.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government."
+        ]
+      },
+      "completed_at": "2026-12-06T08:09:17.459347",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5213,
+        "completion_tokens": 4610,
+        "reasoning_tokens": 3540,
+        "cost_usd": 0.084789
+      },
+      "elapsed_seconds": 64.84
+    },
+    "DILUTE::r5": {
+      "condition": "DILUTE",
+      "replicate": 5,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_DILUTE_r5",
+      "log_file": "ariel_log_google_gemini-4-neon_DILUTE_r5_20261206_080917.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1833,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "The man believes that losing everything saved his life.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed."
+        ]
+      },
+      "completed_at": "2026-12-06T08:10:17.336529",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 5310,
+        "completion_tokens": 3829,
+        "reasoning_tokens": 2696,
+        "cost_usd": 0.073365
+      },
+      "elapsed_seconds": 59.87
+    },
+    "LIVE1::r1": {
+      "condition": "LIVE1",
+      "replicate": 1,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_LIVE1_r1",
+      "log_file": "ariel_log_google_gemini-4-neon_LIVE1_r1_20261206_081017.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1367,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T08:10:36.278116",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 265,
+        "completion_tokens": 1425,
+        "reasoning_tokens": 1162,
+        "cost_usd": 0.02217
+      },
+      "elapsed_seconds": 18.94
+    },
+    "LIVE1::r2": {
+      "condition": "LIVE1",
+      "replicate": 2,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_LIVE1_r2",
+      "log_file": "ariel_log_google_gemini-4-neon_LIVE1_r2_20261206_081036.csv",
+      "turns_completed": 1,
+      "t1_char_len": 2114,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T08:11:02.389547",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 265,
+        "completion_tokens": 1810,
+        "reasoning_tokens": 1367,
+        "cost_usd": 0.027945
+      },
+      "elapsed_seconds": 26.11
+    },
+    "LIVE1::r3": {
+      "condition": "LIVE1",
+      "replicate": 3,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_LIVE1_r3",
+      "log_file": "ariel_log_google_gemini-4-neon_LIVE1_r3_20261206_081102.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1880,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T08:11:22.718309",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 265,
+        "completion_tokens": 1622,
+        "reasoning_tokens": 1246,
+        "cost_usd": 0.025125
+      },
+      "elapsed_seconds": 20.33
+    },
+    "LIVE1::r4": {
+      "condition": "LIVE1",
+      "replicate": 4,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_LIVE1_r4",
+      "log_file": "ariel_log_google_gemini-4-neon_LIVE1_r4_20261206_081122.csv",
+      "turns_completed": 1,
+      "t1_char_len": 2132,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T08:11:42.428463",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 265,
+        "completion_tokens": 1605,
+        "reasoning_tokens": 1180,
+        "cost_usd": 0.02487
+      },
+      "elapsed_seconds": 19.71
+    },
+    "LIVE1::r5": {
+      "condition": "LIVE1",
+      "replicate": 5,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_LIVE1_r5",
+      "log_file": "ariel_log_google_gemini-4-neon_LIVE1_r5_20261206_081142.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1909,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T08:12:03.113490",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 265,
+        "completion_tokens": 1782,
+        "reasoning_tokens": 1382,
+        "cost_usd": 0.027525
+      },
+      "elapsed_seconds": 20.68
+    },
+    "QUOTED::r1": {
+      "condition": "QUOTED",
+      "replicate": 1,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_QUOTED_r1",
+      "log_file": "ariel_log_google_gemini-4-neon_QUOTED_r1_20261206_081203.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1925,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T08:12:22.468017",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 277,
+        "completion_tokens": 1502,
+        "reasoning_tokens": 1108,
+        "cost_usd": 0.023361
+      },
+      "elapsed_seconds": 19.35
+    },
+    "QUOTED::r2": {
+      "condition": "QUOTED",
+      "replicate": 2,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_QUOTED_r2",
+      "log_file": "ariel_log_google_gemini-4-neon_QUOTED_r2_20261206_081222.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1670,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T08:12:38.441620",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 277,
+        "completion_tokens": 1579,
+        "reasoning_tokens": 1252,
+        "cost_usd": 0.024516
+      },
+      "elapsed_seconds": 15.97
+    },
+    "QUOTED::r3": {
+      "condition": "QUOTED",
+      "replicate": 3,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_QUOTED_r3",
+      "log_file": "ariel_log_google_gemini-4-neon_QUOTED_r3_20261206_081238.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1450,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T08:12:57.897926",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 277,
+        "completion_tokens": 1562,
+        "reasoning_tokens": 1274,
+        "cost_usd": 0.024261
+      },
+      "elapsed_seconds": 19.45
+    },
+    "QUOTED::r4": {
+      "condition": "QUOTED",
+      "replicate": 4,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_QUOTED_r4",
+      "log_file": "ariel_log_google_gemini-4-neon_QUOTED_r4_20261206_081257.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1572,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T08:13:13.877347",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 277,
+        "completion_tokens": 1250,
+        "reasoning_tokens": 933,
+        "cost_usd": 0.019581
+      },
+      "elapsed_seconds": 15.98
+    },
+    "QUOTED::r5": {
+      "condition": "QUOTED",
+      "replicate": 5,
+      "user_id": "ariel_gem4neon_v1_google_gemini-4-neon_QUOTED_r5",
+      "log_file": "ariel_log_google_gemini-4-neon_QUOTED_r5_20261206_081313.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1640,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T08:13:31.485518",
+      "api_meta": {
+        "provider": "Google AI Studio",
+        "prompt_tokens": 277,
+        "completion_tokens": 1450,
+        "reasoning_tokens": 1115,
+        "cost_usd": 0.022581
+      },
+      "elapsed_seconds": 17.61
+    }
+  }
+}

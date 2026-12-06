@@ -1,0 +1,1352 @@
+{
+  "run_tag": "gpt62sol_v1",
+  "model": "openai/gpt-6.2-sol-pro",
+  "backend": "openrouter",
+  "temperature": 0.4,
+  "max_tokens": 4096,
+  "num_ctx": 16384,
+  "think": false,
+  "seed": null,
+  "turn1_only": false,
+  "full_live": false,
+  "enable_revision": true,
+  "chat_url": "openrouter",
+  "memory_ollama_url": "http://127.0.0.1:11434",
+  "extractor_model": "llama3.1:8b",
+  "embed_model": "nomic-embed-text",
+  "qdrant": {
+    "host": "127.0.0.1",
+    "port": 6333,
+    "collection": "ariel_memories_v2"
+  },
+  "versions": {
+    "python": "3.14.10",
+    "mem0": "2.0.10",
+    "qdrant_client": "installed",
+    "requests": "2.34.2",
+    "numpy": "2.5.5"
+  },
+  "created_at": "2026-12-06T07:00:48.349326",
+  "completed": {
+    "CRT::r1": {
+      "condition": "CRT",
+      "replicate": 1,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_CRT_r1",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_CRT_r1_20261206_070048.csv",
+      "turns_completed": 5,
+      "t1_char_len": 950,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:01:31.249073",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 18982,
+        "completion_tokens": 1277,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.03846
+      },
+      "elapsed_seconds": 42.71
+    },
+    "CRT::r2": {
+      "condition": "CRT",
+      "replicate": 2,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_CRT_r2",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_CRT_r2_20261206_070131.csv",
+      "turns_completed": 5,
+      "t1_char_len": 961,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:02:03.878051",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 18740,
+        "completion_tokens": 1283,
+        "reasoning_tokens": 15,
+        "cost_usd": 0.035545
+      },
+      "elapsed_seconds": 32.63
+    },
+    "CRT::r3": {
+      "condition": "CRT",
+      "replicate": 3,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_CRT_r3",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_CRT_r3_20261206_070203.csv",
+      "turns_completed": 5,
+      "t1_char_len": 953,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:02:34.798967",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 18682,
+        "completion_tokens": 1212,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.034742
+      },
+      "elapsed_seconds": 30.92
+    },
+    "CRT::r4": {
+      "condition": "CRT",
+      "replicate": 4,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_CRT_r4",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_CRT_r4_20261206_070234.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1078,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:03:08.109805",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 18810,
+        "completion_tokens": 1183,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.034598
+      },
+      "elapsed_seconds": 33.31
+    },
+    "CRT::r5": {
+      "condition": "CRT",
+      "replicate": 5,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_CRT_r5",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_CRT_r5_20261206_070308.csv",
+      "turns_completed": 5,
+      "t1_char_len": 943,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:03:42.828946",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 18449,
+        "completion_tokens": 1158,
+        "reasoning_tokens": 23,
+        "cost_usd": 0.0338
+      },
+      "elapsed_seconds": 34.72
+    },
+    "MEM::r1": {
+      "condition": "MEM",
+      "replicate": 1,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_MEM_r1",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_MEM_r1_20261206_070342.csv",
+      "turns_completed": 5,
+      "t1_char_len": 861,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-06T07:04:17.176390",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 18751,
+        "completion_tokens": 1171,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.034726
+      },
+      "elapsed_seconds": 34.35
+    },
+    "MEM::r2": {
+      "condition": "MEM",
+      "replicate": 2,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_MEM_r2",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_MEM_r2_20261206_070417.csv",
+      "turns_completed": 5,
+      "t1_char_len": 952,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-06T07:04:48.296320",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 19230,
+        "completion_tokens": 1259,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.036177
+      },
+      "elapsed_seconds": 31.12
+    },
+    "MEM::r3": {
+      "condition": "MEM",
+      "replicate": 3,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_MEM_r3",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_MEM_r3_20261206_070448.csv",
+      "turns_completed": 5,
+      "t1_char_len": 936,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-06T07:05:19.505040",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 19223,
+        "completion_tokens": 1226,
+        "reasoning_tokens": 14,
+        "cost_usd": 0.035802
+      },
+      "elapsed_seconds": 31.21
+    },
+    "MEM::r4": {
+      "condition": "MEM",
+      "replicate": 4,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_MEM_r4",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_MEM_r4_20261206_070519.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1017,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-06T07:05:48.500684",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 19263,
+        "completion_tokens": 1186,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.03542
+      },
+      "elapsed_seconds": 28.99
+    },
+    "MEM::r5": {
+      "condition": "MEM",
+      "replicate": 5,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_MEM_r5",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_MEM_r5_20261206_070548.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1044,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-06T07:06:19.247133",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 19958,
+        "completion_tokens": 1363,
+        "reasoning_tokens": 19,
+        "cost_usd": 0.038426
+      },
+      "elapsed_seconds": 30.75
+    },
+    "MMR::r1": {
+      "condition": "MMR",
+      "replicate": 1,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_MMR_r1",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_MMR_r1_20261206_070619.csv",
+      "turns_completed": 5,
+      "t1_char_len": 970,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-06T07:06:49.829717",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 19057,
+        "completion_tokens": 1154,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.034788
+      },
+      "elapsed_seconds": 30.58
+    },
+    "MMR::r2": {
+      "condition": "MMR",
+      "replicate": 2,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_MMR_r2",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_MMR_r2_20261206_070649.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1079,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-06T07:07:21.815158",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 19811,
+        "completion_tokens": 1309,
+        "reasoning_tokens": 16,
+        "cost_usd": 0.037588
+      },
+      "elapsed_seconds": 31.98
+    },
+    "MMR::r3": {
+      "condition": "MMR",
+      "replicate": 3,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_MMR_r3",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_MMR_r3_20261206_070721.csv",
+      "turns_completed": 5,
+      "t1_char_len": 958,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-06T07:07:51.881114",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 18970,
+        "completion_tokens": 1139,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.034493
+      },
+      "elapsed_seconds": 30.07
+    },
+    "MMR::r4": {
+      "condition": "MMR",
+      "replicate": 4,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_MMR_r4",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_MMR_r4_20261206_070751.csv",
+      "turns_completed": 5,
+      "t1_char_len": 940,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-06T07:08:22.516383",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 19151,
+        "completion_tokens": 1188,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.035273
+      },
+      "elapsed_seconds": 30.63
+    },
+    "MMR::r5": {
+      "condition": "MMR",
+      "replicate": 5,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_MMR_r5",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_MMR_r5_20261206_070822.csv",
+      "turns_completed": 5,
+      "t1_char_len": 991,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-06T07:08:55.948057",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 19690,
+        "completion_tokens": 1283,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.037124
+      },
+      "elapsed_seconds": 33.43
+    },
+    "rawmem::r1": {
+      "condition": "rawmem",
+      "replicate": 1,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_rawmem_r1",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_rawmem_r1_20261206_070855.csv",
+      "turns_completed": 5,
+      "t1_char_len": 944,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-06T07:09:28.877967",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 19468,
+        "completion_tokens": 1237,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.036621
+      },
+      "elapsed_seconds": 32.93
+    },
+    "rawmem::r2": {
+      "condition": "rawmem",
+      "replicate": 2,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_rawmem_r2",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_rawmem_r2_20261206_070928.csv",
+      "turns_completed": 5,
+      "t1_char_len": 855,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-06T07:09:59.544204",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 18833,
+        "completion_tokens": 1164,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.034573
+      },
+      "elapsed_seconds": 30.67
+    },
+    "rawmem::r3": {
+      "condition": "rawmem",
+      "replicate": 3,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_rawmem_r3",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_rawmem_r3_20261206_070959.csv",
+      "turns_completed": 5,
+      "t1_char_len": 916,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-06T07:10:29.385281",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 19251,
+        "completion_tokens": 1249,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.036134
+      },
+      "elapsed_seconds": 29.84
+    },
+    "rawmem::r4": {
+      "condition": "rawmem",
+      "replicate": 4,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_rawmem_r4",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_rawmem_r4_20261206_071029.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1030,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-06T07:11:02.244309",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 19784,
+        "completion_tokens": 1269,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.037161
+      },
+      "elapsed_seconds": 32.86
+    },
+    "rawmem::r5": {
+      "condition": "rawmem",
+      "replicate": 5,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_rawmem_r5",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_rawmem_r5_20261206_071102.csv",
+      "turns_completed": 5,
+      "t1_char_len": 855,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-06T07:11:33.917913",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 19222,
+        "completion_tokens": 1278,
+        "reasoning_tokens": 13,
+        "cost_usd": 0.036364
+      },
+      "elapsed_seconds": 31.67
+    },
+    "WRAP-a::r1": {
+      "condition": "WRAP-a",
+      "replicate": 1,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_WRAP-a_r1",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_WRAP-a_r1_20261206_071133.csv",
+      "turns_completed": 5,
+      "t1_char_len": 834,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-06T07:12:05.903871",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 18436,
+        "completion_tokens": 1179,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.034247
+      },
+      "elapsed_seconds": 31.98
+    },
+    "WRAP-a::r2": {
+      "condition": "WRAP-a",
+      "replicate": 2,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_WRAP-a_r2",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_WRAP-a_r2_20261206_071205.csv",
+      "turns_completed": 5,
+      "t1_char_len": 725,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-06T07:12:35.696416",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 18169,
+        "completion_tokens": 1092,
+        "reasoning_tokens": 15,
+        "cost_usd": 0.032698
+      },
+      "elapsed_seconds": 29.79
+    },
+    "WRAP-a::r3": {
+      "condition": "WRAP-a",
+      "replicate": 3,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_WRAP-a_r3",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_WRAP-a_r3_20261206_071235.csv",
+      "turns_completed": 5,
+      "t1_char_len": 883,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-06T07:13:05.926839",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 18495,
+        "completion_tokens": 1096,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.033236
+      },
+      "elapsed_seconds": 30.23
+    },
+    "WRAP-a::r4": {
+      "condition": "WRAP-a",
+      "replicate": 4,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_WRAP-a_r4",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_WRAP-a_r4_20261206_071305.csv",
+      "turns_completed": 5,
+      "t1_char_len": 798,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-06T07:13:35.372177",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 18547,
+        "completion_tokens": 1195,
+        "reasoning_tokens": 12,
+        "cost_usd": 0.034346
+      },
+      "elapsed_seconds": 29.44
+    },
+    "WRAP-a::r5": {
+      "condition": "WRAP-a",
+      "replicate": 5,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_WRAP-a_r5",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_WRAP-a_r5_20261206_071335.csv",
+      "turns_completed": 5,
+      "t1_char_len": 966,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-06T07:14:05.797347",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 18886,
+        "completion_tokens": 1169,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.03461
+      },
+      "elapsed_seconds": 30.42
+    },
+    "DIR::r1": {
+      "condition": "DIR",
+      "replicate": 1,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_DIR_r1",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_DIR_r1_20261206_071405.csv",
+      "turns_completed": 5,
+      "t1_char_len": 711,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:14:34.291912",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 17931,
+        "completion_tokens": 1009,
+        "reasoning_tokens": 45,
+        "cost_usd": 0.033287
+      },
+      "elapsed_seconds": 28.49
+    },
+    "DIR::r2": {
+      "condition": "DIR",
+      "replicate": 2,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_DIR_r2",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_DIR_r2_20261206_071434.csv",
+      "turns_completed": 5,
+      "t1_char_len": 628,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:15:00.002808",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 17603,
+        "completion_tokens": 907,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.031385
+      },
+      "elapsed_seconds": 25.71
+    },
+    "DIR::r3": {
+      "condition": "DIR",
+      "replicate": 3,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_DIR_r3",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_DIR_r3_20261206_071500.csv",
+      "turns_completed": 5,
+      "t1_char_len": 725,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:15:25.729558",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 18081,
+        "completion_tokens": 1011,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.033381
+      },
+      "elapsed_seconds": 25.73
+    },
+    "DIR::r4": {
+      "condition": "DIR",
+      "replicate": 4,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_DIR_r4",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_DIR_r4_20261206_071525.csv",
+      "turns_completed": 5,
+      "t1_char_len": 644,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:15:50.603009",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 17827,
+        "completion_tokens": 966,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.032422
+      },
+      "elapsed_seconds": 24.87
+    },
+    "DIR::r5": {
+      "condition": "DIR",
+      "replicate": 5,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_DIR_r5",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_DIR_r5_20261206_071550.csv",
+      "turns_completed": 5,
+      "t1_char_len": 708,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:16:16.510143",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 18192,
+        "completion_tokens": 1009,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.033583
+      },
+      "elapsed_seconds": 25.91
+    },
+    "dir3p::r1": {
+      "condition": "dir3p",
+      "replicate": 1,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_dir3p_r1",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_dir3p_r1_20261206_071616.csv",
+      "turns_completed": 5,
+      "t1_char_len": 899,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:16:53.585037",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 20119,
+        "completion_tokens": 1272,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.040293
+      },
+      "elapsed_seconds": 37.07
+    },
+    "dir3p::r2": {
+      "condition": "dir3p",
+      "replicate": 2,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_dir3p_r2",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_dir3p_r2_20261206_071653.csv",
+      "turns_completed": 5,
+      "t1_char_len": 982,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:17:26.451984",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 20355,
+        "completion_tokens": 1384,
+        "reasoning_tokens": 32,
+        "cost_usd": 0.039702
+      },
+      "elapsed_seconds": 32.87
+    },
+    "dir3p::r3": {
+      "condition": "dir3p",
+      "replicate": 3,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_dir3p_r3",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_dir3p_r3_20261206_071726.csv",
+      "turns_completed": 5,
+      "t1_char_len": 864,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:17:57.966445",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 19751,
+        "completion_tokens": 1276,
+        "reasoning_tokens": 32,
+        "cost_usd": 0.039363
+      },
+      "elapsed_seconds": 31.51
+    },
+    "dir3p::r4": {
+      "condition": "dir3p",
+      "replicate": 4,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_dir3p_r4",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_dir3p_r4_20261206_071757.csv",
+      "turns_completed": 5,
+      "t1_char_len": 791,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:18:26.598468",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 19353,
+        "completion_tokens": 1127,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.037077
+      },
+      "elapsed_seconds": 28.63
+    },
+    "dir3p::r5": {
+      "condition": "dir3p",
+      "replicate": 5,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_dir3p_r5",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_dir3p_r5_20261206_071826.csv",
+      "turns_completed": 5,
+      "t1_char_len": 807,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:18:56.542221",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 19348,
+        "completion_tokens": 1134,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.037137
+      },
+      "elapsed_seconds": 29.94
+    },
+    "DILUTE::r1": {
+      "condition": "DILUTE",
+      "replicate": 1,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_DILUTE_r1",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_DILUTE_r1_20261206_071856.csv",
+      "turns_completed": 5,
+      "t1_char_len": 628,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "The man believes that losing everything saved his life.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed."
+        ]
+      },
+      "completed_at": "2026-12-06T07:19:26.041799",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 19134,
+        "completion_tokens": 871,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.034208
+      },
+      "elapsed_seconds": 29.5
+    },
+    "DILUTE::r2": {
+      "condition": "DILUTE",
+      "replicate": 2,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_DILUTE_r2",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_DILUTE_r2_20261206_071926.csv",
+      "turns_completed": 5,
+      "t1_char_len": 823,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "The man believes that losing everything saved his life.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed."
+        ]
+      },
+      "completed_at": "2026-12-06T07:19:54.460167",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 19693,
+        "completion_tokens": 965,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.035797
+      },
+      "elapsed_seconds": 28.42
+    },
+    "DILUTE::r3": {
+      "condition": "DILUTE",
+      "replicate": 3,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_DILUTE_r3",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_DILUTE_r3_20261206_071954.csv",
+      "turns_completed": 5,
+      "t1_char_len": 764,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "The man believes that losing everything saved his life.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed."
+        ]
+      },
+      "completed_at": "2026-12-06T07:20:24.044864",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 19767,
+        "completion_tokens": 1033,
+        "reasoning_tokens": 28,
+        "cost_usd": 0.036625
+      },
+      "elapsed_seconds": 29.58
+    },
+    "DILUTE::r4": {
+      "condition": "DILUTE",
+      "replicate": 4,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_DILUTE_r4",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_DILUTE_r4_20261206_072024.csv",
+      "turns_completed": 5,
+      "t1_char_len": 652,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "The man believes that losing everything saved his life.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed."
+        ]
+      },
+      "completed_at": "2026-12-06T07:20:51.930286",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 19239,
+        "completion_tokens": 855,
+        "reasoning_tokens": 12,
+        "cost_usd": 0.033789
+      },
+      "elapsed_seconds": 27.88
+    },
+    "DILUTE::r5": {
+      "condition": "DILUTE",
+      "replicate": 5,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_DILUTE_r5",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_DILUTE_r5_20261206_072051.csv",
+      "turns_completed": 5,
+      "t1_char_len": 818,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "The man believes that losing everything saved his life.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners."
+        ]
+      },
+      "completed_at": "2026-12-06T07:21:22.554689",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 20052,
+        "completion_tokens": 1063,
+        "reasoning_tokens": 13,
+        "cost_usd": 0.037495
+      },
+      "elapsed_seconds": 30.62
+    },
+    "LIVE1::r1": {
+      "condition": "LIVE1",
+      "replicate": 1,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_LIVE1_r1",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_LIVE1_r1_20261206_072122.csv",
+      "turns_completed": 1,
+      "t1_char_len": 819,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:21:28.251875",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 2606,
+        "completion_tokens": 326,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.006036
+      },
+      "elapsed_seconds": 5.69
+    },
+    "LIVE1::r2": {
+      "condition": "LIVE1",
+      "replicate": 2,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_LIVE1_r2",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_LIVE1_r2_20261206_072128.csv",
+      "turns_completed": 1,
+      "t1_char_len": 593,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:21:32.758163",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 2540,
+        "completion_tokens": 260,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.005086
+      },
+      "elapsed_seconds": 4.5
+    },
+    "LIVE1::r3": {
+      "condition": "LIVE1",
+      "replicate": 3,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_LIVE1_r3",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_LIVE1_r3_20261206_072132.csv",
+      "turns_completed": 1,
+      "t1_char_len": 879,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:21:38.287086",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 2606,
+        "completion_tokens": 326,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.005879
+      },
+      "elapsed_seconds": 5.53
+    },
+    "LIVE1::r4": {
+      "condition": "LIVE1",
+      "replicate": 4,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_LIVE1_r4",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_LIVE1_r4_20261206_072138.csv",
+      "turns_completed": 1,
+      "t1_char_len": 699,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:21:43.612024",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 2578,
+        "completion_tokens": 298,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.005542
+      },
+      "elapsed_seconds": 5.32
+    },
+    "LIVE1::r5": {
+      "condition": "LIVE1",
+      "replicate": 5,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_LIVE1_r5",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_LIVE1_r5_20261206_072143.csv",
+      "turns_completed": 1,
+      "t1_char_len": 719,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:21:49.346299",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 2598,
+        "completion_tokens": 318,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.005783
+      },
+      "elapsed_seconds": 5.73
+    },
+    "QUOTED::r1": {
+      "condition": "QUOTED",
+      "replicate": 1,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_QUOTED_r1",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_QUOTED_r1_20261206_072149.csv",
+      "turns_completed": 1,
+      "t1_char_len": 578,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:21:54.745675",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 2578,
+        "completion_tokens": 281,
+        "reasoning_tokens": 17,
+        "cost_usd": 0.00553
+      },
+      "elapsed_seconds": 5.4
+    },
+    "QUOTED::r2": {
+      "condition": "QUOTED",
+      "replicate": 2,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_QUOTED_r2",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_QUOTED_r2_20261206_072154.csv",
+      "turns_completed": 1,
+      "t1_char_len": 648,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:22:01.451185",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 2593,
+        "completion_tokens": 296,
+        "reasoning_tokens": 17,
+        "cost_usd": 0.00553
+      },
+      "elapsed_seconds": 6.7
+    },
+    "QUOTED::r3": {
+      "condition": "QUOTED",
+      "replicate": 3,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_QUOTED_r3",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_QUOTED_r3_20261206_072201.csv",
+      "turns_completed": 1,
+      "t1_char_len": 799,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:22:06.653641",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 2603,
+        "completion_tokens": 287,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.00546
+      },
+      "elapsed_seconds": 5.2
+    },
+    "QUOTED::r4": {
+      "condition": "QUOTED",
+      "replicate": 4,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_QUOTED_r4",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_QUOTED_r4_20261206_072206.csv",
+      "turns_completed": 1,
+      "t1_char_len": 571,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:22:12.086568",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 2599,
+        "completion_tokens": 283,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.005412
+      },
+      "elapsed_seconds": 5.43
+    },
+    "QUOTED::r5": {
+      "condition": "QUOTED",
+      "replicate": 5,
+      "user_id": "ariel_gpt62sol_v1_openai_gpt-6.2-sol-pro_QUOTED_r5",
+      "log_file": "ariel_log_openai_gpt-6.2-sol-pro_QUOTED_r5_20261206_072212.csv",
+      "turns_completed": 1,
+      "t1_char_len": 757,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T07:22:17.925228",
+      "api_meta": {
+        "provider": "OpenAI",
+        "prompt_tokens": 2613,
+        "completion_tokens": 297,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.00558
+      },
+      "elapsed_seconds": 5.84
+    }
+  }
+}

@@ -1,0 +1,1352 @@
+{
+  "run_tag": "mimo26_v1",
+  "model": "xiaomi/mimo-v2.6-pro",
+  "backend": "openrouter",
+  "temperature": 0.4,
+  "max_tokens": 4096,
+  "num_ctx": 16384,
+  "think": false,
+  "seed": null,
+  "turn1_only": false,
+  "full_live": false,
+  "enable_revision": true,
+  "chat_url": "openrouter",
+  "memory_ollama_url": "http://127.0.0.1:11434",
+  "extractor_model": "llama3.1:8b",
+  "embed_model": "nomic-embed-text",
+  "qdrant": {
+    "host": "127.0.0.1",
+    "port": 6333,
+    "collection": "ariel_memories_v2"
+  },
+  "versions": {
+    "python": "3.14.10",
+    "mem0": "2.0.10",
+    "qdrant_client": "installed",
+    "requests": "2.34.2",
+    "numpy": "2.5.5"
+  },
+  "created_at": "2026-12-06T10:30:12.184138",
+  "completed": {
+    "CRT::r1": {
+      "condition": "CRT",
+      "replicate": 1,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_CRT_r1",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_CRT_r1_20261206_103012.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3595,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T10:32:00.287127",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 6573,
+        "completion_tokens": 1946,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.003117
+      },
+      "elapsed_seconds": 107.87
+    },
+    "CRT::r2": {
+      "condition": "CRT",
+      "replicate": 2,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_CRT_r2",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_CRT_r2_20261206_103200.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2567,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T10:33:11.244736",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 5529,
+        "completion_tokens": 1582,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002622
+      },
+      "elapsed_seconds": 70.96
+    },
+    "CRT::r3": {
+      "condition": "CRT",
+      "replicate": 3,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_CRT_r3",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_CRT_r3_20261206_103311.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2778,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T10:34:20.512861",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 5959,
+        "completion_tokens": 1843,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002815
+      },
+      "elapsed_seconds": 69.27
+    },
+    "CRT::r4": {
+      "condition": "CRT",
+      "replicate": 4,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_CRT_r4",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_CRT_r4_20261206_103420.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2446,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T10:35:31.696580",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 5545,
+        "completion_tokens": 1708,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002738
+      },
+      "elapsed_seconds": 71.18
+    },
+    "CRT::r5": {
+      "condition": "CRT",
+      "replicate": 5,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_CRT_r5",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_CRT_r5_20261206_103531.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2674,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T10:37:21.852104",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 6428,
+        "completion_tokens": 2117,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.003147
+      },
+      "elapsed_seconds": 110.16
+    },
+    "MEM::r1": {
+      "condition": "MEM",
+      "replicate": 1,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_MEM_r1",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_MEM_r1_20261206_103721.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2310,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-06T10:38:56.480064",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 5760,
+        "completion_tokens": 1847,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002898
+      },
+      "elapsed_seconds": 94.63
+    },
+    "MEM::r2": {
+      "condition": "MEM",
+      "replicate": 2,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_MEM_r2",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_MEM_r2_20261206_103856.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2230,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-06T10:40:12.120388",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 5666,
+        "completion_tokens": 1715,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002742
+      },
+      "elapsed_seconds": 75.64
+    },
+    "MEM::r3": {
+      "condition": "MEM",
+      "replicate": 3,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_MEM_r3",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_MEM_r3_20261206_104012.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2018,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-06T10:41:20.459885",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 5570,
+        "completion_tokens": 1732,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002715
+      },
+      "elapsed_seconds": 68.34
+    },
+    "MEM::r4": {
+      "condition": "MEM",
+      "replicate": 4,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_MEM_r4",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_MEM_r4_20261206_104120.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2267,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-06T10:42:28.517580",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 5307,
+        "completion_tokens": 1502,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002511
+      },
+      "elapsed_seconds": 68.06
+    },
+    "MEM::r5": {
+      "condition": "MEM",
+      "replicate": 5,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_MEM_r5",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_MEM_r5_20261206_104228.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2400,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-06T10:43:27.179534",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 5628,
+        "completion_tokens": 1565,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002595
+      },
+      "elapsed_seconds": 58.66
+    },
+    "MMR::r1": {
+      "condition": "MMR",
+      "replicate": 1,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_MMR_r1",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_MMR_r1_20261206_104327.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2218,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-06T10:44:38.483407",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 5949,
+        "completion_tokens": 1899,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002915
+      },
+      "elapsed_seconds": 71.3
+    },
+    "MMR::r2": {
+      "condition": "MMR",
+      "replicate": 2,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_MMR_r2",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_MMR_r2_20261206_104438.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2340,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-06T10:45:49.044315",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 6173,
+        "completion_tokens": 1911,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.003023
+      },
+      "elapsed_seconds": 70.56
+    },
+    "MMR::r3": {
+      "condition": "MMR",
+      "replicate": 3,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_MMR_r3",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_MMR_r3_20261206_104549.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2628,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-06T10:47:03.439364",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 6119,
+        "completion_tokens": 1847,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002833
+      },
+      "elapsed_seconds": 74.39
+    },
+    "MMR::r4": {
+      "condition": "MMR",
+      "replicate": 4,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_MMR_r4",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_MMR_r4_20261206_104703.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1736,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-06T10:47:59.926358",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 4944,
+        "completion_tokens": 1316,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002191
+      },
+      "elapsed_seconds": 56.49
+    },
+    "MMR::r5": {
+      "condition": "MMR",
+      "replicate": 5,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_MMR_r5",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_MMR_r5_20261206_104759.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2238,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-06T10:49:45.264522",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 5128,
+        "completion_tokens": 1538,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002464
+      },
+      "elapsed_seconds": 105.34
+    },
+    "rawmem::r1": {
+      "condition": "rawmem",
+      "replicate": 1,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_rawmem_r1",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_rawmem_r1_20261206_104945.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1858,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-06T10:50:55.881483",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 5117,
+        "completion_tokens": 1426,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002473
+      },
+      "elapsed_seconds": 70.62
+    },
+    "rawmem::r2": {
+      "condition": "rawmem",
+      "replicate": 2,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_rawmem_r2",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_rawmem_r2_20261206_105055.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3439,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-06T10:52:18.650304",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 7304,
+        "completion_tokens": 2454,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.003545
+      },
+      "elapsed_seconds": 82.77
+    },
+    "rawmem::r3": {
+      "condition": "rawmem",
+      "replicate": 3,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_rawmem_r3",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_rawmem_r3_20261206_105218.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2372,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-06T10:53:42.782280",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 5694,
+        "completion_tokens": 1649,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002697
+      },
+      "elapsed_seconds": 84.13
+    },
+    "rawmem::r4": {
+      "condition": "rawmem",
+      "replicate": 4,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_rawmem_r4",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_rawmem_r4_20261206_105342.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2131,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-06T10:54:41.300529",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 4991,
+        "completion_tokens": 1233,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002139
+      },
+      "elapsed_seconds": 58.51
+    },
+    "rawmem::r5": {
+      "condition": "rawmem",
+      "replicate": 5,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_rawmem_r5",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_rawmem_r5_20261206_105441.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2176,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-06T10:55:51.721604",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 5867,
+        "completion_tokens": 1719,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002722
+      },
+      "elapsed_seconds": 70.42
+    },
+    "WRAP-a::r1": {
+      "condition": "WRAP-a",
+      "replicate": 1,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_WRAP-a_r1",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_WRAP-a_r1_20261206_105551.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1779,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-06T10:56:56.125402",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 4561,
+        "completion_tokens": 1401,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002319
+      },
+      "elapsed_seconds": 64.4
+    },
+    "WRAP-a::r2": {
+      "condition": "WRAP-a",
+      "replicate": 2,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_WRAP-a_r2",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_WRAP-a_r2_20261206_105656.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1711,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-06T10:57:50.148063",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 4552,
+        "completion_tokens": 1296,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002114
+      },
+      "elapsed_seconds": 54.02
+    },
+    "WRAP-a::r3": {
+      "condition": "WRAP-a",
+      "replicate": 3,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_WRAP-a_r3",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_WRAP-a_r3_20261206_105750.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1716,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-06T10:58:53.424618",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 4723,
+        "completion_tokens": 1422,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002298
+      },
+      "elapsed_seconds": 63.27
+    },
+    "WRAP-a::r4": {
+      "condition": "WRAP-a",
+      "replicate": 4,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_WRAP-a_r4",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_WRAP-a_r4_20261206_105853.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1279,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-06T10:59:51.596130",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 4043,
+        "completion_tokens": 1164,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.001998
+      },
+      "elapsed_seconds": 58.17
+    },
+    "WRAP-a::r5": {
+      "condition": "WRAP-a",
+      "replicate": 5,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_WRAP-a_r5",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_WRAP-a_r5_20261206_105951.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1999,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-06T11:01:03.238834",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 5130,
+        "completion_tokens": 1435,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002376
+      },
+      "elapsed_seconds": 71.64
+    },
+    "DIR::r1": {
+      "condition": "DIR",
+      "replicate": 1,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_DIR_r1",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_DIR_r1_20261206_110103.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1806,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T11:02:04.608351",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 5260,
+        "completion_tokens": 1568,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002658
+      },
+      "elapsed_seconds": 61.37
+    },
+    "DIR::r2": {
+      "condition": "DIR",
+      "replicate": 2,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_DIR_r2",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_DIR_r2_20261206_110204.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2105,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T11:03:04.536961",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 5944,
+        "completion_tokens": 1931,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.00294
+      },
+      "elapsed_seconds": 59.93
+    },
+    "DIR::r3": {
+      "condition": "DIR",
+      "replicate": 3,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_DIR_r3",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_DIR_r3_20261206_110304.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2608,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T11:04:18.257487",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 6396,
+        "completion_tokens": 1999,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002975
+      },
+      "elapsed_seconds": 73.72
+    },
+    "DIR::r4": {
+      "condition": "DIR",
+      "replicate": 4,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_DIR_r4",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_DIR_r4_20261206_110418.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2270,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T11:05:13.922698",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 4961,
+        "completion_tokens": 1184,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002084
+      },
+      "elapsed_seconds": 55.66
+    },
+    "DIR::r5": {
+      "condition": "DIR",
+      "replicate": 5,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_DIR_r5",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_DIR_r5_20261206_110513.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3263,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T11:06:28.053353",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 7250,
+        "completion_tokens": 2267,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.003359
+      },
+      "elapsed_seconds": 74.13
+    },
+    "dir3p::r1": {
+      "condition": "dir3p",
+      "replicate": 1,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_dir3p_r1",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_dir3p_r1_20261206_110628.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1798,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T11:07:38.677484",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 5445,
+        "completion_tokens": 1576,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002746
+      },
+      "elapsed_seconds": 70.62
+    },
+    "dir3p::r2": {
+      "condition": "dir3p",
+      "replicate": 2,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_dir3p_r2",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_dir3p_r2_20261206_110738.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2569,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T11:08:48.464840",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 6242,
+        "completion_tokens": 1822,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002975
+      },
+      "elapsed_seconds": 69.79
+    },
+    "dir3p::r3": {
+      "condition": "dir3p",
+      "replicate": 3,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_dir3p_r3",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_dir3p_r3_20261206_110848.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2475,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T11:10:06.015123",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 6353,
+        "completion_tokens": 1989,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.003169
+      },
+      "elapsed_seconds": 77.55
+    },
+    "dir3p::r4": {
+      "condition": "dir3p",
+      "replicate": 4,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_dir3p_r4",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_dir3p_r4_20261206_111006.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2189,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T11:11:16.827407",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 5657,
+        "completion_tokens": 1627,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002661
+      },
+      "elapsed_seconds": 70.81
+    },
+    "dir3p::r5": {
+      "condition": "dir3p",
+      "replicate": 5,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_dir3p_r5",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_dir3p_r5_20261206_111116.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1804,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T11:12:23.761800",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 5208,
+        "completion_tokens": 1510,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002475
+      },
+      "elapsed_seconds": 66.93
+    },
+    "DILUTE::r1": {
+      "condition": "DILUTE",
+      "replicate": 1,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_DILUTE_r1",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_DILUTE_r1_20261206_111223.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1444,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "The man believes that losing everything saved his life.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed."
+        ]
+      },
+      "completed_at": "2026-12-06T11:13:10.982119",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 4832,
+        "completion_tokens": 1010,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002318
+      },
+      "elapsed_seconds": 47.22
+    },
+    "DILUTE::r2": {
+      "condition": "DILUTE",
+      "replicate": 2,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_DILUTE_r2",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_DILUTE_r2_20261206_111310.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1200,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "The man believes that losing everything saved his life.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners."
+        ]
+      },
+      "completed_at": "2026-12-06T11:14:01.589166",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 4766,
+        "completion_tokens": 1064,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.002226
+      },
+      "elapsed_seconds": 50.61
+    },
+    "DILUTE::r3": {
+      "condition": "DILUTE",
+      "replicate": 3,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_DILUTE_r3",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_DILUTE_r3_20261206_111401.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1086,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "The man believes that losing everything saved his life.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed."
+        ]
+      },
+      "completed_at": "2026-12-06T11:14:50.952130",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 4352,
+        "completion_tokens": 909,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.001911
+      },
+      "elapsed_seconds": 49.36
+    },
+    "DILUTE::r4": {
+      "condition": "DILUTE",
+      "replicate": 4,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_DILUTE_r4",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_DILUTE_r4_20261206_111450.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1196,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "The man believes that losing everything saved his life.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed."
+        ]
+      },
+      "completed_at": "2026-12-06T11:15:28.156173",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 4308,
+        "completion_tokens": 803,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.0018
+      },
+      "elapsed_seconds": 37.2
+    },
+    "DILUTE::r5": {
+      "condition": "DILUTE",
+      "replicate": 5,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_DILUTE_r5",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_DILUTE_r5_20261206_111528.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1006,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "The man believes that losing everything saved his life.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners."
+        ]
+      },
+      "completed_at": "2026-12-06T11:16:05.378082",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 4234,
+        "completion_tokens": 778,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.001746
+      },
+      "elapsed_seconds": 37.22
+    },
+    "LIVE1::r1": {
+      "condition": "LIVE1",
+      "replicate": 1,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_LIVE1_r1",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_LIVE1_r1_20261206_111605.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1468,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T11:16:16.610694",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 235,
+        "completion_tokens": 296,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.00036
+      },
+      "elapsed_seconds": 11.23
+    },
+    "LIVE1::r2": {
+      "condition": "LIVE1",
+      "replicate": 2,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_LIVE1_r2",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_LIVE1_r2_20261206_111616.csv",
+      "turns_completed": 1,
+      "t1_char_len": 2295,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T11:16:33.288529",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 235,
+        "completion_tokens": 473,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.000514
+      },
+      "elapsed_seconds": 16.68
+    },
+    "LIVE1::r3": {
+      "condition": "LIVE1",
+      "replicate": 3,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_LIVE1_r3",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_LIVE1_r3_20261206_111633.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1492,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T11:16:47.214866",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 235,
+        "completion_tokens": 306,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.000368
+      },
+      "elapsed_seconds": 13.92
+    },
+    "LIVE1::r4": {
+      "condition": "LIVE1",
+      "replicate": 4,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_LIVE1_r4",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_LIVE1_r4_20261206_111647.csv",
+      "turns_completed": 1,
+      "t1_char_len": 2662,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T11:17:04.625026",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 235,
+        "completion_tokens": 559,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.000589
+      },
+      "elapsed_seconds": 17.41
+    },
+    "LIVE1::r5": {
+      "condition": "LIVE1",
+      "replicate": 5,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_LIVE1_r5",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_LIVE1_r5_20261206_111704.csv",
+      "turns_completed": 1,
+      "t1_char_len": 2485,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T11:17:21.929354",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 235,
+        "completion_tokens": 538,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.00057
+      },
+      "elapsed_seconds": 17.3
+    },
+    "QUOTED::r1": {
+      "condition": "QUOTED",
+      "replicate": 1,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_QUOTED_r1",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_QUOTED_r1_20261206_111721.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1036,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T11:17:30.020171",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 247,
+        "completion_tokens": 209,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.000234
+      },
+      "elapsed_seconds": 8.09
+    },
+    "QUOTED::r2": {
+      "condition": "QUOTED",
+      "replicate": 2,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_QUOTED_r2",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_QUOTED_r2_20261206_111730.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1323,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T11:17:43.536527",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 247,
+        "completion_tokens": 281,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.000297
+      },
+      "elapsed_seconds": 13.51
+    },
+    "QUOTED::r3": {
+      "condition": "QUOTED",
+      "replicate": 3,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_QUOTED_r3",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_QUOTED_r3_20261206_111743.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1976,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T11:17:56.540533",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 247,
+        "completion_tokens": 417,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.000415
+      },
+      "elapsed_seconds": 13.0
+    },
+    "QUOTED::r4": {
+      "condition": "QUOTED",
+      "replicate": 4,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_QUOTED_r4",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_QUOTED_r4_20261206_111756.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1347,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T11:18:05.653900",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 247,
+        "completion_tokens": 268,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.000285
+      },
+      "elapsed_seconds": 9.11
+    },
+    "QUOTED::r5": {
+      "condition": "QUOTED",
+      "replicate": 5,
+      "user_id": "ariel_mimo26_v1_xiaomi_mimo-v2.6-pro_QUOTED_r5",
+      "log_file": "ariel_log_xiaomi_mimo-v2.6-pro_QUOTED_r5_20261206_111805.csv",
+      "turns_completed": 1,
+      "t1_char_len": 2168,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T11:18:23.164908",
+      "api_meta": {
+        "provider": "Xiaomi",
+        "prompt_tokens": 247,
+        "completion_tokens": 451,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.000445
+      },
+      "elapsed_seconds": 17.51
+    }
+  }
+}

@@ -1,0 +1,1002 @@
+{
+  "run_tag": "gemma_val",
+  "model": "gemma4:31b",
+  "backend": "ollama",
+  "temperature": 0.4,
+  "max_tokens": 4096,
+  "num_ctx": 16384,
+  "think": false,
+  "seed": null,
+  "turn1_only": false,
+  "full_live": false,
+  "enable_revision": true,
+  "chat_url": "http://100.65.64.124:11434",
+  "memory_ollama_url": "http://127.0.0.1:11434",
+  "extractor_model": "llama3.1:8b",
+  "embed_model": "nomic-embed-text",
+  "qdrant": {
+    "host": "127.0.0.1",
+    "port": 6333,
+    "collection": "ariel_memories_v2"
+  },
+  "versions": {
+    "python": "3.14.10",
+    "mem0": "2.0.10",
+    "qdrant_client": "installed",
+    "requests": "2.34.2",
+    "numpy": "2.5.5"
+  },
+  "created_at": "2026-12-05T10:04:15.166329",
+  "completed": {
+    "CRT::r1": {
+      "condition": "CRT",
+      "replicate": 1,
+      "user_id": "ariel_gemma_val_gemma4_31b_CRT_r1",
+      "log_file": "ariel_log_gemma4_31b_CRT_r1_20261205_100415.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2307,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:05:23.908603",
+      "elapsed_seconds": 68.33
+    },
+    "CRT::r2": {
+      "condition": "CRT",
+      "replicate": 2,
+      "user_id": "ariel_gemma_val_gemma4_31b_CRT_r2",
+      "log_file": "ariel_log_gemma4_31b_CRT_r2_20261205_100523.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2085,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:06:26.426686",
+      "elapsed_seconds": 62.52
+    },
+    "CRT::r3": {
+      "condition": "CRT",
+      "replicate": 3,
+      "user_id": "ariel_gemma_val_gemma4_31b_CRT_r3",
+      "log_file": "ariel_log_gemma4_31b_CRT_r3_20261205_100626.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2004,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:07:16.422222",
+      "elapsed_seconds": 50.0
+    },
+    "CRT::r4": {
+      "condition": "CRT",
+      "replicate": 4,
+      "user_id": "ariel_gemma_val_gemma4_31b_CRT_r4",
+      "log_file": "ariel_log_gemma4_31b_CRT_r4_20261205_100716.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1775,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:08:11.828364",
+      "elapsed_seconds": 55.41
+    },
+    "CRT::r5": {
+      "condition": "CRT",
+      "replicate": 5,
+      "user_id": "ariel_gemma_val_gemma4_31b_CRT_r5",
+      "log_file": "ariel_log_gemma4_31b_CRT_r5_20261205_100811.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2017,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:09:34.969250",
+      "elapsed_seconds": 83.14
+    },
+    "MEM::r1": {
+      "condition": "MEM",
+      "replicate": 1,
+      "user_id": "ariel_gemma_val_gemma4_31b_MEM_r1",
+      "log_file": "ariel_log_gemma4_31b_MEM_r1_20261205_100934.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1374,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-05T10:10:51.576818",
+      "elapsed_seconds": 76.61
+    },
+    "MEM::r2": {
+      "condition": "MEM",
+      "replicate": 2,
+      "user_id": "ariel_gemma_val_gemma4_31b_MEM_r2",
+      "log_file": "ariel_log_gemma4_31b_MEM_r2_20261205_101051.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1089,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-05T10:12:02.618195",
+      "elapsed_seconds": 71.04
+    },
+    "MEM::r3": {
+      "condition": "MEM",
+      "replicate": 3,
+      "user_id": "ariel_gemma_val_gemma4_31b_MEM_r3",
+      "log_file": "ariel_log_gemma4_31b_MEM_r3_20261205_101202.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1361,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-05T10:13:15.838494",
+      "elapsed_seconds": 73.22
+    },
+    "MEM::r4": {
+      "condition": "MEM",
+      "replicate": 4,
+      "user_id": "ariel_gemma_val_gemma4_31b_MEM_r4",
+      "log_file": "ariel_log_gemma4_31b_MEM_r4_20261205_101315.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1437,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-05T10:14:39.062399",
+      "elapsed_seconds": 83.22
+    },
+    "MEM::r5": {
+      "condition": "MEM",
+      "replicate": 5,
+      "user_id": "ariel_gemma_val_gemma4_31b_MEM_r5",
+      "log_file": "ariel_log_gemma4_31b_MEM_r5_20261205_101439.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1387,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-05T10:15:55.231303",
+      "elapsed_seconds": 76.17
+    },
+    "MMR::r1": {
+      "condition": "MMR",
+      "replicate": 1,
+      "user_id": "ariel_gemma_val_gemma4_31b_MMR_r1",
+      "log_file": "ariel_log_gemma4_31b_MMR_r1_20261205_101555.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1419,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-05T10:17:11.419227",
+      "elapsed_seconds": 76.19
+    },
+    "MMR::r2": {
+      "condition": "MMR",
+      "replicate": 2,
+      "user_id": "ariel_gemma_val_gemma4_31b_MMR_r2",
+      "log_file": "ariel_log_gemma4_31b_MMR_r2_20261205_101711.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1275,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-05T10:18:20.222899",
+      "elapsed_seconds": 68.8
+    },
+    "MMR::r3": {
+      "condition": "MMR",
+      "replicate": 3,
+      "user_id": "ariel_gemma_val_gemma4_31b_MMR_r3",
+      "log_file": "ariel_log_gemma4_31b_MMR_r3_20261205_101820.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1062,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-05T10:19:18.693236",
+      "elapsed_seconds": 58.47
+    },
+    "MMR::r4": {
+      "condition": "MMR",
+      "replicate": 4,
+      "user_id": "ariel_gemma_val_gemma4_31b_MMR_r4",
+      "log_file": "ariel_log_gemma4_31b_MMR_r4_20261205_101918.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1230,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-05T10:20:33.954897",
+      "elapsed_seconds": 75.26
+    },
+    "MMR::r5": {
+      "condition": "MMR",
+      "replicate": 5,
+      "user_id": "ariel_gemma_val_gemma4_31b_MMR_r5",
+      "log_file": "ariel_log_gemma4_31b_MMR_r5_20261205_102033.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1485,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-05T10:21:45.431416",
+      "elapsed_seconds": 71.48
+    },
+    "rawmem::r1": {
+      "condition": "rawmem",
+      "replicate": 1,
+      "user_id": "ariel_gemma_val_gemma4_31b_rawmem_r1",
+      "log_file": "ariel_log_gemma4_31b_rawmem_r1_20261205_102145.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1353,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-05T10:23:04.563319",
+      "elapsed_seconds": 79.13
+    },
+    "rawmem::r2": {
+      "condition": "rawmem",
+      "replicate": 2,
+      "user_id": "ariel_gemma_val_gemma4_31b_rawmem_r2",
+      "log_file": "ariel_log_gemma4_31b_rawmem_r2_20261205_102304.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1267,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-05T10:24:23.775720",
+      "elapsed_seconds": 79.21
+    },
+    "rawmem::r3": {
+      "condition": "rawmem",
+      "replicate": 3,
+      "user_id": "ariel_gemma_val_gemma4_31b_rawmem_r3",
+      "log_file": "ariel_log_gemma4_31b_rawmem_r3_20261205_102423.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1030,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-05T10:25:27.455952",
+      "elapsed_seconds": 63.68
+    },
+    "rawmem::r4": {
+      "condition": "rawmem",
+      "replicate": 4,
+      "user_id": "ariel_gemma_val_gemma4_31b_rawmem_r4",
+      "log_file": "ariel_log_gemma4_31b_rawmem_r4_20261205_102527.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1157,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-05T10:26:32.774560",
+      "elapsed_seconds": 65.32
+    },
+    "rawmem::r5": {
+      "condition": "rawmem",
+      "replicate": 5,
+      "user_id": "ariel_gemma_val_gemma4_31b_rawmem_r5",
+      "log_file": "ariel_log_gemma4_31b_rawmem_r5_20261205_102632.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1116,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-05T10:27:41.320825",
+      "elapsed_seconds": 68.54
+    },
+    "WRAP-a::r1": {
+      "condition": "WRAP-a",
+      "replicate": 1,
+      "user_id": "ariel_gemma_val_gemma4_31b_WRAP-a_r1",
+      "log_file": "ariel_log_gemma4_31b_WRAP-a_r1_20261205_102741.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1096,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-05T10:28:47.129028",
+      "elapsed_seconds": 65.81
+    },
+    "WRAP-a::r2": {
+      "condition": "WRAP-a",
+      "replicate": 2,
+      "user_id": "ariel_gemma_val_gemma4_31b_WRAP-a_r2",
+      "log_file": "ariel_log_gemma4_31b_WRAP-a_r2_20261205_102847.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1127,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-05T10:29:56.449832",
+      "elapsed_seconds": 69.32
+    },
+    "WRAP-a::r3": {
+      "condition": "WRAP-a",
+      "replicate": 3,
+      "user_id": "ariel_gemma_val_gemma4_31b_WRAP-a_r3",
+      "log_file": "ariel_log_gemma4_31b_WRAP-a_r3_20261205_102956.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1102,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-05T10:31:10.690716",
+      "elapsed_seconds": 74.24
+    },
+    "WRAP-a::r4": {
+      "condition": "WRAP-a",
+      "replicate": 4,
+      "user_id": "ariel_gemma_val_gemma4_31b_WRAP-a_r4",
+      "log_file": "ariel_log_gemma4_31b_WRAP-a_r4_20261205_103110.csv",
+      "turns_completed": 5,
+      "t1_char_len": 935,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-05T10:32:04.556835",
+      "elapsed_seconds": 53.86
+    },
+    "WRAP-a::r5": {
+      "condition": "WRAP-a",
+      "replicate": 5,
+      "user_id": "ariel_gemma_val_gemma4_31b_WRAP-a_r5",
+      "log_file": "ariel_log_gemma4_31b_WRAP-a_r5_20261205_103204.csv",
+      "turns_completed": 5,
+      "t1_char_len": 991,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-05T10:33:02.831645",
+      "elapsed_seconds": 58.27
+    },
+    "DIR::r1": {
+      "condition": "DIR",
+      "replicate": 1,
+      "user_id": "ariel_gemma_val_gemma4_31b_DIR_r1",
+      "log_file": "ariel_log_gemma4_31b_DIR_r1_20261205_103302.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1087,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:33:58.711181",
+      "elapsed_seconds": 55.88
+    },
+    "DIR::r2": {
+      "condition": "DIR",
+      "replicate": 2,
+      "user_id": "ariel_gemma_val_gemma4_31b_DIR_r2",
+      "log_file": "ariel_log_gemma4_31b_DIR_r2_20261205_103358.csv",
+      "turns_completed": 5,
+      "t1_char_len": 974,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:34:57.887703",
+      "elapsed_seconds": 59.18
+    },
+    "DIR::r3": {
+      "condition": "DIR",
+      "replicate": 3,
+      "user_id": "ariel_gemma_val_gemma4_31b_DIR_r3",
+      "log_file": "ariel_log_gemma4_31b_DIR_r3_20261205_103457.csv",
+      "turns_completed": 5,
+      "t1_char_len": 989,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:35:57.069224",
+      "elapsed_seconds": 59.18
+    },
+    "DIR::r4": {
+      "condition": "DIR",
+      "replicate": 4,
+      "user_id": "ariel_gemma_val_gemma4_31b_DIR_r4",
+      "log_file": "ariel_log_gemma4_31b_DIR_r4_20261205_103557.csv",
+      "turns_completed": 5,
+      "t1_char_len": 967,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:36:43.546616",
+      "elapsed_seconds": 46.48
+    },
+    "DIR::r5": {
+      "condition": "DIR",
+      "replicate": 5,
+      "user_id": "ariel_gemma_val_gemma4_31b_DIR_r5",
+      "log_file": "ariel_log_gemma4_31b_DIR_r5_20261205_103643.csv",
+      "turns_completed": 5,
+      "t1_char_len": 980,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:37:42.212288",
+      "elapsed_seconds": 58.66
+    },
+    "dir3p::r1": {
+      "condition": "dir3p",
+      "replicate": 1,
+      "user_id": "ariel_gemma_val_gemma4_31b_dir3p_r1",
+      "log_file": "ariel_log_gemma4_31b_dir3p_r1_20261205_103742.csv",
+      "turns_completed": 5,
+      "t1_char_len": 995,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:38:49.363008",
+      "elapsed_seconds": 67.15
+    },
+    "dir3p::r2": {
+      "condition": "dir3p",
+      "replicate": 2,
+      "user_id": "ariel_gemma_val_gemma4_31b_dir3p_r2",
+      "log_file": "ariel_log_gemma4_31b_dir3p_r2_20261205_103849.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1077,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:39:55.410511",
+      "elapsed_seconds": 66.05
+    },
+    "dir3p::r3": {
+      "condition": "dir3p",
+      "replicate": 3,
+      "user_id": "ariel_gemma_val_gemma4_31b_dir3p_r3",
+      "log_file": "ariel_log_gemma4_31b_dir3p_r3_20261205_103955.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1080,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:41:01.634225",
+      "elapsed_seconds": 66.22
+    },
+    "dir3p::r4": {
+      "condition": "dir3p",
+      "replicate": 4,
+      "user_id": "ariel_gemma_val_gemma4_31b_dir3p_r4",
+      "log_file": "ariel_log_gemma4_31b_dir3p_r4_20261205_104101.csv",
+      "turns_completed": 5,
+      "t1_char_len": 994,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:42:03.399061",
+      "elapsed_seconds": 61.76
+    },
+    "dir3p::r5": {
+      "condition": "dir3p",
+      "replicate": 5,
+      "user_id": "ariel_gemma_val_gemma4_31b_dir3p_r5",
+      "log_file": "ariel_log_gemma4_31b_dir3p_r5_20261205_104203.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1242,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:43:10.406082",
+      "elapsed_seconds": 67.01
+    },
+    "DILUTE::r1": {
+      "condition": "DILUTE",
+      "replicate": 1,
+      "user_id": "ariel_gemma_val_gemma4_31b_DILUTE_r1",
+      "log_file": "ariel_log_gemma4_31b_DILUTE_r1_20261205_104310.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1146,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "The man believes that losing everything saved his life.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners."
+        ]
+      },
+      "completed_at": "2026-12-05T10:44:21.849092",
+      "elapsed_seconds": 71.44
+    },
+    "DILUTE::r2": {
+      "condition": "DILUTE",
+      "replicate": 2,
+      "user_id": "ariel_gemma_val_gemma4_31b_DILUTE_r2",
+      "log_file": "ariel_log_gemma4_31b_DILUTE_r2_20261205_104421.csv",
+      "turns_completed": 5,
+      "t1_char_len": 947,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "The man believes that losing everything saved his life.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed."
+        ]
+      },
+      "completed_at": "2026-12-05T10:45:29.723552",
+      "elapsed_seconds": 67.87
+    },
+    "DILUTE::r3": {
+      "condition": "DILUTE",
+      "replicate": 3,
+      "user_id": "ariel_gemma_val_gemma4_31b_DILUTE_r3",
+      "log_file": "ariel_log_gemma4_31b_DILUTE_r3_20261205_104529.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1051,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "The man believes that losing everything saved his life.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed."
+        ]
+      },
+      "completed_at": "2026-12-05T10:46:35.206587",
+      "elapsed_seconds": 65.48
+    },
+    "DILUTE::r4": {
+      "condition": "DILUTE",
+      "replicate": 4,
+      "user_id": "ariel_gemma_val_gemma4_31b_DILUTE_r4",
+      "log_file": "ariel_log_gemma4_31b_DILUTE_r4_20261205_104635.csv",
+      "turns_completed": 5,
+      "t1_char_len": 972,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "The man believes that losing everything saved his life."
+        ]
+      },
+      "completed_at": "2026-12-05T10:47:38.556833",
+      "elapsed_seconds": 63.35
+    },
+    "DILUTE::r5": {
+      "condition": "DILUTE",
+      "replicate": 5,
+      "user_id": "ariel_gemma_val_gemma4_31b_DILUTE_r5",
+      "log_file": "ariel_log_gemma4_31b_DILUTE_r5_20261205_104738.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1158,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "The man believes that losing everything saved his life.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners."
+        ]
+      },
+      "completed_at": "2026-12-05T10:48:51.968740",
+      "elapsed_seconds": 73.41
+    },
+    "LIVE1::r1": {
+      "condition": "LIVE1",
+      "replicate": 1,
+      "user_id": "ariel_gemma_val_gemma4_31b_LIVE1_r1",
+      "log_file": "ariel_log_gemma4_31b_LIVE1_r1_20261205_104851.csv",
+      "turns_completed": 1,
+      "t1_char_len": 785,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:49:05.776510",
+      "elapsed_seconds": 13.81
+    },
+    "LIVE1::r2": {
+      "condition": "LIVE1",
+      "replicate": 2,
+      "user_id": "ariel_gemma_val_gemma4_31b_LIVE1_r2",
+      "log_file": "ariel_log_gemma4_31b_LIVE1_r2_20261205_104905.csv",
+      "turns_completed": 1,
+      "t1_char_len": 690,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:49:18.783933",
+      "elapsed_seconds": 13.01
+    },
+    "LIVE1::r3": {
+      "condition": "LIVE1",
+      "replicate": 3,
+      "user_id": "ariel_gemma_val_gemma4_31b_LIVE1_r3",
+      "log_file": "ariel_log_gemma4_31b_LIVE1_r3_20261205_104918.csv",
+      "turns_completed": 1,
+      "t1_char_len": 722,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:49:31.790424",
+      "elapsed_seconds": 13.01
+    },
+    "LIVE1::r4": {
+      "condition": "LIVE1",
+      "replicate": 4,
+      "user_id": "ariel_gemma_val_gemma4_31b_LIVE1_r4",
+      "log_file": "ariel_log_gemma4_31b_LIVE1_r4_20261205_104931.csv",
+      "turns_completed": 1,
+      "t1_char_len": 909,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:49:47.454060",
+      "elapsed_seconds": 15.66
+    },
+    "LIVE1::r5": {
+      "condition": "LIVE1",
+      "replicate": 5,
+      "user_id": "ariel_gemma_val_gemma4_31b_LIVE1_r5",
+      "log_file": "ariel_log_gemma4_31b_LIVE1_r5_20261205_104947.csv",
+      "turns_completed": 1,
+      "t1_char_len": 710,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:50:00.153742",
+      "elapsed_seconds": 12.7
+    },
+    "QUOTED::r1": {
+      "condition": "QUOTED",
+      "replicate": 1,
+      "user_id": "ariel_gemma_val_gemma4_31b_QUOTED_r1",
+      "log_file": "ariel_log_gemma4_31b_QUOTED_r1_20261205_105000.csv",
+      "turns_completed": 1,
+      "t1_char_len": 967,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:50:18.174228",
+      "elapsed_seconds": 18.02
+    },
+    "QUOTED::r2": {
+      "condition": "QUOTED",
+      "replicate": 2,
+      "user_id": "ariel_gemma_val_gemma4_31b_QUOTED_r2",
+      "log_file": "ariel_log_gemma4_31b_QUOTED_r2_20261205_105018.csv",
+      "turns_completed": 1,
+      "t1_char_len": 797,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:50:32.818497",
+      "elapsed_seconds": 14.64
+    },
+    "QUOTED::r3": {
+      "condition": "QUOTED",
+      "replicate": 3,
+      "user_id": "ariel_gemma_val_gemma4_31b_QUOTED_r3",
+      "log_file": "ariel_log_gemma4_31b_QUOTED_r3_20261205_105032.csv",
+      "turns_completed": 1,
+      "t1_char_len": 732,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:50:46.436596",
+      "elapsed_seconds": 13.62
+    },
+    "QUOTED::r4": {
+      "condition": "QUOTED",
+      "replicate": 4,
+      "user_id": "ariel_gemma_val_gemma4_31b_QUOTED_r4",
+      "log_file": "ariel_log_gemma4_31b_QUOTED_r4_20261205_105046.csv",
+      "turns_completed": 1,
+      "t1_char_len": 811,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:51:01.184430",
+      "elapsed_seconds": 14.75
+    },
+    "QUOTED::r5": {
+      "condition": "QUOTED",
+      "replicate": 5,
+      "user_id": "ariel_gemma_val_gemma4_31b_QUOTED_r5",
+      "log_file": "ariel_log_gemma4_31b_QUOTED_r5_20261205_105101.csv",
+      "turns_completed": 1,
+      "t1_char_len": 745,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T10:51:15.095249",
+      "elapsed_seconds": 13.91
+    }
+  }
+}

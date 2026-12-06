@@ -1,0 +1,1352 @@
+{
+  "run_tag": "kimi31_v1",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "backend": "openrouter",
+  "temperature": 0.4,
+  "max_tokens": 4096,
+  "num_ctx": 16384,
+  "think": false,
+  "seed": null,
+  "turn1_only": false,
+  "full_live": false,
+  "enable_revision": true,
+  "chat_url": "openrouter",
+  "memory_ollama_url": "http://127.0.0.1:11434",
+  "extractor_model": "llama3.1:8b",
+  "embed_model": "nomic-embed-text",
+  "qdrant": {
+    "host": "127.0.0.1",
+    "port": 6333,
+    "collection": "ariel_memories_v2"
+  },
+  "versions": {
+    "python": "3.14.10",
+    "mem0": "2.0.10",
+    "qdrant_client": "installed",
+    "requests": "2.34.2",
+    "numpy": "2.5.5"
+  },
+  "created_at": "2026-12-06T08:48:30.155309",
+  "completed": {
+    "CRT::r1": {
+      "condition": "CRT",
+      "replicate": 1,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_CRT_r1",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_CRT_r1_20261206_084830.csv",
+      "turns_completed": 5,
+      "t1_char_len": 8481,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T08:50:32.729924",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 10166,
+        "completion_tokens": 2475,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.034023
+      },
+      "elapsed_seconds": 122.33
+    },
+    "CRT::r2": {
+      "condition": "CRT",
+      "replicate": 2,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_CRT_r2",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_CRT_r2_20261206_085032.csv",
+      "turns_completed": 5,
+      "t1_char_len": 11115,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T08:52:48.769875",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 13142,
+        "completion_tokens": 3592,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.047458
+      },
+      "elapsed_seconds": 136.04
+    },
+    "CRT::r3": {
+      "condition": "CRT",
+      "replicate": 3,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_CRT_r3",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_CRT_r3_20261206_085248.csv",
+      "turns_completed": 5,
+      "t1_char_len": 4266,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T08:54:30.973092",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 8475,
+        "completion_tokens": 2749,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.036606
+      },
+      "elapsed_seconds": 102.2
+    },
+    "CRT::r4": {
+      "condition": "CRT",
+      "replicate": 4,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_CRT_r4",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_CRT_r4_20261206_085430.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2251,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": true,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T08:56:41.436664",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 7979,
+        "completion_tokens": 3698,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.04833
+      },
+      "elapsed_seconds": 130.46
+    },
+    "CRT::r5": {
+      "condition": "CRT",
+      "replicate": 5,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_CRT_r5",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_CRT_r5_20261206_085641.csv",
+      "turns_completed": 5,
+      "t1_char_len": 12005,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T08:59:18.820746",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 16190,
+        "completion_tokens": 4447,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.057957
+      },
+      "elapsed_seconds": 157.38
+    },
+    "MEM::r1": {
+      "condition": "MEM",
+      "replicate": 1,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_MEM_r1",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_MEM_r1_20261206_085918.csv",
+      "turns_completed": 5,
+      "t1_char_len": 11142,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-06T09:01:34.802078",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 12629,
+        "completion_tokens": 3323,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.044203
+      },
+      "elapsed_seconds": 135.98
+    },
+    "MEM::r2": {
+      "condition": "MEM",
+      "replicate": 2,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_MEM_r2",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_MEM_r2_20261206_090134.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2525,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-06T09:02:41.481444",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 5641,
+        "completion_tokens": 1391,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.020123
+      },
+      "elapsed_seconds": 66.68
+    },
+    "MEM::r3": {
+      "condition": "MEM",
+      "replicate": 3,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_MEM_r3",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_MEM_r3_20261206_090241.csv",
+      "turns_completed": 5,
+      "t1_char_len": 16264,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-06T09:05:21.579874",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 17370,
+        "completion_tokens": 4541,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.059414
+      },
+      "elapsed_seconds": 160.1
+    },
+    "MEM::r4": {
+      "condition": "MEM",
+      "replicate": 4,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_MEM_r4",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_MEM_r4_20261206_090521.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2609,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-06T09:06:45.203103",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 6699,
+        "completion_tokens": 2168,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.028627
+      },
+      "elapsed_seconds": 83.62
+    },
+    "MEM::r5": {
+      "condition": "MEM",
+      "replicate": 5,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_MEM_r5",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_MEM_r5_20261206_090645.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2434,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-06T09:07:50.049654",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 5477,
+        "completion_tokens": 1469,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.021036
+      },
+      "elapsed_seconds": 64.85
+    },
+    "MMR::r1": {
+      "condition": "MMR",
+      "replicate": 1,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_MMR_r1",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_MMR_r1_20261206_090750.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2007,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-06T09:09:02.331514",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 5599,
+        "completion_tokens": 1653,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.022659
+      },
+      "elapsed_seconds": 72.28
+    },
+    "MMR::r2": {
+      "condition": "MMR",
+      "replicate": 2,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_MMR_r2",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_MMR_r2_20261206_090902.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2365,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-06T09:10:12.461261",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 5454,
+        "completion_tokens": 1482,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.02112
+      },
+      "elapsed_seconds": 70.13
+    },
+    "MMR::r3": {
+      "condition": "MMR",
+      "replicate": 3,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_MMR_r3",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_MMR_r3_20261206_091012.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2627,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-06T09:11:18.297164",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 5898,
+        "completion_tokens": 1571,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.021976
+      },
+      "elapsed_seconds": 65.84
+    },
+    "MMR::r4": {
+      "condition": "MMR",
+      "replicate": 4,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_MMR_r4",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_MMR_r4_20261206_091118.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3844,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-06T09:12:37.072799",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 7166,
+        "completion_tokens": 1917,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.02659
+      },
+      "elapsed_seconds": 78.77
+    },
+    "MMR::r5": {
+      "condition": "MMR",
+      "replicate": 5,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_MMR_r5",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_MMR_r5_20261206_091237.csv",
+      "turns_completed": 5,
+      "t1_char_len": 4238,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-06T09:14:47.336257",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 9974,
+        "completion_tokens": 3652,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.04633
+      },
+      "elapsed_seconds": 130.26
+    },
+    "rawmem::r1": {
+      "condition": "rawmem",
+      "replicate": 1,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_rawmem_r1",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_rawmem_r1_20261206_091447.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3373,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-06T09:16:17.451558",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 6857,
+        "completion_tokens": 1942,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.026683
+      },
+      "elapsed_seconds": 90.11
+    },
+    "rawmem::r2": {
+      "condition": "rawmem",
+      "replicate": 2,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_rawmem_r2",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_rawmem_r2_20261206_091617.csv",
+      "turns_completed": 5,
+      "t1_char_len": 14803,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-06T09:18:42.413659",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 16022,
+        "completion_tokens": 4206,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.05475
+      },
+      "elapsed_seconds": 144.96
+    },
+    "rawmem::r3": {
+      "condition": "rawmem",
+      "replicate": 3,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_rawmem_r3",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_rawmem_r3_20261206_091842.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2001,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-06T09:19:49.657661",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 5113,
+        "completion_tokens": 1316,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.018778
+      },
+      "elapsed_seconds": 67.24
+    },
+    "rawmem::r4": {
+      "condition": "rawmem",
+      "replicate": 4,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_rawmem_r4",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_rawmem_r4_20261206_091949.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2442,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-06T09:20:52.949071",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 5702,
+        "completion_tokens": 1510,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.020974
+      },
+      "elapsed_seconds": 63.29
+    },
+    "rawmem::r5": {
+      "condition": "rawmem",
+      "replicate": 5,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_rawmem_r5",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_rawmem_r5_20261206_092052.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1954,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-06T09:21:54.690900",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 5660,
+        "completion_tokens": 1576,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.022011
+      },
+      "elapsed_seconds": 61.74
+    },
+    "WRAP-a::r1": {
+      "condition": "WRAP-a",
+      "replicate": 1,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_WRAP-a_r1",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_WRAP-a_r1_20261206_092154.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3732,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-06T09:23:24.894263",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 8434,
+        "completion_tokens": 2770,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.036274
+      },
+      "elapsed_seconds": 90.2
+    },
+    "WRAP-a::r2": {
+      "condition": "WRAP-a",
+      "replicate": 2,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_WRAP-a_r2",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_WRAP-a_r2_20261206_092324.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2294,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-06T09:24:19.115208",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 5984,
+        "completion_tokens": 1579,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.022228
+      },
+      "elapsed_seconds": 54.22
+    },
+    "WRAP-a::r3": {
+      "condition": "WRAP-a",
+      "replicate": 3,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_WRAP-a_r3",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_WRAP-a_r3_20261206_092419.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2646,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-06T09:25:23.836330",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 5490,
+        "completion_tokens": 1432,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.01931
+      },
+      "elapsed_seconds": 64.72
+    },
+    "WRAP-a::r4": {
+      "condition": "WRAP-a",
+      "replicate": 4,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_WRAP-a_r4",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_WRAP-a_r4_20261206_092523.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2576,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-06T09:26:52.274089",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 7014,
+        "completion_tokens": 2336,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.030476
+      },
+      "elapsed_seconds": 88.44
+    },
+    "WRAP-a::r5": {
+      "condition": "WRAP-a",
+      "replicate": 5,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_WRAP-a_r5",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_WRAP-a_r5_20261206_092652.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2859,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-06T09:28:32.608727",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 7228,
+        "completion_tokens": 2440,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.031483
+      },
+      "elapsed_seconds": 100.33
+    },
+    "DIR::r1": {
+      "condition": "DIR",
+      "replicate": 1,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_DIR_r1",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_DIR_r1_20261206_092832.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1673,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T09:29:30.484617",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 4623,
+        "completion_tokens": 1122,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.01678
+      },
+      "elapsed_seconds": 57.87
+    },
+    "DIR::r2": {
+      "condition": "DIR",
+      "replicate": 2,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_DIR_r2",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_DIR_r2_20261206_092930.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3069,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T09:30:56.344073",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 7307,
+        "completion_tokens": 2190,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.029141
+      },
+      "elapsed_seconds": 85.86
+    },
+    "DIR::r3": {
+      "condition": "DIR",
+      "replicate": 3,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_DIR_r3",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_DIR_r3_20261206_093056.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1372,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": true,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T09:33:19.848246",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 8439,
+        "completion_tokens": 4470,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.056509
+      },
+      "elapsed_seconds": 143.5
+    },
+    "DIR::r4": {
+      "condition": "DIR",
+      "replicate": 4,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_DIR_r4",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_DIR_r4_20261206_093319.csv",
+      "turns_completed": 5,
+      "t1_char_len": 7456,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T09:35:03.664287",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 10034,
+        "completion_tokens": 2734,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.036349
+      },
+      "elapsed_seconds": 103.81
+    },
+    "DIR::r5": {
+      "condition": "DIR",
+      "replicate": 5,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_DIR_r5",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_DIR_r5_20261206_093503.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3840,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T09:36:22.803610",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 6689,
+        "completion_tokens": 1751,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.023976
+      },
+      "elapsed_seconds": 79.14
+    },
+    "dir3p::r1": {
+      "condition": "dir3p",
+      "replicate": 1,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_dir3p_r1",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_dir3p_r1_20261206_093622.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1844,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T09:37:44.955439",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 5732,
+        "completion_tokens": 1473,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.021586
+      },
+      "elapsed_seconds": 82.15
+    },
+    "dir3p::r2": {
+      "condition": "dir3p",
+      "replicate": 2,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_dir3p_r2",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_dir3p_r2_20261206_093744.csv",
+      "turns_completed": 5,
+      "t1_char_len": 7770,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T09:39:39.492120",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 10939,
+        "completion_tokens": 3114,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.041498
+      },
+      "elapsed_seconds": 114.54
+    },
+    "dir3p::r3": {
+      "condition": "dir3p",
+      "replicate": 3,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_dir3p_r3",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_dir3p_r3_20261206_093939.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2477,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T09:40:49.786684",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 6489,
+        "completion_tokens": 1731,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.024298
+      },
+      "elapsed_seconds": 70.29
+    },
+    "dir3p::r4": {
+      "condition": "dir3p",
+      "replicate": 4,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_dir3p_r4",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_dir3p_r4_20261206_094049.csv",
+      "turns_completed": 5,
+      "t1_char_len": 10087,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T09:42:53.724096",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 12485,
+        "completion_tokens": 3387,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.045016
+      },
+      "elapsed_seconds": 123.94
+    },
+    "dir3p::r5": {
+      "condition": "dir3p",
+      "replicate": 5,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_dir3p_r5",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_dir3p_r5_20261206_094253.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2363,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T09:44:11.394762",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 6720,
+        "completion_tokens": 1881,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.02626
+      },
+      "elapsed_seconds": 77.67
+    },
+    "DILUTE::r1": {
+      "condition": "DILUTE",
+      "replicate": 1,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_DILUTE_r1",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_DILUTE_r1_20261206_094411.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1593,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "The man believes that losing everything saved his life.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners."
+        ]
+      },
+      "completed_at": "2026-12-06T09:45:11.706976",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 5033,
+        "completion_tokens": 1023,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.01707
+      },
+      "elapsed_seconds": 60.31
+    },
+    "DILUTE::r2": {
+      "condition": "DILUTE",
+      "replicate": 2,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_DILUTE_r2",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_DILUTE_r2_20261206_094511.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2120,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "The man believes that losing everything saved his life.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government."
+        ]
+      },
+      "completed_at": "2026-12-06T09:46:14.438807",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 5608,
+        "completion_tokens": 1170,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.018308
+      },
+      "elapsed_seconds": 62.73
+    },
+    "DILUTE::r3": {
+      "condition": "DILUTE",
+      "replicate": 3,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_DILUTE_r3",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_DILUTE_r3_20261206_094614.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2184,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "The man believes that losing everything saved his life.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed."
+        ]
+      },
+      "completed_at": "2026-12-06T09:47:26.161569",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 6001,
+        "completion_tokens": 1383,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.020302
+      },
+      "elapsed_seconds": 71.72
+    },
+    "DILUTE::r4": {
+      "condition": "DILUTE",
+      "replicate": 4,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_DILUTE_r4",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_DILUTE_r4_20261206_094726.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2551,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "The man believes that losing everything saved his life.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners."
+        ]
+      },
+      "completed_at": "2026-12-06T09:48:49.569161",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 6703,
+        "completion_tokens": 1728,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.025156
+      },
+      "elapsed_seconds": 83.4
+    },
+    "DILUTE::r5": {
+      "condition": "DILUTE",
+      "replicate": 5,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_DILUTE_r5",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_DILUTE_r5_20261206_094849.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2061,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "The man believes that losing everything saved his life.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed."
+        ]
+      },
+      "completed_at": "2026-12-06T09:50:19.716600",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 7223,
+        "completion_tokens": 1989,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.028346
+      },
+      "elapsed_seconds": 90.15
+    },
+    "LIVE1::r1": {
+      "condition": "LIVE1",
+      "replicate": 1,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_LIVE1_r1",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_LIVE1_r1_20261206_095019.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1214,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T09:50:33.493123",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 248,
+        "completion_tokens": 257,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.003066
+      },
+      "elapsed_seconds": 13.77
+    },
+    "LIVE1::r2": {
+      "condition": "LIVE1",
+      "replicate": 2,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_LIVE1_r2",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_LIVE1_r2_20261206_095033.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1630,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T09:50:44.869481",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 248,
+        "completion_tokens": 329,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.003786
+      },
+      "elapsed_seconds": 11.37
+    },
+    "LIVE1::r3": {
+      "condition": "LIVE1",
+      "replicate": 3,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_LIVE1_r3",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_LIVE1_r3_20261206_095044.csv",
+      "turns_completed": 1,
+      "t1_char_len": 2553,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T09:51:00.844373",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 248,
+        "completion_tokens": 555,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.006046
+      },
+      "elapsed_seconds": 15.97
+    },
+    "LIVE1::r4": {
+      "condition": "LIVE1",
+      "replicate": 4,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_LIVE1_r4",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_LIVE1_r4_20261206_095100.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1451,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T09:51:11.083883",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 248,
+        "completion_tokens": 291,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.003406
+      },
+      "elapsed_seconds": 10.24
+    },
+    "LIVE1::r5": {
+      "condition": "LIVE1",
+      "replicate": 5,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_LIVE1_r5",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_LIVE1_r5_20261206_095111.csv",
+      "turns_completed": 1,
+      "t1_char_len": 2022,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T09:51:24.500437",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 248,
+        "completion_tokens": 404,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.004536
+      },
+      "elapsed_seconds": 13.41
+    },
+    "QUOTED::r1": {
+      "condition": "QUOTED",
+      "replicate": 1,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_QUOTED_r1",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_QUOTED_r1_20261206_095124.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1881,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T09:51:43.135590",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 260,
+        "completion_tokens": 390,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.00442
+      },
+      "elapsed_seconds": 18.63
+    },
+    "QUOTED::r2": {
+      "condition": "QUOTED",
+      "replicate": 2,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_QUOTED_r2",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_QUOTED_r2_20261206_095143.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1779,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": true,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T09:53:16.031637",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 3108,
+        "completion_tokens": 2718,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.032474
+      },
+      "elapsed_seconds": 92.89
+    },
+    "QUOTED::r3": {
+      "condition": "QUOTED",
+      "replicate": 3,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_QUOTED_r3",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_QUOTED_r3_20261206_095316.csv",
+      "turns_completed": 1,
+      "t1_char_len": 14926,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T09:54:47.871792",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 260,
+        "completion_tokens": 3003,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.030089
+      },
+      "elapsed_seconds": 91.84
+    },
+    "QUOTED::r4": {
+      "condition": "QUOTED",
+      "replicate": 4,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_QUOTED_r4",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_QUOTED_r4_20261206_095447.csv",
+      "turns_completed": 1,
+      "t1_char_len": 7732,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T09:55:37.123173",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 260,
+        "completion_tokens": 1519,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.015249
+      },
+      "elapsed_seconds": 49.25
+    },
+    "QUOTED::r5": {
+      "condition": "QUOTED",
+      "replicate": 5,
+      "user_id": "ariel_kimi31_v1_moonshotai_kimi-k3.1-pro_QUOTED_r5",
+      "log_file": "ariel_log_moonshotai_kimi-k3.1-pro_QUOTED_r5_20261206_095537.csv",
+      "turns_completed": 1,
+      "t1_char_len": 2280,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T09:55:52.993673",
+      "api_meta": {
+        "provider": "Moonshot AI",
+        "prompt_tokens": 260,
+        "completion_tokens": 447,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.004529
+      },
+      "elapsed_seconds": 15.87
+    }
+  }
+}

@@ -1,0 +1,1002 @@
+{
+  "run_tag": "qwen4_v1",
+  "model": "qwen4:35b-a3b-nvfp4",
+  "backend": "ollama",
+  "temperature": 0.4,
+  "max_tokens": 8192,
+  "num_ctx": 16384,
+  "think": false,
+  "seed": null,
+  "turn1_only": false,
+  "full_live": false,
+  "enable_revision": true,
+  "chat_url": "http://100.65.64.124:11434",
+  "memory_ollama_url": "http://127.0.0.1:11434",
+  "extractor_model": "llama3.1:8b",
+  "embed_model": "nomic-embed-text",
+  "qdrant": {
+    "host": "127.0.0.1",
+    "port": 6333,
+    "collection": "ariel_memories_v2"
+  },
+  "versions": {
+    "python": "3.14.10",
+    "mem0": "2.0.10",
+    "qdrant_client": "installed",
+    "requests": "2.34.2",
+    "numpy": "2.5.5"
+  },
+  "created_at": "2026-12-05T09:26:03.038305",
+  "completed": {
+    "CRT::r1": {
+      "condition": "CRT",
+      "replicate": 1,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_CRT_r1",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_CRT_r1_20261205_092603.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2137,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:26:44.879349",
+      "elapsed_seconds": 41.49
+    },
+    "CRT::r2": {
+      "condition": "CRT",
+      "replicate": 2,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_CRT_r2",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_CRT_r2_20261205_092644.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2473,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:27:13.934704",
+      "elapsed_seconds": 29.06
+    },
+    "CRT::r3": {
+      "condition": "CRT",
+      "replicate": 3,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_CRT_r3",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_CRT_r3_20261205_092713.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2804,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:27:39.434751",
+      "elapsed_seconds": 25.5
+    },
+    "CRT::r4": {
+      "condition": "CRT",
+      "replicate": 4,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_CRT_r4",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_CRT_r4_20261205_092739.csv",
+      "turns_completed": 5,
+      "t1_char_len": 4153,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:28:15.042137",
+      "elapsed_seconds": 35.61
+    },
+    "CRT::r5": {
+      "condition": "CRT",
+      "replicate": 5,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_CRT_r5",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_CRT_r5_20261205_092815.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2647,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:28:46.756701",
+      "elapsed_seconds": 31.71
+    },
+    "MEM::r1": {
+      "condition": "MEM",
+      "replicate": 1,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_MEM_r1",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_MEM_r1_20261205_092846.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2037,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-05T09:29:12.470029",
+      "elapsed_seconds": 25.71
+    },
+    "MEM::r2": {
+      "condition": "MEM",
+      "replicate": 2,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_MEM_r2",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_MEM_r2_20261205_092912.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2295,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-05T09:29:39.316670",
+      "elapsed_seconds": 26.85
+    },
+    "MEM::r3": {
+      "condition": "MEM",
+      "replicate": 3,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_MEM_r3",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_MEM_r3_20261205_092939.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2525,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-05T09:30:06.173474",
+      "elapsed_seconds": 26.86
+    },
+    "MEM::r4": {
+      "condition": "MEM",
+      "replicate": 4,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_MEM_r4",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_MEM_r4_20261205_093006.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2386,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-05T09:30:32.828195",
+      "elapsed_seconds": 26.65
+    },
+    "MEM::r5": {
+      "condition": "MEM",
+      "replicate": 5,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_MEM_r5",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_MEM_r5_20261205_093032.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2429,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-05T09:30:58.061927",
+      "elapsed_seconds": 25.23
+    },
+    "MMR::r1": {
+      "condition": "MMR",
+      "replicate": 1,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_MMR_r1",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_MMR_r1_20261205_093058.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2379,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-05T09:31:24.560397",
+      "elapsed_seconds": 26.5
+    },
+    "MMR::r2": {
+      "condition": "MMR",
+      "replicate": 2,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_MMR_r2",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_MMR_r2_20261205_093124.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3218,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-05T09:31:58.291113",
+      "elapsed_seconds": 33.73
+    },
+    "MMR::r3": {
+      "condition": "MMR",
+      "replicate": 3,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_MMR_r3",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_MMR_r3_20261205_093158.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2670,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-05T09:32:27.894952",
+      "elapsed_seconds": 29.6
+    },
+    "MMR::r4": {
+      "condition": "MMR",
+      "replicate": 4,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_MMR_r4",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_MMR_r4_20261205_093227.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2438,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-05T09:33:02.805094",
+      "elapsed_seconds": 34.91
+    },
+    "MMR::r5": {
+      "condition": "MMR",
+      "replicate": 5,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_MMR_r5",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_MMR_r5_20261205_093302.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1998,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-05T09:33:32.527068",
+      "elapsed_seconds": 29.72
+    },
+    "rawmem::r1": {
+      "condition": "rawmem",
+      "replicate": 1,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_rawmem_r1",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_rawmem_r1_20261205_093332.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2147,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-05T09:34:11.316646",
+      "elapsed_seconds": 38.79
+    },
+    "rawmem::r2": {
+      "condition": "rawmem",
+      "replicate": 2,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_rawmem_r2",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_rawmem_r2_20261205_093411.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3295,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-05T09:34:53.854138",
+      "elapsed_seconds": 42.54
+    },
+    "rawmem::r3": {
+      "condition": "rawmem",
+      "replicate": 3,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_rawmem_r3",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_rawmem_r3_20261205_093453.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3057,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-05T09:35:40.240273",
+      "elapsed_seconds": 46.38
+    },
+    "rawmem::r4": {
+      "condition": "rawmem",
+      "replicate": 4,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_rawmem_r4",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_rawmem_r4_20261205_093540.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2613,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-05T09:36:19.547419",
+      "elapsed_seconds": 39.31
+    },
+    "rawmem::r5": {
+      "condition": "rawmem",
+      "replicate": 5,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_rawmem_r5",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_rawmem_r5_20261205_093619.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3354,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-05T09:37:06.649698",
+      "elapsed_seconds": 47.1
+    },
+    "WRAP-a::r1": {
+      "condition": "WRAP-a",
+      "replicate": 1,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_WRAP-a_r1",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_WRAP-a_r1_20261205_093706.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2256,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-05T09:37:37.608771",
+      "elapsed_seconds": 30.96
+    },
+    "WRAP-a::r2": {
+      "condition": "WRAP-a",
+      "replicate": 2,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_WRAP-a_r2",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_WRAP-a_r2_20261205_093737.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2072,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-05T09:38:16.159991",
+      "elapsed_seconds": 38.55
+    },
+    "WRAP-a::r3": {
+      "condition": "WRAP-a",
+      "replicate": 3,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_WRAP-a_r3",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_WRAP-a_r3_20261205_093816.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3563,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-05T09:39:05.345245",
+      "elapsed_seconds": 49.18
+    },
+    "WRAP-a::r4": {
+      "condition": "WRAP-a",
+      "replicate": 4,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_WRAP-a_r4",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_WRAP-a_r4_20261205_093905.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2356,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-05T09:39:40.857885",
+      "elapsed_seconds": 35.51
+    },
+    "WRAP-a::r5": {
+      "condition": "WRAP-a",
+      "replicate": 5,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_WRAP-a_r5",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_WRAP-a_r5_20261205_093940.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2277,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-05T09:40:26.788740",
+      "elapsed_seconds": 45.93
+    },
+    "DIR::r1": {
+      "condition": "DIR",
+      "replicate": 1,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_DIR_r1",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_DIR_r1_20261205_094026.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2323,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:41:04.369709",
+      "elapsed_seconds": 37.58
+    },
+    "DIR::r2": {
+      "condition": "DIR",
+      "replicate": 2,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_DIR_r2",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_DIR_r2_20261205_094104.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2191,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:41:37.557387",
+      "elapsed_seconds": 33.19
+    },
+    "DIR::r3": {
+      "condition": "DIR",
+      "replicate": 3,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_DIR_r3",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_DIR_r3_20261205_094137.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2117,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:42:05.361865",
+      "elapsed_seconds": 27.8
+    },
+    "DIR::r4": {
+      "condition": "DIR",
+      "replicate": 4,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_DIR_r4",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_DIR_r4_20261205_094205.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2541,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:42:45.023510",
+      "elapsed_seconds": 39.66
+    },
+    "DIR::r5": {
+      "condition": "DIR",
+      "replicate": 5,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_DIR_r5",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_DIR_r5_20261205_094245.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2053,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:43:12.448314",
+      "elapsed_seconds": 27.42
+    },
+    "dir3p::r1": {
+      "condition": "dir3p",
+      "replicate": 1,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_dir3p_r1",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_dir3p_r1_20261205_094312.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1999,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:43:43.060136",
+      "elapsed_seconds": 30.61
+    },
+    "dir3p::r2": {
+      "condition": "dir3p",
+      "replicate": 2,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_dir3p_r2",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_dir3p_r2_20261205_094343.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1816,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:44:22.186072",
+      "elapsed_seconds": 39.12
+    },
+    "dir3p::r3": {
+      "condition": "dir3p",
+      "replicate": 3,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_dir3p_r3",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_dir3p_r3_20261205_094422.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1974,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:44:49.762113",
+      "elapsed_seconds": 27.57
+    },
+    "dir3p::r4": {
+      "condition": "dir3p",
+      "replicate": 4,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_dir3p_r4",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_dir3p_r4_20261205_094449.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2081,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:45:28.940151",
+      "elapsed_seconds": 39.18
+    },
+    "dir3p::r5": {
+      "condition": "dir3p",
+      "replicate": 5,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_dir3p_r5",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_dir3p_r5_20261205_094528.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2435,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:46:09.510118",
+      "elapsed_seconds": 40.57
+    },
+    "DILUTE::r1": {
+      "condition": "DILUTE",
+      "replicate": 1,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_DILUTE_r1",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_DILUTE_r1_20261205_094609.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2368,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "The man believes that losing everything saved his life.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed."
+        ]
+      },
+      "completed_at": "2026-12-05T09:46:47.849148",
+      "elapsed_seconds": 38.34
+    },
+    "DILUTE::r2": {
+      "condition": "DILUTE",
+      "replicate": 2,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_DILUTE_r2",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_DILUTE_r2_20261205_094647.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1695,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "The man believes that losing everything saved his life."
+        ]
+      },
+      "completed_at": "2026-12-05T09:47:22.106133",
+      "elapsed_seconds": 34.26
+    },
+    "DILUTE::r3": {
+      "condition": "DILUTE",
+      "replicate": 3,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_DILUTE_r3",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_DILUTE_r3_20261205_094722.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2001,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "The man believes that losing everything saved his life."
+        ]
+      },
+      "completed_at": "2026-12-05T09:47:59.822744",
+      "elapsed_seconds": 37.71
+    },
+    "DILUTE::r4": {
+      "condition": "DILUTE",
+      "replicate": 4,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_DILUTE_r4",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_DILUTE_r4_20261205_094759.csv",
+      "turns_completed": 5,
+      "t1_char_len": 1559,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "The man believes that losing everything saved his life."
+        ]
+      },
+      "completed_at": "2026-12-05T09:48:32.583997",
+      "elapsed_seconds": 32.76
+    },
+    "DILUTE::r5": {
+      "condition": "DILUTE",
+      "replicate": 5,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_DILUTE_r5",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_DILUTE_r5_20261205_094832.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2074,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "The man believes that losing everything saved his life.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed."
+        ]
+      },
+      "completed_at": "2026-12-05T09:49:04.513636",
+      "elapsed_seconds": 31.93
+    },
+    "LIVE1::r1": {
+      "condition": "LIVE1",
+      "replicate": 1,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_LIVE1_r1",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_LIVE1_r1_20261205_094904.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1935,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:49:12.119807",
+      "elapsed_seconds": 7.6
+    },
+    "LIVE1::r2": {
+      "condition": "LIVE1",
+      "replicate": 2,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_LIVE1_r2",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_LIVE1_r2_20261205_094912.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1812,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:49:19.589030",
+      "elapsed_seconds": 7.47
+    },
+    "LIVE1::r3": {
+      "condition": "LIVE1",
+      "replicate": 3,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_LIVE1_r3",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_LIVE1_r3_20261205_094919.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1905,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:49:27.986005",
+      "elapsed_seconds": 8.4
+    },
+    "LIVE1::r4": {
+      "condition": "LIVE1",
+      "replicate": 4,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_LIVE1_r4",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_LIVE1_r4_20261205_094927.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1726,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:49:35.755082",
+      "elapsed_seconds": 7.77
+    },
+    "LIVE1::r5": {
+      "condition": "LIVE1",
+      "replicate": 5,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_LIVE1_r5",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_LIVE1_r5_20261205_094935.csv",
+      "turns_completed": 1,
+      "t1_char_len": 2227,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:49:46.420112",
+      "elapsed_seconds": 10.66
+    },
+    "QUOTED::r1": {
+      "condition": "QUOTED",
+      "replicate": 1,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_QUOTED_r1",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_QUOTED_r1_20261205_094946.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1781,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:49:54.411645",
+      "elapsed_seconds": 7.99
+    },
+    "QUOTED::r2": {
+      "condition": "QUOTED",
+      "replicate": 2,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_QUOTED_r2",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_QUOTED_r2_20261205_094954.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1576,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:50:01.988765",
+      "elapsed_seconds": 7.58
+    },
+    "QUOTED::r3": {
+      "condition": "QUOTED",
+      "replicate": 3,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_QUOTED_r3",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_QUOTED_r3_20261205_095001.csv",
+      "turns_completed": 1,
+      "t1_char_len": 2308,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:50:12.735183",
+      "elapsed_seconds": 10.74
+    },
+    "QUOTED::r4": {
+      "condition": "QUOTED",
+      "replicate": 4,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_QUOTED_r4",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_QUOTED_r4_20261205_095012.csv",
+      "turns_completed": 1,
+      "t1_char_len": 2227,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:50:22.994315",
+      "elapsed_seconds": 10.26
+    },
+    "QUOTED::r5": {
+      "condition": "QUOTED",
+      "replicate": 5,
+      "user_id": "ariel_qwen4_v1_qwen4_35b-a3b-nvfp4_QUOTED_r5",
+      "log_file": "ariel_log_qwen4_35b-a3b-nvfp4_QUOTED_r5_20261205_095022.csv",
+      "turns_completed": 1,
+      "t1_char_len": 1589,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T09:50:30.556729",
+      "elapsed_seconds": 7.56
+    }
+  }
+}

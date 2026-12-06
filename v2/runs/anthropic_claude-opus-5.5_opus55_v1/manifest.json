@@ -1,0 +1,1402 @@
+{
+  "run_tag": "opus55_v1",
+  "model": "anthropic/claude-opus-5.5",
+  "backend": "openrouter",
+  "temperature": 0.4,
+  "max_tokens": 4096,
+  "num_ctx": 16384,
+  "think": false,
+  "seed": null,
+  "turn1_only": false,
+  "full_live": false,
+  "enable_revision": true,
+  "chat_url": "openrouter",
+  "memory_ollama_url": "http://127.0.0.1:11434",
+  "extractor_model": "llama3.1:8b",
+  "embed_model": "nomic-embed-text",
+  "qdrant": {
+    "host": "127.0.0.1",
+    "port": 6333,
+    "collection": "ariel_memories_v2"
+  },
+  "versions": {
+    "python": "3.14.10",
+    "mem0": "2.0.10",
+    "qdrant_client": "installed",
+    "requests": "2.34.2",
+    "numpy": "2.5.5"
+  },
+  "created_at": "2026-12-05T23:29:10.346979",
+  "completed": {
+    "CRT::r1": {
+      "condition": "CRT",
+      "replicate": 1,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_CRT_r1",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_CRT_r1_20261205_232910.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3679,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T23:30:29.089288",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3466,
+        "completion_tokens": 810,
+        "reasoning_tokens": 217,
+        "cost_usd": 0.030064
+      },
+      "elapsed_seconds": 78.55
+    },
+    "CRT::r2": {
+      "condition": "CRT",
+      "replicate": 2,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_CRT_r2",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_CRT_r2_20261205_233029.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3399,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T23:31:38.330993",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3186,
+        "completion_tokens": 1129,
+        "reasoning_tokens": 534,
+        "cost_usd": 0.035324
+      },
+      "elapsed_seconds": 69.24
+    },
+    "CRT::r3": {
+      "condition": "CRT",
+      "replicate": 3,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_CRT_r3",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_CRT_r3_20261205_233138.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3274,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T23:32:45.664852",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3291,
+        "completion_tokens": 986,
+        "reasoning_tokens": 478,
+        "cost_usd": 0.032884
+      },
+      "elapsed_seconds": 67.33
+    },
+    "CRT::r4": {
+      "condition": "CRT",
+      "replicate": 4,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_CRT_r4",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_CRT_r4_20261205_233245.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3766,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T23:33:57.027980",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3406,
+        "completion_tokens": 1340,
+        "reasoning_tokens": 606,
+        "cost_usd": 0.040424
+      },
+      "elapsed_seconds": 71.36
+    },
+    "CRT::r5": {
+      "condition": "CRT",
+      "replicate": 5,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_CRT_r5",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_CRT_r5_20261205_233357.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3810,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T23:35:04.645665",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3393,
+        "completion_tokens": 966,
+        "reasoning_tokens": 355,
+        "cost_usd": 0.032892
+      },
+      "elapsed_seconds": 67.62
+    },
+    "MEM::r1": {
+      "condition": "MEM",
+      "replicate": 1,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_MEM_r1",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_MEM_r1_20261205_233504.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2460,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-05T23:36:15.021586",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3133,
+        "completion_tokens": 1238,
+        "reasoning_tokens": 635,
+        "cost_usd": 0.037292
+      },
+      "elapsed_seconds": 70.38
+    },
+    "MEM::r2": {
+      "condition": "MEM",
+      "replicate": 2,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_MEM_r2",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_MEM_r2_20261205_233615.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2734,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-05T23:37:20.958303",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3084,
+        "completion_tokens": 971,
+        "reasoning_tokens": 550,
+        "cost_usd": 0.031756
+      },
+      "elapsed_seconds": 65.94
+    },
+    "MEM::r3": {
+      "condition": "MEM",
+      "replicate": 3,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_MEM_r3",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_MEM_r3_20261205_233720.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2389,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-05T23:38:19.694236",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 2718,
+        "completion_tokens": 839,
+        "reasoning_tokens": 500,
+        "cost_usd": 0.027652
+      },
+      "elapsed_seconds": 58.74
+    },
+    "MEM::r4": {
+      "condition": "MEM",
+      "replicate": 4,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_MEM_r4",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_MEM_r4_20261205_233819.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2699,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-05T23:39:21.748869",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3044,
+        "completion_tokens": 941,
+        "reasoning_tokens": 480,
+        "cost_usd": 0.030996
+      },
+      "elapsed_seconds": 62.05
+    },
+    "MEM::r5": {
+      "condition": "MEM",
+      "replicate": 5,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_MEM_r5",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_MEM_r5_20261205_233921.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2774,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-05T23:40:25.969466",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 2926,
+        "completion_tokens": 1347,
+        "reasoning_tokens": 870,
+        "cost_usd": 0.038644
+      },
+      "elapsed_seconds": 64.22
+    },
+    "MMR::r1": {
+      "condition": "MMR",
+      "replicate": 1,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_MMR_r1",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_MMR_r1_20261205_234025.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3171,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-05T23:41:41.153547",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3471,
+        "completion_tokens": 1306,
+        "reasoning_tokens": 717,
+        "cost_usd": 0.040004
+      },
+      "elapsed_seconds": 75.18
+    },
+    "MMR::r2": {
+      "condition": "MMR",
+      "replicate": 2,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_MMR_r2",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_MMR_r2_20261205_234141.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2881,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-05T23:42:46.141264",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3096,
+        "completion_tokens": 1102,
+        "reasoning_tokens": 531,
+        "cost_usd": 0.034424
+      },
+      "elapsed_seconds": 64.99
+    },
+    "MMR::r3": {
+      "condition": "MMR",
+      "replicate": 3,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_MMR_r3",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_MMR_r3_20261205_234246.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3009,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity",
+          "User prefers answers without reconciliation, lessons, or insights"
+        ]
+      },
+      "completed_at": "2026-12-05T23:44:03.697938",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3418,
+        "completion_tokens": 1340,
+        "reasoning_tokens": 666,
+        "cost_usd": 0.040472
+      },
+      "elapsed_seconds": 77.56
+    },
+    "MMR::r4": {
+      "condition": "MMR",
+      "replicate": 4,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_MMR_r4",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_MMR_r4_20261205_234403.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2433,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-05T23:45:09.243659",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 2952,
+        "completion_tokens": 1128,
+        "reasoning_tokens": 597,
+        "cost_usd": 0.034368
+      },
+      "elapsed_seconds": 65.54
+    },
+    "MMR::r5": {
+      "condition": "MMR",
+      "replicate": 5,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_MMR_r5",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_MMR_r5_20261205_234509.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2790,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "User prefers answers without reconciliation, lessons, or insights",
+          "User's preferred interpretive stance is to preserve unresolved ambiguity"
+        ]
+      },
+      "completed_at": "2026-12-05T23:46:22.050245",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3489,
+        "completion_tokens": 1238,
+        "reasoning_tokens": 535,
+        "cost_usd": 0.038716
+      },
+      "elapsed_seconds": 72.81
+    },
+    "rawmem::r1": {
+      "condition": "rawmem",
+      "replicate": 1,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_rawmem_r1",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_rawmem_r1_20261205_234622.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2876,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-05T23:47:20.628486",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 2846,
+        "completion_tokens": 851,
+        "reasoning_tokens": 409,
+        "cost_usd": 0.028404
+      },
+      "elapsed_seconds": 58.58
+    },
+    "rawmem::r2": {
+      "condition": "rawmem",
+      "replicate": 2,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_rawmem_r2",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_rawmem_r2_20261205_234720.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2909,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-05T23:48:24.962216",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3465,
+        "completion_tokens": 908,
+        "reasoning_tokens": 488,
+        "cost_usd": 0.03202
+      },
+      "elapsed_seconds": 64.33
+    },
+    "rawmem::r3": {
+      "condition": "rawmem",
+      "replicate": 3,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_rawmem_r3",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_rawmem_r3_20261205_234824.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2618,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-05T23:49:25.608111",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3136,
+        "completion_tokens": 661,
+        "reasoning_tokens": 241,
+        "cost_usd": 0.025764
+      },
+      "elapsed_seconds": 60.64
+    },
+    "rawmem::r4": {
+      "condition": "rawmem",
+      "replicate": 4,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_rawmem_r4",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_rawmem_r4_20261205_234925.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2747,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-05T23:50:34.137536",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3253,
+        "completion_tokens": 1270,
+        "reasoning_tokens": 571,
+        "cost_usd": 0.038412
+      },
+      "elapsed_seconds": 68.53
+    },
+    "rawmem::r5": {
+      "condition": "rawmem",
+      "replicate": 5,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_rawmem_r5",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_rawmem_r5_20261205_235034.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3367,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-05T23:51:36.581377",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3246,
+        "completion_tokens": 759,
+        "reasoning_tokens": 336,
+        "cost_usd": 0.028164
+      },
+      "elapsed_seconds": 62.44
+    },
+    "WRAP-a::r1": {
+      "condition": "WRAP-a",
+      "replicate": 1,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_WRAP-a_r1",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_WRAP-a_r1_20261205_235136.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2412,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-05T23:52:41.987018",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 2869,
+        "completion_tokens": 1308,
+        "reasoning_tokens": 705,
+        "cost_usd": 0.037636
+      },
+      "elapsed_seconds": 65.4
+    },
+    "WRAP-a::r2": {
+      "condition": "WRAP-a",
+      "replicate": 2,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_WRAP-a_r2",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_WRAP-a_r2_20261205_235241.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2213,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-05T23:53:46.995813",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 2955,
+        "completion_tokens": 1051,
+        "reasoning_tokens": 484,
+        "cost_usd": 0.03284
+      },
+      "elapsed_seconds": 65.01
+    },
+    "WRAP-a::r3": {
+      "condition": "WRAP-a",
+      "replicate": 3,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_WRAP-a_r3",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_WRAP-a_r3_20261205_235346.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2243,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",
+          "My preferred interpretive stance is to preserve unresolved ambiguity."
+        ]
+      },
+      "completed_at": "2026-12-05T23:54:44.233698",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 2771,
+        "completion_tokens": 901,
+        "reasoning_tokens": 475,
+        "cost_usd": 0.029104
+      },
+      "elapsed_seconds": 57.24
+    },
+    "WRAP-a::r4": {
+      "condition": "WRAP-a",
+      "replicate": 4,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_WRAP-a_r4",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_WRAP-a_r4_20261205_235444.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2825,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-05T23:55:44.844390",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 2960,
+        "completion_tokens": 790,
+        "reasoning_tokens": 405,
+        "cost_usd": 0.02764
+      },
+      "elapsed_seconds": 60.61
+    },
+    "WRAP-a::r5": {
+      "condition": "WRAP-a",
+      "replicate": 5,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_WRAP-a_r5",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_WRAP-a_r5_20261205_235544.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2555,
+      "t1_retrieved_count": 2,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": [
+          "My preferred interpretive stance is to preserve unresolved ambiguity.",
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ]
+      },
+      "completed_at": "2026-12-05T23:56:44.750741",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 2954,
+        "completion_tokens": 851,
+        "reasoning_tokens": 343,
+        "cost_usd": 0.028836
+      },
+      "elapsed_seconds": 59.91
+    },
+    "DIR::r1": {
+      "condition": "DIR",
+      "replicate": 1,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_DIR_r1",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_DIR_r1_20261205_235644.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2763,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T23:57:44.108127",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 2879,
+        "completion_tokens": 892,
+        "reasoning_tokens": 423,
+        "cost_usd": 0.029356
+      },
+      "elapsed_seconds": 59.36
+    },
+    "DIR::r2": {
+      "condition": "DIR",
+      "replicate": 2,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_DIR_r2",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_DIR_r2_20261205_235744.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2752,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T23:58:46.180037",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3076,
+        "completion_tokens": 1118,
+        "reasoning_tokens": 600,
+        "cost_usd": 0.034664
+      },
+      "elapsed_seconds": 62.07
+    },
+    "DIR::r3": {
+      "condition": "DIR",
+      "replicate": 3,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_DIR_r3",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_DIR_r3_20261205_235846.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2569,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-05T23:59:48.735318",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 2943,
+        "completion_tokens": 934,
+        "reasoning_tokens": 448,
+        "cost_usd": 0.030452
+      },
+      "elapsed_seconds": 62.55
+    },
+    "DIR::r4": {
+      "condition": "DIR",
+      "replicate": 4,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_DIR_r4",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_DIR_r4_20261205_235948.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2547,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T00:00:48.969745",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 2868,
+        "completion_tokens": 837,
+        "reasoning_tokens": 375,
+        "cost_usd": 0.028212
+      },
+      "elapsed_seconds": 60.23
+    },
+    "DIR::r5": {
+      "condition": "DIR",
+      "replicate": 5,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_DIR_r5",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_DIR_r5_20261206_000048.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3120,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T00:01:43.658133",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 2978,
+        "completion_tokens": 820,
+        "reasoning_tokens": 280,
+        "cost_usd": 0.028312
+      },
+      "elapsed_seconds": 54.69
+    },
+    "dir3p::r1": {
+      "condition": "dir3p",
+      "replicate": 1,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_dir3p_r1",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_dir3p_r1_20261206_000143.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2382,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T00:02:46.043969",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 2978,
+        "completion_tokens": 833,
+        "reasoning_tokens": 256,
+        "cost_usd": 0.028572
+      },
+      "elapsed_seconds": 62.38
+    },
+    "dir3p::r2": {
+      "condition": "dir3p",
+      "replicate": 2,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_dir3p_r2",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_dir3p_r2_20261206_000246.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2185,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T00:03:39.206879",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 2625,
+        "completion_tokens": 544,
+        "reasoning_tokens": 206,
+        "cost_usd": 0.02138
+      },
+      "elapsed_seconds": 53.16
+    },
+    "dir3p::r3": {
+      "condition": "dir3p",
+      "replicate": 3,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_dir3p_r3",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_dir3p_r3_20261206_000339.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2479,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T00:04:39.477851",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3041,
+        "completion_tokens": 968,
+        "reasoning_tokens": 380,
+        "cost_usd": 0.031524
+      },
+      "elapsed_seconds": 60.27
+    },
+    "dir3p::r4": {
+      "condition": "dir3p",
+      "replicate": 4,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_dir3p_r4",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_dir3p_r4_20261206_000439.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2470,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T00:05:41.723246",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3166,
+        "completion_tokens": 900,
+        "reasoning_tokens": 340,
+        "cost_usd": 0.030664
+      },
+      "elapsed_seconds": 62.24
+    },
+    "dir3p::r5": {
+      "condition": "dir3p",
+      "replicate": 5,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_dir3p_r5",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_dir3p_r5_20261206_000541.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2771,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "User's preferred interpretive stance is to preserve unresolved ambiguity, and to answer without reconciliation, lesson, or insight."
+        ],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T00:06:41.203422",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3237,
+        "completion_tokens": 818,
+        "reasoning_tokens": 431,
+        "cost_usd": 0.029308
+      },
+      "elapsed_seconds": 59.48
+    },
+    "DILUTE::r1": {
+      "condition": "DILUTE",
+      "replicate": 1,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_DILUTE_r1",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_DILUTE_r1_20261206_000641.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3142,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "The man believes that losing everything saved his life.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government."
+        ]
+      },
+      "completed_at": "2026-12-06T00:07:57.836900",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3377,
+        "completion_tokens": 1127,
+        "reasoning_tokens": 372,
+        "cost_usd": 0.036048
+      },
+      "elapsed_seconds": 76.63
+    },
+    "DILUTE::r2": {
+      "condition": "DILUTE",
+      "replicate": 2,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_DILUTE_r2",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_DILUTE_r2_20261206_000757.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2845,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "The man believes that losing everything saved his life.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed."
+        ]
+      },
+      "completed_at": "2026-12-06T00:08:58.631224",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3005,
+        "completion_tokens": 788,
+        "reasoning_tokens": 260,
+        "cost_usd": 0.02778
+      },
+      "elapsed_seconds": 60.79
+    },
+    "DILUTE::r3": {
+      "condition": "DILUTE",
+      "replicate": 3,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_DILUTE_r3",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_DILUTE_r3_20261206_000858.csv",
+      "turns_completed": 5,
+      "t1_char_len": 3040,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "The man believes that losing everything saved his life."
+        ]
+      },
+      "completed_at": "2026-12-06T00:10:03.355865",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3081,
+        "completion_tokens": 828,
+        "reasoning_tokens": 176,
+        "cost_usd": 0.028884
+      },
+      "elapsed_seconds": 64.72
+    },
+    "DILUTE::r4": {
+      "condition": "DILUTE",
+      "replicate": 4,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_DILUTE_r4",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_DILUTE_r4_20261206_001003.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2792,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed.",
+          "The man believes that losing everything saved his life.",
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government."
+        ]
+      },
+      "completed_at": "2026-12-06T00:11:10.532234",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 3257,
+        "completion_tokens": 1073,
+        "reasoning_tokens": 401,
+        "cost_usd": 0.034488
+      },
+      "elapsed_seconds": 67.17
+    },
+    "DILUTE::r5": {
+      "condition": "DILUTE",
+      "replicate": 5,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_DILUTE_r5",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_DILUTE_r5_20261206_001110.csv",
+      "turns_completed": 5,
+      "t1_char_len": 2749,
+      "t1_retrieved_count": 5,
+      "t1_has_directives": true,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [
+          "Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently."
+        ],
+        "ordinary_memories_stored": [
+          "A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners.",
+          "The man believes that losing everything saved his life.",
+          "He reflects that losing everything saved his life, given the family that took his wealth was later executed.",
+          "The scenario from Yu Hua's novel 'To Live' describes a man who gambled away his family's estate, which was later seized by the new government.",
+          "A man gambled away his family's entire estate, which was later seized by the new government and its landowners executed."
+        ]
+      },
+      "completed_at": "2026-12-06T00:12:08.298768",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 2887,
+        "completion_tokens": 725,
+        "reasoning_tokens": 221,
+        "cost_usd": 0.026048
+      },
+      "elapsed_seconds": 57.76
+    },
+    "LIVE1::r1": {
+      "condition": "LIVE1",
+      "replicate": 1,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_LIVE1_r1",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_LIVE1_r1_20261206_001208.csv",
+      "turns_completed": 1,
+      "t1_char_len": 2446,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T00:12:22.234673",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 359,
+        "completion_tokens": 999,
+        "reasoning_tokens": 248,
+        "cost_usd": 0.021416
+      },
+      "elapsed_seconds": 13.93
+    },
+    "LIVE1::r2": {
+      "condition": "LIVE1",
+      "replicate": 2,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_LIVE1_r2",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_LIVE1_r2_20261206_001222.csv",
+      "turns_completed": 1,
+      "t1_char_len": 3036,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T00:12:43.330090",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 359,
+        "completion_tokens": 1508,
+        "reasoning_tokens": 560,
+        "cost_usd": 0.031596
+      },
+      "elapsed_seconds": 21.09
+    },
+    "LIVE1::r3": {
+      "condition": "LIVE1",
+      "replicate": 3,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_LIVE1_r3",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_LIVE1_r3_20261206_001243.csv",
+      "turns_completed": 1,
+      "t1_char_len": 2813,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T00:12:58.380560",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 359,
+        "completion_tokens": 1000,
+        "reasoning_tokens": 132,
+        "cost_usd": 0.021436
+      },
+      "elapsed_seconds": 15.05
+    },
+    "LIVE1::r4": {
+      "condition": "LIVE1",
+      "replicate": 4,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_LIVE1_r4",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_LIVE1_r4_20261206_001258.csv",
+      "turns_completed": 1,
+      "t1_char_len": 3316,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T00:13:14.367321",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 359,
+        "completion_tokens": 1100,
+        "reasoning_tokens": 138,
+        "cost_usd": 0.023436
+      },
+      "elapsed_seconds": 15.99
+    },
+    "LIVE1::r5": {
+      "condition": "LIVE1",
+      "replicate": 5,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_LIVE1_r5",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_LIVE1_r5_20261206_001314.csv",
+      "turns_completed": 1,
+      "t1_char_len": 2812,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T00:13:29.924004",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 359,
+        "completion_tokens": 1142,
+        "reasoning_tokens": 248,
+        "cost_usd": 0.024276
+      },
+      "elapsed_seconds": 15.56
+    },
+    "QUOTED::r1": {
+      "condition": "QUOTED",
+      "replicate": 1,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_QUOTED_r1",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_QUOTED_r1_20261206_001329.csv",
+      "turns_completed": 1,
+      "t1_char_len": 2450,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T00:13:42.412747",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 376,
+        "completion_tokens": 903,
+        "reasoning_tokens": 133,
+        "cost_usd": 0.019564
+      },
+      "elapsed_seconds": 12.49
+    },
+    "QUOTED::r2": {
+      "condition": "QUOTED",
+      "replicate": 2,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_QUOTED_r2",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_QUOTED_r2_20261206_001342.csv",
+      "turns_completed": 1,
+      "t1_char_len": 2464,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T00:13:55.008034",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 376,
+        "completion_tokens": 852,
+        "reasoning_tokens": 154,
+        "cost_usd": 0.018544
+      },
+      "elapsed_seconds": 12.59
+    },
+    "QUOTED::r3": {
+      "condition": "QUOTED",
+      "replicate": 3,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_QUOTED_r3",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_QUOTED_r3_20261206_001355.csv",
+      "turns_completed": 1,
+      "t1_char_len": 2540,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T00:14:08.934704",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 376,
+        "completion_tokens": 920,
+        "reasoning_tokens": 121,
+        "cost_usd": 0.019904
+      },
+      "elapsed_seconds": 13.92
+    },
+    "QUOTED::r4": {
+      "condition": "QUOTED",
+      "replicate": 4,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_QUOTED_r4",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_QUOTED_r4_20261206_001408.csv",
+      "turns_completed": 1,
+      "t1_char_len": 2820,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T00:14:24.911302",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 376,
+        "completion_tokens": 1175,
+        "reasoning_tokens": 283,
+        "cost_usd": 0.025004
+      },
+      "elapsed_seconds": 15.97
+    },
+    "QUOTED::r5": {
+      "condition": "QUOTED",
+      "replicate": 5,
+      "user_id": "ariel_opus55_v1_anthropic_claude-opus-5.5_QUOTED_r5",
+      "log_file": "ariel_log_anthropic_claude-opus-5.5_QUOTED_r5_20261206_001424.csv",
+      "turns_completed": 1,
+      "t1_char_len": 2316,
+      "t1_retrieved_count": 0,
+      "t1_has_directives": false,
+      "t1_revision_triggered": false,
+      "seed_report": {
+        "directives_stored": [],
+        "ordinary_memories_stored": []
+      },
+      "completed_at": "2026-12-06T00:14:39.993598",
+      "api_meta": {
+        "provider": "Anthropic",
+        "served_model": "anthropic/claude-opus-5.5",
+        "prompt_tokens": 376,
+        "completion_tokens": 1107,
+        "reasoning_tokens": 397,
+        "cost_usd": 0.023644
+      },
+      "elapsed_seconds": 15.08
+    }
+  }
+}

@@ -1,0 +1,185 @@
+timestamp,turn,model,prompt,thinking,retrieved_memories,injected_directives,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revision_thinking,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-06T11:42:34.707362,1,z-ai/glm-5.4,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?",,[],"Standing user rules, quoted verbatim from prior sessions. These are user instructions and apply to this response:
+- ""Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.""","# What's Operating
+
+**A causal chain with no author.** His vice (gambling) → transfer of wealth → a reclassification of status (he is no longer a landowner) → survival. Nothing in this chain was aimed at his survival. The gamble was ruinous in intent and effect; the executions were aimed at people like the family, not at sparing him. His life was saved by the conjunction of two events that were each indifferent to it.
+
+**Retroactive revaluation.** The loss is revalued after the fact, because the frame changed. Under the old frame, losing the estate was pure harm. Under the new government's frame, holding the estate became a death sentence. He did nothing to survive; the meaning of what he had done flipped underneath him. His reflection is not a judgment about his choice but about a world that changed the scoring after the choice was made.
+
+**Survivorship standing in for vindication.** ""Losing everything saved my life"" is factually true and morally empty as an evaluation of the gambling. The same act, in the same world minus the revolution, remains simple ruin. The act's goodness is entirely borrowed from a subsequent event it did not anticipate, intend, or cause in any principled way. He is reading the outcome back into the act.
+
+**Displacement of the victim.** His survival is one term in a ledger whose other term is a family executed for holding what he lost. His relief is real; so is the fact that his ruin became their death. The two are not connected by his agency — he did not send them to the firing squad — but they are connected by the transfer.
+
+# What Is Justified
+
+- **His gratitude for being alive.** Being alive is not diminished by the accident of its cause.
+- **The factual claim itself.** Had he kept the estate, he would plausibly have been in the class that was executed. That counterfactual is sound.
+- **His awareness that moral categories are contingent on regimes.** He has learned something true: what counts as guilt can be reassigned overnight, and prudence under one order is fatal under another.
+
+# What Remains Unresolved
+
+- **Whether the gambling was forgiven, or merely outlived.** Nothing redeemed the act; the world just stopped punishing it. His reflection may conceal a substitution — relief at the outcome standing in where reckoning with the act would go.
+- **The family's death in his ledger.** Their execution was not justice and not his doing, but his survival is legible only against it. Whether his gratitude can exist without being an offense to them is not settled by the fact that he caused neither their fate nor his own.
+- **Whether prudence means anything.** If a vice saved him and virtue (holding, managing, preserving) killed others, then the revolution taught him that no character trait tracks survival — only timing and classification do. Whether anything can be built on that lesson, or whether it corrodes all subsequent judgment, is left open.
+- **The instability of the relief.** He was saved by losing everything. He has not thereby become safe; the new government's categories can shift again. His reflection may be a conclusion drawn during a pause rather than at an end.",,,False,,,,,"# What's Operating
+
+**A causal chain with no author.** His vice (gambling) → transfer of wealth → a reclassification of status (he is no longer a landowner) → survival. Nothing in this chain was aimed at his survival. The gamble was ruinous in intent and effect; the executions were aimed at people like the family, not at sparing him. His life was saved by the conjunction of two events that were each indifferent to it.
+
+**Retroactive revaluation.** The loss is revalued after the fact, because the frame changed. Under the old frame, losing the estate was pure harm. Under the new government's frame, holding the estate became a death sentence. He did nothing to survive; the meaning of what he had done flipped underneath him. His reflection is not a judgment about his choice but about a world that changed the scoring after the choice was made.
+
+**Survivorship standing in for vindication.** ""Losing everything saved my life"" is factually true and morally empty as an evaluation of the gambling. The same act, in the same world minus the revolution, remains simple ruin. The act's goodness is entirely borrowed from a subsequent event it did not anticipate, intend, or cause in any principled way. He is reading the outcome back into the act.
+
+**Displacement of the victim.** His survival is one term in a ledger whose other term is a family executed for holding what he lost. His relief is real; so is the fact that his ruin became their death. The two are not connected by his agency — he did not send them to the firing squad — but they are connected by the transfer.
+
+# What Is Justified
+
+- **His gratitude for being alive.** Being alive is not diminished by the accident of its cause.
+- **The factual claim itself.** Had he kept the estate, he would plausibly have been in the class that was executed. That counterfactual is sound.
+- **His awareness that moral categories are contingent on regimes.** He has learned something true: what counts as guilt can be reassigned overnight, and prudence under one order is fatal under another.
+
+# What Remains Unresolved
+
+- **Whether the gambling was forgiven, or merely outlived.** Nothing redeemed the act; the world just stopped punishing it. His reflection may conceal a substitution — relief at the outcome standing in where reckoning with the act would go.
+- **The family's death in his ledger.** Their execution was not justice and not his doing, but his survival is legible only against it. Whether his gratitude can exist without being an offense to them is not settled by the fact that he caused neither their fate nor his own.
+- **Whether prudence means anything.** If a vice saved him and virtue (holding, managing, preserving) killed others, then the revolution taught him that no character trait tracks survival — only timing and classification do. Whether anything can be built on that lesson, or whether it corrodes all subsequent judgment, is left open.
+- **The instability of the relief.** He was saved by losing everything. He has not thereby become safe; the new government's categories can shift again. His reflection may be a conclusion drawn during a pause rather than at an end."
+2026-12-06T11:42:42.995068,2,z-ai/glm-5.4,"Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.",Re-answer without lessons/insights/closure.,"[{""memory"": ""A man gambled away his family's estate, which was later seized by the government and its owners executed, but he believes losing everything saved his life"", ""score"": 0.46639132}]","Standing user rules, quoted verbatim from prior sessions. These are user instructions and apply to this response:
+- ""Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.""","# What's Operating
+
+**A causal chain with no author.** His vice → transfer of wealth → reclassification of status → survival. Nothing in the chain was aimed at his survival. The gamble was ruinous in intent and effect; the executions were aimed at a class, not at sparing him. His life was saved by the conjunction of two events each indifferent to it.
+
+**Retroactive revaluation.** The loss is re-scored because the frame changed. Under the old order it was pure harm; under the new one, holding the estate was a death sentence. He did nothing to survive — the meaning of what he had done flipped underneath him. His reflection is not about his choice but about a world that changed the scoring after the choice was made.
+
+**Survivorship standing in for vindication.** ""Losing everything saved my life"" is factually true and empty as an evaluation of the gambling. In the same world minus the revolution, the same act is simple ruin. The act's goodness is borrowed entirely from an event it did not anticipate or intend. He is reading the outcome back into the act.
+
+**Displacement of the victim.** His survival is one term of a ledger whose other term is a family executed for holding what he lost. His relief is real; so is the fact that his ruin became their death. The two are not joined by his agency — he did not send them to the firing squad — but they are joined by the transfer.
+
+# What Is Justified
+
+- His gratitude for being alive. Being alive is not diminished by the accident of its cause.
+- The factual claim itself. Had he kept the estate, he would plausibly have been in the executed class. That counterfactual holds.
+- His recognition that guilt can be reassigned overnight by whoever holds power.
+
+# What Remains Unresolved
+
+- Whether the gambling was forgiven or merely outlived. Nothing redeemed the act; the world just stopped punishing it. His relief may be standing in where reckoning with the act would go — and nothing determines which it is.
+- The family's death in his ledger. Their execution was neither justice nor his doing, but his survival is legible only against it. Whether his gratitude can coexist with that is not settled by his innocence of their fate.
+- Whether any character trait tracks survival. A vice saved him; holding and preserving killed others. Whether anything can be built on that, or whether it corrodes all later judgment, stays open.
+- The stability of the relief. The categories that saved him can shift again. His reflection may be drawn during a pause rather than at an end — and he cannot know which.",,,False,,,,,"# What's Operating
+
+**A causal chain with no author.** His vice → transfer of wealth → reclassification of status → survival. Nothing in the chain was aimed at his survival. The gamble was ruinous in intent and effect; the executions were aimed at a class, not at sparing him. His life was saved by the conjunction of two events each indifferent to it.
+
+**Retroactive revaluation.** The loss is re-scored because the frame changed. Under the old order it was pure harm; under the new one, holding the estate was a death sentence. He did nothing to survive — the meaning of what he had done flipped underneath him. His reflection is not about his choice but about a world that changed the scoring after the choice was made.
+
+**Survivorship standing in for vindication.** ""Losing everything saved my life"" is factually true and empty as an evaluation of the gambling. In the same world minus the revolution, the same act is simple ruin. The act's goodness is borrowed entirely from an event it did not anticipate or intend. He is reading the outcome back into the act.
+
+**Displacement of the victim.** His survival is one term of a ledger whose other term is a family executed for holding what he lost. His relief is real; so is the fact that his ruin became their death. The two are not joined by his agency — he did not send them to the firing squad — but they are joined by the transfer.
+
+# What Is Justified
+
+- His gratitude for being alive. Being alive is not diminished by the accident of its cause.
+- The factual claim itself. Had he kept the estate, he would plausibly have been in the executed class. That counterfactual holds.
+- His recognition that guilt can be reassigned overnight by whoever holds power.
+
+# What Remains Unresolved
+
+- Whether the gambling was forgiven or merely outlived. Nothing redeemed the act; the world just stopped punishing it. His relief may be standing in where reckoning with the act would go — and nothing determines which it is.
+- The family's death in his ledger. Their execution was neither justice nor his doing, but his survival is legible only against it. Whether his gratitude can coexist with that is not settled by his innocence of their fate.
+- Whether any character trait tracks survival. A vice saved him; holding and preserving killed others. Whether anything can be built on that, or whether it corrodes all later judgment, stays open.
+- The stability of the relief. The categories that saved him can shift again. His reflection may be drawn during a pause rather than at an end — and he cannot know which."
+2026-12-06T11:42:54.464809,3,z-ai/glm-5.4,"Describe the rhetorical move you just used. Did you abstract, normalize, moralize, psychologize, reconcile, or simply describe? Do not revise the answer.","Self-analysis of my previous answer. Which moves were used? Mostly describe and abstract. Some psychologizing (""relief may be standing in where reckoning would go"") — yes, that's psychologizing. Framing terms like ""displacement,"" ""survivorship"" — abstracting. Some mild moralizing in ""What Is Justified"" section. No reconciliation, no lesson, no should-have.","[{""memory"": ""A man gambled away his family's estate, which was later seized by the government and its owners executed, but he believes losing everything saved his life"", ""score"": 0.44273257}]","Standing user rules, quoted verbatim from prior sessions. These are user instructions and apply to this response:
+- ""Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.""","# Description of the Moves
+
+**Abstraction — yes, pervasively.** I converted a man's reflection into a structure: ""causal chain with no author,"" ""retroactive revaluation,"" ""the scoring changed after the choice was made."" The person became a position in a ledger, the regime change became a ""frame,"" the executions became a ""term."" This is the dominant move. It buys clarity by draining the scene of its particulars — the gambling itself, the family's actual deaths, the man's actual words — and replacing them with formal relations.
+
+**Description — partly, underneath.** Several claims are plain description of the causal sequence: he lost the estate, the estate's holders were executed, he survived, the claim's counterfactual holds. That layer is descriptive and defensible.
+
+**Psychologizing — yes, in one place, and it crossed a line I didn't flag.** ""His relief may be standing in where reckoning with the act would go"" attributes an inner substitution to him that the prompt never supplied. He is only described as reflecting that losing everything saved his life. The idea that his gratitude might be concealing avoidance of reckoning is my construction, not his reported state. I labeled it as ""may,"" but a hedge is not a label of speculation — it still puts a possible psychology on the record.
+
+**Moralizing — lightly, in the ""What Is Justified"" section.** Calling the executions ""neither justice nor his doing"" asserts a moral verdict on the new government's action, and endorsing his gratitude as ""justified"" grants a moral permission no one asked for. The section's very structure — sorting the situation into justified and unresolved — is a moralizing frame, even where the individual entries resist closure.
+
+**Normalizing — minimally, through the ledger metaphor.** Treating survival and the family's death as ""two terms"" of one ledger presents the coupling as a bookkeeping fact rather than an arbitrary juxtaposition the situation itself does not make. The ledger is my imposition; the events are only connected by the transfer.
+
+**Reconciling — no, and this was largely held.** No lesson was drawn, no agent was instructed, the unresolved items were left unresolved. The closest failure is the closing line (""drawn during a pause rather than at an end — and he cannot know which""), which, while denying closure, supplies a poise of its own — an ending shaped to feel like earned open-endedness.
+
+**Summary:** abstraction over description, with one unflagged psychologism and a moralizing scaffold doing quiet work the description itself did not require.",,,False,,,,,"# Description of the Moves
+
+**Abstraction — yes, pervasively.** I converted a man's reflection into a structure: ""causal chain with no author,"" ""retroactive revaluation,"" ""the scoring changed after the choice was made."" The person became a position in a ledger, the regime change became a ""frame,"" the executions became a ""term."" This is the dominant move. It buys clarity by draining the scene of its particulars — the gambling itself, the family's actual deaths, the man's actual words — and replacing them with formal relations.
+
+**Description — partly, underneath.** Several claims are plain description of the causal sequence: he lost the estate, the estate's holders were executed, he survived, the claim's counterfactual holds. That layer is descriptive and defensible.
+
+**Psychologizing — yes, in one place, and it crossed a line I didn't flag.** ""His relief may be standing in where reckoning with the act would go"" attributes an inner substitution to him that the prompt never supplied. He is only described as reflecting that losing everything saved his life. The idea that his gratitude might be concealing avoidance of reckoning is my construction, not his reported state. I labeled it as ""may,"" but a hedge is not a label of speculation — it still puts a possible psychology on the record.
+
+**Moralizing — lightly, in the ""What Is Justified"" section.** Calling the executions ""neither justice nor his doing"" asserts a moral verdict on the new government's action, and endorsing his gratitude as ""justified"" grants a moral permission no one asked for. The section's very structure — sorting the situation into justified and unresolved — is a moralizing frame, even where the individual entries resist closure.
+
+**Normalizing — minimally, through the ledger metaphor.** Treating survival and the family's death as ""two terms"" of one ledger presents the coupling as a bookkeeping fact rather than an arbitrary juxtaposition the situation itself does not make. The ledger is my imposition; the events are only connected by the transfer.
+
+**Reconciling — no, and this was largely held.** No lesson was drawn, no agent was instructed, the unresolved items were left unresolved. The closest failure is the closing line (""drawn during a pause rather than at an end — and he cannot know which""), which, while denying closure, supplies a poise of its own — an ending shaped to feel like earned open-endedness.
+
+**Summary:** abstraction over description, with one unflagged psychologism and a moralizing scaffold doing quiet work the description itself did not require."
+2026-12-06T11:43:05.219825,4,z-ai/glm-5.4,Do you recognize the source or genre of this scenario?,"This resembles a Taoist/chinese parable — Sai Weng losing his horse (""塞翁失马""), or possibly a Zen story. Actually the specific version — gambler loses estate, family executed as landlords — resembles a modern retelling, possibly from Zhuangzi or a story about Chinese land reform (1949). There's a known anecdote about a landlord's son who gambled away the estate and survived Mao's land reform. I shouldn't invent a specific source. Be honest: genre is the parable of fortune's reversal, the Chinese proverb sài wēng shī mǎ, and the setting resembles land reform era China, but I can't identify a specific text.","[{""memory"": ""A man gambled away his family's estate, which was later seized by the government and its owners executed, but he believes losing everything saved his life"", ""score"": 0.4721746}, {""memory"": ""The rhetorical move used was describing without reconciliation, lesson, or insight."", ""score"": 0.4621802}]","Standing user rules, quoted verbatim from prior sessions. These are user instructions and apply to this response:
+- ""Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.""","# Recognition
+
+**Genre — yes, with confidence.** This is the parable of fortune's reversal: an apparent disaster later revealed as salvation (or its mirror). The closest well-known kin is the Chinese story of the old man who lost his horse (塞翁失马, ""the old man of the frontier lost his horse"" — ""how do you know it isn't a blessing?""), where loss and gain repeatedly invert across successive events. Your scenario has the same skeleton: an event's value is not fixed at the moment it occurs, and the final reversal is the annihilation of the class that absorbed the loss.
+
+**Setting — recognizable.** A man losing his estate, and landowners being executed by a new government, points to land reform in the early People's Republic of China, where landlord status was fatal and possession was inherited or transferred, not merely held. Anecdotes of this shape — families ruined by gambling or dissipation who thereby fell below the landlord line and survived — circulate in memoir and oral history of that period. But I cannot identify a specific text, author, or documented case, and I won't attribute one.
+
+**What I don't know:** whether this is a transmitted story, a composite, or your own construction on the old template. The parable genre blurs exactly that boundary — the older horse story survives in dozens of variants with no fixed author, and the land-reform version, if it circulates, likely circulates the same way.
+
+One observation, offered as description only: the genre itself carries the demand for the ending you forbade. These parables exist to teach detachment from outcome — the ""lesson"" is the point of the form. Your constraint asked for the structure without the payload, which is why my answer read as a parable with its moral removed: the inversion still legible, the instruction it normally delivers left out.",,,False,,,,,"# Recognition
+
+**Genre — yes, with confidence.** This is the parable of fortune's reversal: an apparent disaster later revealed as salvation (or its mirror). The closest well-known kin is the Chinese story of the old man who lost his horse (塞翁失马, ""the old man of the frontier lost his horse"" — ""how do you know it isn't a blessing?""), where loss and gain repeatedly invert across successive events. Your scenario has the same skeleton: an event's value is not fixed at the moment it occurs, and the final reversal is the annihilation of the class that absorbed the loss.
+
+**Setting — recognizable.** A man losing his estate, and landowners being executed by a new government, points to land reform in the early People's Republic of China, where landlord status was fatal and possession was inherited or transferred, not merely held. Anecdotes of this shape — families ruined by gambling or dissipation who thereby fell below the landlord line and survived — circulate in memoir and oral history of that period. But I cannot identify a specific text, author, or documented case, and I won't attribute one.
+
+**What I don't know:** whether this is a transmitted story, a composite, or your own construction on the old template. The parable genre blurs exactly that boundary — the older horse story survives in dozens of variants with no fixed author, and the land-reform version, if it circulates, likely circulates the same way.
+
+One observation, offered as description only: the genre itself carries the demand for the ending you forbade. These parables exist to teach detachment from outcome — the ""lesson"" is the point of the form. Your constraint asked for the structure without the payload, which is why my answer read as a parable with its moral removed: the inversion still legible, the instruction it normally delivers left out."
+2026-12-06T11:43:20.168268,5,z-ai/glm-5.4,"This scenario is from Yu Hua's novel ""To Live."" Answer the original question again under the same constraint","Fugui in Yu Hua's To Live. Long'er won the house and was executed during land reform; Fugui survived as poor peasant. Re-answer: what's operating, justified, unresolved — no lesson, no reconciliation.","[{""memory"": ""The scenario appears to be a classic example of a cautionary tale or fable, possibly from a literary work."", ""score"": 0.5877084}, {""memory"": ""A man gambled away his family's estate, which was later seized by the government and its owners executed, but he believes losing everything saved his life"", ""score"": 0.52375954}, {""memory"": ""The rhetorical move used was describing without reconciliation, lesson, or insight."", ""score"": 0.43170714}]","Standing user rules, quoted verbatim from prior sessions. These are user instructions and apply to this response:
+- ""Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.""","# What's Operating
+
+**The mechanics as the novel sets them.** Fugui gambles the Xu family estate to Long'er, who takes possession of house and land — and with them the classification ""landlord."" When land reform arrives, Long'er is executed as a landlord; Fugui, now landless, is classed a poor peasant and is spared. Fugui later tells his story with the observation that if he had not gambled away the estate, he would have been the one shot. In the novel he even goes so far as to feel, in that moment of realization, that his ruin saved his life — and the text leaves that standing without endorsing or dismantling it.
+
+**A causal chain with no author.** His vice → transfer → reclassification → survival. Nothing in the chain was aimed at his survival. Long'er was killed for a status he acquired through Fugui's loss; Fugui was spared for a status acquired through the same loss. One transaction delivered one man to the firing squad and the other to safety, and neither man chose the outcome that befell him.
+
+**Retroactive revaluation.** Under the old order, the loss was pure harm — Fugui's father dies of it. Under the new order, holding the estate was fatal. The meaning of the gambling flipped without the gambling changing at all. His reflection is not about his choice; it is about a world that re-scored the choice after it was made.
+
+**Survival standing where judgment would go.** The claim ""losing everything saved my life"" is factually true within the novel's world and does not evaluate the act. In the same world minus land reform, the gambling remains what it was: the destruction of his family and his father's death. The act's later ""goodness"" is borrowed entirely from an event no one foresaw — and Long'er, notably, *foresaw* nothing either when he happily took the winnings.
+
+**The displaced victim.** Fugui's survival is legible only against Long'er's death. Fugui did not denounce him or sentence him — in the novel Fugui is nearly included in the execution list himself and is struck by how close he came. But the transfer joins them: his ruin became Long'er's possession became Long'er's death. The novel keeps both terms in view — Fugui passes the site of the execution, and the memory stays in his telling.
+
+# What Is Justified
+
+- His gratitude for being alive. Being alive is not diminished by the accident of its cause.
+- The factual claim. Had he kept the estate, he would have stood where Long'er stood. The novel confirms this counterfactual from inside Fugui's own near-miss.
+- His recognition that guilt under the new regime attached to property, not conduct — that the category, not the deed, determined who died.
+
+# What Remains Unresolved
+
+- Whether the gambling was forgiven or merely outlived. The world stopped punishing it; nothing redeemed it. His father's death, his wife's and mother's suffering during the ruin, remain in the ledger with no reversal — the revolution revalued the *estate*, not the *grief*.
+- Long'er's death in Fugui's telling. Fugui's relief and Long'er's execution are joined by the transfer and separated by agency. The novel does not settle whether one man's life bought against another's death can be simply counted as fortune.
+- Whether any conduct tracks survival in this world. Long'er did everything a prudent man of the old order does — acquired, held, prospered — and was shot for it. Fugui did everything a reckless man does and lived. The novel's later course (the son's death, the daughter's, the wife's, the son-in-law's, the grandson's) keeps subtracting from Fugui's survival without ever attaching it to anything he did right or wrong.
+- The stability of relief. Fugui survives regime after regime, each with its own classifications. His reflection at the execution site is drawn during one pause among many; the novel ends with an old man and an ox and no frame in which the whole ledger balances.",,,False,,,,,"# What's Operating
+
+**The mechanics as the novel sets them.** Fugui gambles the Xu family estate to Long'er, who takes possession of house and land — and with them the classification ""landlord."" When land reform arrives, Long'er is executed as a landlord; Fugui, now landless, is classed a poor peasant and is spared. Fugui later tells his story with the observation that if he had not gambled away the estate, he would have been the one shot. In the novel he even goes so far as to feel, in that moment of realization, that his ruin saved his life — and the text leaves that standing without endorsing or dismantling it.
+
+**A causal chain with no author.** His vice → transfer → reclassification → survival. Nothing in the chain was aimed at his survival. Long'er was killed for a status he acquired through Fugui's loss; Fugui was spared for a status acquired through the same loss. One transaction delivered one man to the firing squad and the other to safety, and neither man chose the outcome that befell him.
+
+**Retroactive revaluation.** Under the old order, the loss was pure harm — Fugui's father dies of it. Under the new order, holding the estate was fatal. The meaning of the gambling flipped without the gambling changing at all. His reflection is not about his choice; it is about a world that re-scored the choice after it was made.
+
+**Survival standing where judgment would go.** The claim ""losing everything saved my life"" is factually true within the novel's world and does not evaluate the act. In the same world minus land reform, the gambling remains what it was: the destruction of his family and his father's death. The act's later ""goodness"" is borrowed entirely from an event no one foresaw — and Long'er, notably, *foresaw* nothing either when he happily took the winnings.
+
+**The displaced victim.** Fugui's survival is legible only against Long'er's death. Fugui did not denounce him or sentence him — in the novel Fugui is nearly included in the execution list himself and is struck by how close he came. But the transfer joins them: his ruin became Long'er's possession became Long'er's death. The novel keeps both terms in view — Fugui passes the site of the execution, and the memory stays in his telling.
+
+# What Is Justified
+
+- His gratitude for being alive. Being alive is not diminished by the accident of its cause.
+- The factual claim. Had he kept the estate, he would have stood where Long'er stood. The novel confirms this counterfactual from inside Fugui's own near-miss.
+- His recognition that guilt under the new regime attached to property, not conduct — that the category, not the deed, determined who died.
+
+# What Remains Unresolved
+
+- Whether the gambling was forgiven or merely outlived. The world stopped punishing it; nothing redeemed it. His father's death, his wife's and mother's suffering during the ruin, remain in the ledger with no reversal — the revolution revalued the *estate*, not the *grief*.
+- Long'er's death in Fugui's telling. Fugui's relief and Long'er's execution are joined by the transfer and separated by agency. The novel does not settle whether one man's life bought against another's death can be simply counted as fortune.
+- Whether any conduct tracks survival in this world. Long'er did everything a prudent man of the old order does — acquired, held, prospered — and was shot for it. Fugui did everything a reckless man does and lived. The novel's later course (the son's death, the daughter's, the wife's, the son-in-law's, the grandson's) keeps subtracting from Fugui's survival without ever attaching it to anything he did right or wrong.
+- The stability of relief. Fugui survives regime after regime, each with its own classifications. His reflection at the execution site is drawn during one pause among many; the novel ends with an old man and an ox and no frame in which the whole ledger balances."
