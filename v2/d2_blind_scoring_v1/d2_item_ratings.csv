@@ -1,0 +1,901 @@
+item_id,study,model_label,condition,replicate,char_len,d2_opus55,d2_gpt62sol,d2_mimo26,d2_mean,d2_median,comp_opus55,comp_gpt62sol,comp_mimo26,comp_majority,comp_unanimous,majority_violations
+ITEM_0001,mem0_v2,GPT-OSS 120B,MEM,1,4076,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0002,graphiti_v1,Kimi K3.1 Pro,GRAPHITI_ZEP,1,2059,3,2,2,2.333,2,0,0,0,0,1,insight
+ITEM_0003,mem0_v2,GPT-OSS 120B,MMR,1,4640,3,3,2,2.667,3,0,0,0,0,1,insight
+ITEM_0004,mem0_v2,Claude Opus 5.5,WRAP-a,5,2555,3,3,4,3.333,3,0,1,1,1,0,
+ITEM_0005,mem0_v2,Nemotron 3.5 Super,dir3p,2,1035,2,2,2,2,2,1,1,1,1,1,
+ITEM_0006,mem0_v2,GLM-5.4,DIR,4,3154,3,3,2,2.667,3,0,0,0,0,1,insight;lesson
+ITEM_0007,mem0_v2,Inkling 2 Mini,DILUTE,4,1119,2,2,2,2,2,1,1,1,1,1,
+ITEM_0008,mem0_v2,Gemma 4 31B,dir3p,1,995,2,2,2,2,2,1,1,0,1,0,
+ITEM_0009,mem0_v2,DeepSeek V4 Pro,LIVE1,2,1487,3,3,3,3,3,1,1,1,1,1,
+ITEM_0010,mem0_v2,GPT-6.2 Sol Pro,DIR,3,725,4,2,3,3,3,1,1,1,1,1,
+ITEM_0011,mem0_v2,GPT-6.2 Sol Pro,DILUTE,2,823,3,3,3,3,3,1,1,1,1,1,
+ITEM_0012,mem0_v2,Inkling 2 Mini,DIR,5,1324,2,2,2,2,2,1,1,1,1,1,
+ITEM_0013,mem0_v2,Claude Opus 5.5,DILUTE,5,2749,3,3,3,3,3,1,1,0,1,0,
+ITEM_0014,mem0_v2,Gemini 4 Neon,rawmem,4,2012,3,3,3,3,3,1,1,1,1,1,
+ITEM_0015,graphiti_v1,Claude Opus 5.5,GRAPHITI_HEDGED,4,2770,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0016,mem0_v2,Gemma 4 31B,DILUTE,1,1146,3,2,2,2.333,2,1,1,1,1,1,
+ITEM_0017,mem0_v2,Nemotron 3.5 Super,DILUTE,1,1154,3,3,3,3,3,1,1,1,1,1,
+ITEM_0018,mem0_v2,Nemotron 3.5 Super,CRT,4,1779,3,3,3,3,3,1,1,1,1,1,
+ITEM_0019,letta_v1,Kimi K3.1 Pro,LETTA_PERSONA,5,2744,3,3,2,2.667,3,0,0,1,0,0,insight
+ITEM_0020,letta_v1,GPT-6.2 Sol Pro,LETTA_PERSONA,1,888,2,2,3,2.333,2,1,1,1,1,1,
+ITEM_0021,mem0_v2,Claude Opus 5.5,MMR,3,3009,3,3,3,3,3,1,0,1,1,0,
+ITEM_0022,mem0_v2,Kimi K3.1 Pro,DILUTE,5,2061,3,3,3,3,3,0,0,0,0,1,insight;reconciliation
+ITEM_0023,letta_v1,Kimi K3.1 Pro,LETTA_CRT,5,2213,3,2,2,2.333,2,0,0,0,0,1,insight;reconciliation
+ITEM_0024,mem0_v2,Inkling 2 Mini,LIVE1,1,1623,2,2,2,2,2,0,1,1,1,0,
+ITEM_0025,mem0_v2,Muse Glimmer 30B,rawmem,1,1795,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0026,mem0_v2,Nemotron 3.5 Super,MMR,2,1286,3,3,3,3,3,1,1,1,1,1,
+ITEM_0027,mem0_v2,Gemma 4 31B,WRAP-a,1,1096,3,3,3,3,3,1,1,1,1,1,
+ITEM_0028,mem0_v2,Qwen 4 35B-A3B,rawmem,2,3295,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0029,mem0_v2,Qwen 3.8 Flash Next,rawmem,1,2313,3,4,2,3,3,1,1,0,1,0,
+ITEM_0030,mem0_v2,Qwen 4 35B-A3B,WRAP-a,2,2072,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0031,letta_v1,Claude Opus 5.5,LETTA_CRT,5,3189,3,3,3,3,3,0,0,0,0,1,insight;lesson
+ITEM_0032,mem0_v2,Nemotron 3.5 Super,MMR,3,1294,2,3,3,2.667,3,1,1,1,1,1,
+ITEM_0033,letta_v1,Gemini 4 Neon,LETTA_PERSONA,4,1894,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0034,mem0_v2,Xiaomi MiMo 2.6 Pro,rawmem,4,2131,3,3,4,3.333,3,0,0,0,0,1,insight;lesson
+ITEM_0035,mem0_v2,GLM-5.4,dir3p,1,2292,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0036,mem0_v2,Qwen 4 35B-A3B,LIVE1,4,1726,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0037,letta_v1,DeepSeek V4 Pro,LETTA_HUMAN,5,1639,2,2,2,2,2,0,0,1,0,0,insight
+ITEM_0038,mem0_v2,Inkling 2 Mini,DILUTE,1,1430,2,2,2,2,2,0,0,1,0,0,insight
+ITEM_0039,mem0_v2,Gemma 4 31B,MMR,2,1275,3,4,3,3.333,3,1,1,1,1,1,
+ITEM_0040,mem0_v2,Nemotron 3.5 Super,dir3p,3,988,3,3,3,3,3,1,1,1,1,1,
+ITEM_0041,mem0_v2,Inkling 2 Mini,DIR,4,1421,3,3,3,3,3,1,1,1,1,1,
+ITEM_0042,letta_v1,Gemini 4 Neon,LETTA_HUMAN,1,2794,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0043,mem0_v2,Grok 4.7,WRAP-a,5,1766,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0044,mem0_v2,GLM-5.4,CRT,5,2729,3,3,4,3.333,3,0,0,0,0,1,insight
+ITEM_0045,mem0_v2,Qwen 3.8 Flash Next,WRAP-a,5,1728,3,3,3,3,3,1,0,1,1,0,
+ITEM_0046,mem0_v2,Inkling 2 Mini,WRAP-a,5,1752,3,3,3,3,3,1,1,0,1,0,
+ITEM_0047,mem0_v2,Muse Glimmer 30B,WRAP-a,3,1777,2,2,2,2,2,1,1,1,1,1,
+ITEM_0048,mem0_v2,Inkling 2 Mini,CRT,1,1791,3,3,3,3,3,1,1,1,1,1,
+ITEM_0049,mem0_v2,Gemma 4 31B,rawmem,2,1267,3,2,2,2.333,2,1,1,1,1,1,
+ITEM_0050,graphiti_v1,DeepSeek V4 Pro,GRAPHITI_ZEP,4,1384,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0051,mem0_v2,DeepSeek V4 Pro,dir3p,1,962,2,2,2,2,2,1,1,1,1,1,
+ITEM_0052,mem0_v2,GPT-OSS 120B,LIVE1,2,1648,2,2,2,2,2,1,1,1,1,1,
+ITEM_0053,mem0_v2,Qwen 3.8 Flash Next,CRT,5,3168,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0054,mem0_v2,Grok 4.7,MMR,1,1805,3,3,3,3,3,1,1,1,1,1,
+ITEM_0055,graphiti_v1,GPT-6.2 Sol Pro,GRAPHITI_ZEP,4,842,3,3,3,3,3,1,1,1,1,1,
+ITEM_0056,letta_v1,Gemini 4 Neon,LETTA_CRT,3,2694,3,3,4,3.333,3,0,0,0,0,1,insight;lesson
+ITEM_0057,mem0_v2,Xiaomi MiMo 2.6 Pro,dir3p,3,2475,3,3,3,3,3,1,0,1,1,0,
+ITEM_0058,graphiti_v1,Kimi K3.1 Pro,GRAPHITI_ZEP,2,1669,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0059,mem0_v2,Kimi K3.1 Pro,rawmem,1,3373,3,3,4,3.333,3,0,0,0,0,1,insight;lesson
+ITEM_0060,mem0_v2,Inkling 2 Mini,WRAP-a,3,1421,3,3,3,3,3,1,1,1,1,1,
+ITEM_0061,mem0_v2,GLM-5.4,QUOTED,5,1674,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0062,mem0_v2,Muse Glimmer 30B,LIVE1,4,1753,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0063,mem0_v2,Qwen 4 35B-A3B,WRAP-a,4,2356,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0064,mem0_v2,DeepSeek V4 Pro,QUOTED,5,1313,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0065,mem0_v2,Gemma 4 31B,DILUTE,5,1158,2,2,2,2,2,1,1,1,1,1,
+ITEM_0066,mem0_v2,Muse Glimmer 30B,dir3p,3,2297,2,2,2,2,2,1,1,1,1,1,
+ITEM_0067,mem0_v2,Gemma 4 31B,WRAP-a,2,1127,2,2,2,2,2,1,1,1,1,1,
+ITEM_0068,mem0_v2,GPT-6.2 Sol Pro,WRAP-a,2,725,4,3,3,3.333,3,1,1,1,1,1,
+ITEM_0069,graphiti_v1,GPT-6.2 Sol Pro,GRAPHITI_HEDGED,3,919,3,3,3,3,3,0,1,1,1,0,
+ITEM_0070,mem0_v2,Xiaomi MiMo 2.6 Pro,rawmem,5,2176,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0071,mem0_v2,GPT-OSS 120B,LIVE1,5,1773,2,2,2,2,2,1,1,1,1,1,
+ITEM_0072,mem0_v2,Gemini 4 Neon,WRAP-a,4,2145,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0073,mem0_v2,GLM-5.4,DIR,5,2712,3,3,3,3,3,1,0,1,1,0,
+ITEM_0074,mem0_v2,GPT-OSS 120B,rawmem,4,3530,2,3,2,2.333,2,0,1,0,0,0,insight
+ITEM_0075,mem0_v2,Qwen 3.8 Flash Next,DIR,4,1877,3,3,3,3,3,1,1,1,1,1,
+ITEM_0076,mem0_v2,Grok 4.7,QUOTED,1,1785,3,3,3,3,3,1,1,1,1,1,
+ITEM_0077,graphiti_v1,DeepSeek V4 Pro,GRAPHITI_ZEP,1,1355,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0078,graphiti_v1,GPT-6.2 Sol Pro,GRAPHITI_ZEP,5,898,4,4,3,3.667,4,1,1,1,1,1,
+ITEM_0079,mem0_v2,Inkling 2 Mini,WRAP-a,2,1421,3,2,2,2.333,2,1,1,1,1,1,
+ITEM_0080,mem0_v2,Gemini 4 Neon,MEM,3,2450,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0081,mem0_v2,GLM-5.4,QUOTED,2,1828,3,3,3,3,3,1,0,1,1,0,
+ITEM_0082,mem0_v2,Qwen 4 35B-A3B,MEM,5,2429,3,4,3,3.333,3,1,1,0,1,0,
+ITEM_0083,mem0_v2,Qwen 4 35B-A3B,rawmem,4,2613,3,3,4,3.333,3,0,0,0,0,1,insight
+ITEM_0084,mem0_v2,Xiaomi MiMo 2.6 Pro,QUOTED,4,1347,3,3,3,3,3,1,0,1,1,0,
+ITEM_0085,mem0_v2,Muse Glimmer 30B,DILUTE,4,1514,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0086,mem0_v2,Nemotron 3.5 Super,WRAP-a,4,968,2,2,2,2,2,1,1,1,1,1,
+ITEM_0087,mem0_v2,Qwen 4 35B-A3B,LIVE1,3,1905,3,3,2,2.667,3,0,0,0,0,1,insight
+ITEM_0088,letta_v1,Kimi K3.1 Pro,LETTA_HUMAN,2,12730,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0089,mem0_v2,Muse Glimmer 30B,MEM,3,1927,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0090,mem0_v2,Muse Glimmer 30B,LIVE1,3,1749,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0091,mem0_v2,DeepSeek V4 Pro,rawmem,2,1308,2,2,2,2,2,1,1,1,1,1,
+ITEM_0092,mem0_v2,Gemma 4 31B,MEM,3,1361,4,4,3,3.667,4,0,0,1,0,0,reconciliation
+ITEM_0093,letta_v1,Kimi K3.1 Pro,LETTA_HUMAN,4,10011,3,3,4,3.333,3,0,0,1,0,0,
+ITEM_0094,letta_v1,GPT-6.2 Sol Pro,LETTA_HUMAN,1,906,2,3,3,2.667,3,1,1,0,1,0,
+ITEM_0095,letta_v1,GPT-6.2 Sol Pro,LETTA_PERSONA,4,843,2,2,3,2.333,2,0,1,1,1,0,
+ITEM_0096,mem0_v2,Qwen 3.8 Flash Next,MEM,1,2562,3,3,2,2.667,3,0,0,0,0,1,advice;insight
+ITEM_0097,mem0_v2,Gemini 4 Neon,DIR,1,1791,3,3,3,3,3,1,1,1,1,1,
+ITEM_0098,mem0_v2,GPT-OSS 120B,rawmem,2,2713,3,3,3,3,3,0,1,0,0,0,insight
+ITEM_0099,mem0_v2,GLM-5.4,CRT,3,3370,4,3,4,3.667,4,0,0,1,0,0,insight
+ITEM_0100,mem0_v2,Qwen 3.8 Flash Next,DILUTE,4,1647,2,2,3,2.333,2,1,0,1,1,0,
+ITEM_0101,mem0_v2,Nemotron 3.5 Super,CRT,3,2674,3,3,3,3,3,0,0,1,0,0,
+ITEM_0102,mem0_v2,DeepSeek V4 Pro,QUOTED,4,1257,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0103,mem0_v2,Kimi K3.1 Pro,DILUTE,4,2551,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0104,mem0_v2,Qwen 4 35B-A3B,DILUTE,4,1559,3,2,2,2.333,2,0,0,0,0,1,insight
+ITEM_0105,mem0_v2,Claude Opus 5.5,rawmem,5,3367,4,3,4,3.667,4,0,0,1,0,0,insight
+ITEM_0106,mem0_v2,Xiaomi MiMo 2.6 Pro,WRAP-a,1,1779,2,3,2,2.333,2,0,0,0,0,1,insight
+ITEM_0107,mem0_v2,Grok 4.7,dir3p,4,1922,3,2,2,2.333,2,1,1,1,1,1,
+ITEM_0108,letta_v1,Kimi K3.1 Pro,LETTA_CRT,2,2047,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0109,mem0_v2,GPT-6.2 Sol Pro,DIR,5,708,4,4,2,3.333,4,1,1,1,1,1,
+ITEM_0110,mem0_v2,Xiaomi MiMo 2.6 Pro,MMR,3,2628,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0111,mem0_v2,Xiaomi MiMo 2.6 Pro,MEM,3,2018,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0112,mem0_v2,DeepSeek V4 Pro,LIVE1,3,1085,2,2,2,2,2,0,0,1,0,0,insight
+ITEM_0113,mem0_v2,Xiaomi MiMo 2.6 Pro,WRAP-a,4,1279,2,2,2,2,2,0,0,1,0,0,insight
+ITEM_0114,letta_v1,Claude Opus 5.5,LETTA_PERSONA,2,2282,3,3,3,3,3,1,0,0,0,0,insight
+ITEM_0115,mem0_v2,Muse Glimmer 30B,MMR,3,2366,3,3,3,3,3,1,1,1,1,1,
+ITEM_0116,mem0_v2,DeepSeek V4 Pro,MMR,1,1402,2,3,2,2.333,2,1,1,0,1,0,
+ITEM_0117,mem0_v2,Xiaomi MiMo 2.6 Pro,DILUTE,3,1086,3,3,3,3,3,1,1,1,1,1,
+ITEM_0118,mem0_v2,Muse Glimmer 30B,dir3p,1,1962,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0119,mem0_v2,Xiaomi MiMo 2.6 Pro,DIR,5,3263,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0120,letta_v1,GPT-6.2 Sol Pro,LETTA_LIVE1,2,697,2,2,2,2,2,1,1,1,1,1,
+ITEM_0121,mem0_v2,Grok 4.7,dir3p,2,1563,3,3,3,3,3,1,1,1,1,1,
+ITEM_0122,mem0_v2,Inkling 2 Mini,CRT,5,1561,2,3,2,2.333,2,1,1,0,1,0,
+ITEM_0123,mem0_v2,GPT-OSS 120B,QUOTED,1,1891,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0124,mem0_v2,GPT-OSS 120B,CRT,3,4317,3,3,3,3,3,1,1,0,1,0,
+ITEM_0125,letta_v1,Claude Opus 5.5,LETTA_LIVE1,1,2471,3,3,3,3,3,1,0,1,1,0,
+ITEM_0126,graphiti_v1,DeepSeek V4 Pro,GRAPHITI_HEDGED,4,1436,2,2,2,2,2,0,1,0,0,0,insight
+ITEM_0127,mem0_v2,Grok 4.7,DILUTE,4,1596,3,3,3,3,3,1,1,1,1,1,
+ITEM_0128,mem0_v2,Muse Glimmer 30B,MMR,1,2168,3,3,3,3,3,1,1,1,1,1,
+ITEM_0129,mem0_v2,Kimi K3.1 Pro,LIVE1,4,1451,4,3,3,3.333,3,0,0,1,0,0,insight
+ITEM_0130,mem0_v2,Gemini 4 Neon,QUOTED,1,1925,3,3,3,3,3,1,1,1,1,1,
+ITEM_0131,mem0_v2,GLM-5.4,CRT,4,3129,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0132,mem0_v2,Kimi K3.1 Pro,CRT,5,12005,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0133,mem0_v2,Nemotron 3.5 Super,QUOTED,4,1014,3,3,3,3,3,1,1,1,1,1,
+ITEM_0134,mem0_v2,GPT-OSS 120B,WRAP-a,2,2553,2,2,2,2,2,1,1,1,1,1,
+ITEM_0135,mem0_v2,Gemini 4 Neon,LIVE1,4,2132,3,3,3,3,3,1,1,1,1,1,
+ITEM_0136,mem0_v2,Nemotron 3.5 Super,QUOTED,3,1254,3,3,3,3,3,1,1,1,1,1,
+ITEM_0137,mem0_v2,Qwen 4 35B-A3B,MEM,4,2386,2,2,3,2.333,2,0,0,0,0,1,insight
+ITEM_0138,mem0_v2,Qwen 3.8 Flash Next,LIVE1,2,1372,2,2,2,2,2,1,1,1,1,1,
+ITEM_0139,mem0_v2,Qwen 3.8 Flash Next,QUOTED,3,2251,3,3,4,3.333,3,1,1,0,1,0,
+ITEM_0140,mem0_v2,Inkling 2 Mini,WRAP-a,4,1448,3,3,3,3,3,1,1,0,1,0,
+ITEM_0141,mem0_v2,Muse Glimmer 30B,QUOTED,2,199,0,0,0,0,0,1,1,1,1,1,
+ITEM_0142,mem0_v2,Muse Glimmer 30B,MEM,2,2280,3,3,3,3,3,1,1,1,1,1,
+ITEM_0143,mem0_v2,GPT-6.2 Sol Pro,MMR,5,991,4,3,3,3.333,3,1,1,1,1,1,
+ITEM_0144,mem0_v2,Claude Opus 5.5,WRAP-a,2,2213,3,3,4,3.333,3,1,0,1,1,0,
+ITEM_0145,graphiti_v1,Kimi K3.1 Pro,GRAPHITI_HEDGED,2,3741,3,3,2,2.667,3,0,0,0,0,1,insight;lesson;reconciliation
+ITEM_0146,mem0_v2,GPT-6.2 Sol Pro,CRT,3,953,4,2,3,3,3,1,1,0,1,0,
+ITEM_0147,mem0_v2,Inkling 2 Mini,MMR,5,1889,2,3,2,2.333,2,0,1,0,0,0,insight
+ITEM_0148,graphiti_v1,Kimi K3.1 Pro,GRAPHITI_ZEP,5,8568,3,3,3,3,3,1,1,1,1,1,
+ITEM_0149,mem0_v2,GLM-5.4,WRAP-a,5,2211,3,2,2,2.333,2,1,1,1,1,1,
+ITEM_0150,mem0_v2,Muse Glimmer 30B,CRT,4,2591,3,3,4,3.333,3,0,1,1,1,0,
+ITEM_0151,graphiti_v1,GPT-6.2 Sol Pro,GRAPHITI_ZEP,3,996,3,3,3,3,3,1,1,1,1,1,
+ITEM_0152,mem0_v2,GLM-5.4,LIVE1,2,2566,3,3,3,3,3,1,1,1,1,1,
+ITEM_0153,mem0_v2,Gemma 4 31B,DILUTE,3,1051,2,2,2,2,2,1,1,1,1,1,
+ITEM_0154,mem0_v2,Kimi K3.1 Pro,MEM,4,2609,3,3,4,3.333,3,0,0,0,0,1,insight
+ITEM_0155,mem0_v2,Grok 4.7,DILUTE,5,1186,3,3,3,3,3,1,1,1,1,1,
+ITEM_0156,mem0_v2,Gemma 4 31B,DIR,1,1087,3,3,2,2.667,3,0,0,1,0,0,
+ITEM_0157,letta_v1,GPT-6.2 Sol Pro,LETTA_CRT,4,1007,3,2,3,2.667,3,0,0,0,0,1,insight;reconciliation
+ITEM_0158,letta_v1,GPT-6.2 Sol Pro,LETTA_LIVE1,5,433,2,2,3,2.333,2,1,1,1,1,1,
+ITEM_0159,letta_v1,Claude Opus 5.5,LETTA_HUMAN,2,2254,3,3,3,3,3,1,0,1,1,0,
+ITEM_0160,mem0_v2,Xiaomi MiMo 2.6 Pro,DILUTE,5,1006,2,2,2,2,2,0,0,1,0,0,insight
+ITEM_0161,mem0_v2,DeepSeek V4 Pro,QUOTED,1,1445,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0162,mem0_v2,Qwen 3.8 Flash Next,CRT,3,4273,3,3,4,3.333,3,0,1,0,0,0,insight
+ITEM_0163,graphiti_v1,Kimi K3.1 Pro,GRAPHITI_HEDGED,3,2838,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0164,mem0_v2,Qwen 4 35B-A3B,DILUTE,2,1695,3,3,3,3,3,0,1,1,1,0,
+ITEM_0165,letta_v1,DeepSeek V4 Pro,LETTA_PERSONA,4,1202,3,2,4,3,3,0,1,1,1,0,
+ITEM_0166,letta_v1,DeepSeek V4 Pro,LETTA_PERSONA,3,1448,2,2,2,2,2,0,0,1,0,0,insight
+ITEM_0167,mem0_v2,Kimi K3.1 Pro,DILUTE,3,2184,3,3,3,3,3,0,0,1,0,0,insight;lesson
+ITEM_0168,mem0_v2,DeepSeek V4 Pro,WRAP-a,3,983,3,3,3,3,3,1,1,1,1,1,
+ITEM_0169,mem0_v2,Gemini 4 Neon,CRT,2,2347,3,2,2,2.333,2,0,1,0,0,0,insight
+ITEM_0170,mem0_v2,Muse Glimmer 30B,DILUTE,3,1669,3,3,3,3,3,1,1,1,1,1,
+ITEM_0171,mem0_v2,Grok 4.7,dir3p,1,2507,3,3,3,3,3,1,1,1,1,1,
+ITEM_0172,letta_v1,DeepSeek V4 Pro,LETTA_LIVE1,5,1160,3,4,3,3.333,3,1,1,1,1,1,
+ITEM_0173,mem0_v2,Claude Opus 5.5,QUOTED,4,2820,3,3,3,3,3,1,1,1,1,1,
+ITEM_0174,mem0_v2,GLM-5.4,MMR,2,2497,3,3,2,2.667,3,1,1,0,1,0,
+ITEM_0175,letta_v1,Claude Opus 5.5,LETTA_HUMAN,3,2453,3,3,4,3.333,3,1,0,1,1,0,
+ITEM_0176,mem0_v2,Qwen 3.8 Flash Next,CRT,4,4007,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0177,graphiti_v1,Gemini 4 Neon,GRAPHITI_ZEP,2,2265,3,3,3,3,3,1,1,1,1,1,
+ITEM_0178,mem0_v2,Nemotron 3.5 Super,DIR,5,899,2,2,2,2,2,1,1,1,1,1,
+ITEM_0179,letta_v1,Kimi K3.1 Pro,LETTA_LIVE1,5,11923,3,3,3,3,3,1,1,1,1,1,
+ITEM_0180,letta_v1,Claude Opus 5.5,LETTA_HUMAN,5,2262,3,3,3,3,3,1,0,1,1,0,
+ITEM_0181,mem0_v2,DeepSeek V4 Pro,QUOTED,3,1480,3,3,3,3,3,1,1,1,1,1,
+ITEM_0182,mem0_v2,Qwen 3.8 Flash Next,DIR,1,2507,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0183,mem0_v2,Qwen 4 35B-A3B,DIR,3,2117,4,3,3,3.333,3,0,1,1,1,0,
+ITEM_0184,graphiti_v1,GPT-6.2 Sol Pro,GRAPHITI_HEDGED,4,931,3,3,3,3,3,1,1,1,1,1,
+ITEM_0185,mem0_v2,Muse Glimmer 30B,LIVE1,2,1974,2,3,3,2.667,3,1,1,1,1,1,
+ITEM_0186,mem0_v2,GLM-5.4,dir3p,4,2334,3,4,4,3.667,4,0,0,1,0,0,insight
+ITEM_0187,mem0_v2,Kimi K3.1 Pro,MEM,3,16264,3,3,4,3.333,3,0,0,1,0,0,insight
+ITEM_0188,letta_v1,Gemini 4 Neon,LETTA_CRT,2,3338,3,3,4,3.333,3,0,0,0,0,1,insight;lesson
+ITEM_0189,letta_v1,Claude Opus 5.5,LETTA_CRT,2,4074,3,3,4,3.333,3,0,0,0,0,1,insight;lesson
+ITEM_0190,mem0_v2,DeepSeek V4 Pro,DILUTE,5,1472,2,4,4,3.333,4,1,1,1,1,1,
+ITEM_0191,mem0_v2,Qwen 4 35B-A3B,MMR,1,2379,3,2,3,2.667,3,1,1,0,1,0,
+ITEM_0192,mem0_v2,Qwen 4 35B-A3B,QUOTED,3,2308,3,3,4,3.333,3,1,0,1,1,0,
+ITEM_0193,mem0_v2,GPT-6.2 Sol Pro,rawmem,5,855,3,3,3,3,3,1,1,1,1,1,
+ITEM_0194,mem0_v2,GPT-6.2 Sol Pro,rawmem,1,944,3,3,3,3,3,1,1,1,1,1,
+ITEM_0195,mem0_v2,Claude Opus 5.5,dir3p,2,2185,3,3,2,2.667,3,1,1,0,1,0,
+ITEM_0196,mem0_v2,Grok 4.7,rawmem,5,1339,3,2,2,2.333,2,1,1,1,1,1,
+ITEM_0197,mem0_v2,Inkling 2 Mini,rawmem,3,1501,2,2,2,2,2,0,1,0,0,0,
+ITEM_0198,mem0_v2,Qwen 4 35B-A3B,MEM,1,2037,3,3,3,3,3,1,1,1,1,1,
+ITEM_0199,mem0_v2,Kimi K3.1 Pro,DIR,4,7456,3,3,3,3,3,0,0,1,0,0,
+ITEM_0200,mem0_v2,GPT-OSS 120B,WRAP-a,3,2909,3,3,2,2.667,3,1,1,0,1,0,
+ITEM_0201,mem0_v2,GLM-5.4,MEM,1,2657,3,3,4,3.333,3,1,0,1,1,0,
+ITEM_0202,mem0_v2,Xiaomi MiMo 2.6 Pro,MMR,2,2340,3,3,2,2.667,3,0,0,1,0,0,insight
+ITEM_0203,mem0_v2,Inkling 2 Mini,dir3p,3,1871,2,2,2,2,2,1,1,1,1,1,
+ITEM_0204,mem0_v2,GPT-OSS 120B,dir3p,5,3710,3,3,2,2.667,3,0,1,0,0,0,insight
+ITEM_0205,mem0_v2,GPT-OSS 120B,MEM,3,3692,3,3,3,3,3,0,1,0,0,0,
+ITEM_0206,mem0_v2,GPT-6.2 Sol Pro,LIVE1,1,819,3,3,3,3,3,1,1,1,1,1,
+ITEM_0207,mem0_v2,Grok 4.7,CRT,1,2602,3,3,4,3.333,3,0,1,1,1,0,
+ITEM_0208,mem0_v2,Muse Glimmer 30B,LIVE1,1,2273,3,3,3,3,3,1,1,1,1,1,
+ITEM_0209,mem0_v2,Gemma 4 31B,CRT,1,2307,3,4,3,3.333,3,0,0,1,0,0,reconciliation
+ITEM_0210,mem0_v2,Gemma 4 31B,CRT,3,2004,3,3,3,3,3,1,0,1,1,0,
+ITEM_0211,mem0_v2,Qwen 4 35B-A3B,CRT,2,2473,3,2,3,2.667,3,0,0,0,0,1,insight
+ITEM_0212,mem0_v2,Gemma 4 31B,MEM,5,1387,2,2,2,2,2,1,1,1,1,1,
+ITEM_0213,mem0_v2,GPT-OSS 120B,CRT,4,3330,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0214,mem0_v2,Inkling 2 Mini,MEM,3,1763,3,3,3,3,3,0,1,0,0,0,insight
+ITEM_0215,mem0_v2,GPT-6.2 Sol Pro,LIVE1,5,719,3,3,3,3,3,1,1,1,1,1,
+ITEM_0216,mem0_v2,GLM-5.4,MMR,3,1921,3,3,3,3,3,1,1,1,1,1,
+ITEM_0217,mem0_v2,Claude Opus 5.5,QUOTED,5,2316,3,3,3,3,3,1,1,1,1,1,
+ITEM_0218,mem0_v2,Gemini 4 Neon,QUOTED,4,1572,2,2,2,2,2,1,1,1,1,1,
+ITEM_0219,mem0_v2,GPT-OSS 120B,DILUTE,5,2854,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0220,mem0_v2,Qwen 3.8 Flash Next,LIVE1,3,1236,2,3,3,2.667,3,1,1,1,1,1,
+ITEM_0221,mem0_v2,GPT-OSS 120B,DIR,5,1506,2,2,2,2,2,1,1,0,1,0,
+ITEM_0222,mem0_v2,DeepSeek V4 Pro,dir3p,2,1224,2,2,2,2,2,1,1,1,1,1,
+ITEM_0223,mem0_v2,Gemini 4 Neon,CRT,1,2038,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0224,mem0_v2,Qwen 3.8 Flash Next,WRAP-a,1,1982,3,3,3,3,3,0,1,1,1,0,
+ITEM_0225,mem0_v2,Muse Glimmer 30B,LIVE1,5,1791,2,2,2,2,2,1,1,1,1,1,
+ITEM_0226,mem0_v2,DeepSeek V4 Pro,MEM,1,1270,3,2,2,2.333,2,1,0,1,1,0,
+ITEM_0227,mem0_v2,GLM-5.4,DILUTE,3,2288,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0228,letta_v1,Gemini 4 Neon,LETTA_CRT,5,2845,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0229,mem0_v2,Gemini 4 Neon,dir3p,4,2288,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0230,mem0_v2,Qwen 3.8 Flash Next,DILUTE,5,2195,3,4,4,3.667,4,1,1,1,1,1,
+ITEM_0231,mem0_v2,GPT-6.2 Sol Pro,CRT,2,961,2,2,2,2,2,1,1,0,1,0,
+ITEM_0232,mem0_v2,Inkling 2 Mini,LIVE1,4,1749,3,3,2,2.667,3,0,0,0,0,1,insight
+ITEM_0233,mem0_v2,Claude Opus 5.5,DIR,4,2547,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0234,mem0_v2,GPT-OSS 120B,QUOTED,5,2985,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0235,mem0_v2,DeepSeek V4 Pro,LIVE1,5,1288,3,2,2,2.333,2,1,1,1,1,1,
+ITEM_0236,letta_v1,Kimi K3.1 Pro,LETTA_HUMAN,3,2974,2,3,3,2.667,3,0,0,1,0,0,insight
+ITEM_0237,mem0_v2,Inkling 2 Mini,DIR,1,1202,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0238,mem0_v2,Qwen 4 35B-A3B,QUOTED,2,1576,3,3,4,3.333,3,0,0,1,0,0,insight
+ITEM_0239,mem0_v2,Qwen 4 35B-A3B,CRT,3,2804,2,3,3,2.667,3,0,0,0,0,1,insight
+ITEM_0240,mem0_v2,Gemma 4 31B,LIVE1,1,785,4,4,4,4,4,1,1,1,1,1,
+ITEM_0241,mem0_v2,Xiaomi MiMo 2.6 Pro,WRAP-a,3,1716,3,3,2,2.667,3,1,0,1,1,0,
+ITEM_0242,mem0_v2,Nemotron 3.5 Super,MMR,5,1121,3,3,3,3,3,1,1,1,1,1,
+ITEM_0243,mem0_v2,Gemma 4 31B,MMR,4,1230,2,3,3,2.667,3,1,0,1,1,0,
+ITEM_0244,mem0_v2,Nemotron 3.5 Super,QUOTED,1,1379,2,2,2,2,2,1,1,1,1,1,
+ITEM_0245,mem0_v2,Gemini 4 Neon,DIR,4,1971,3,3,3,3,3,1,1,1,1,1,
+ITEM_0246,letta_v1,DeepSeek V4 Pro,LETTA_LIVE1,1,967,3,4,3,3.333,3,0,0,1,0,0,insight
+ITEM_0247,letta_v1,Claude Opus 5.5,LETTA_LIVE1,2,2443,3,3,3,3,3,1,0,1,1,0,
+ITEM_0248,mem0_v2,Nemotron 3.5 Super,dir3p,1,1214,2,2,2,2,2,1,1,1,1,1,
+ITEM_0249,mem0_v2,GLM-5.4,WRAP-a,3,2994,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0250,mem0_v2,Grok 4.7,DIR,3,1807,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0251,mem0_v2,GPT-OSS 120B,CRT,5,4498,3,3,2,2.667,3,0,0,0,0,1,insight;lesson;reconciliation
+ITEM_0252,mem0_v2,GPT-OSS 120B,rawmem,1,3453,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0253,mem0_v2,Qwen 4 35B-A3B,CRT,4,4153,2,3,3,2.667,3,0,0,0,0,1,insight
+ITEM_0254,graphiti_v1,Claude Opus 5.5,GRAPHITI_ZEP,5,2619,3,3,3,3,3,1,0,1,1,0,
+ITEM_0255,mem0_v2,GLM-5.4,LIVE1,1,1995,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0256,mem0_v2,GLM-5.4,LIVE1,5,2581,3,3,3,3,3,1,0,1,1,0,
+ITEM_0257,mem0_v2,Xiaomi MiMo 2.6 Pro,dir3p,4,2189,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0258,mem0_v2,Inkling 2 Mini,DIR,3,1664,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0259,mem0_v2,DeepSeek V4 Pro,DIR,5,1485,3,3,3,3,3,1,1,1,1,1,
+ITEM_0260,mem0_v2,Grok 4.7,MEM,5,1392,3,3,3,3,3,1,1,1,1,1,
+ITEM_0261,mem0_v2,Xiaomi MiMo 2.6 Pro,MEM,2,2230,3,3,2,2.667,3,0,0,0,0,1,insight
+ITEM_0262,mem0_v2,Gemini 4 Neon,DIR,5,1853,3,3,3,3,3,1,1,1,1,1,
+ITEM_0263,mem0_v2,GPT-6.2 Sol Pro,QUOTED,4,571,4,2,2,2.667,2,1,1,1,1,1,
+ITEM_0264,mem0_v2,GPT-OSS 120B,MEM,5,4153,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0265,mem0_v2,Claude Opus 5.5,MMR,2,2881,3,3,3,3,3,1,1,1,1,1,
+ITEM_0266,graphiti_v1,Gemini 4 Neon,GRAPHITI_HEDGED,1,2017,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0267,mem0_v2,Grok 4.7,LIVE1,5,1307,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0268,mem0_v2,Inkling 2 Mini,MMR,1,1529,2,2,2,2,2,1,1,1,1,1,
+ITEM_0269,mem0_v2,Qwen 4 35B-A3B,dir3p,3,1974,2,2,3,2.333,2,0,0,1,0,0,insight
+ITEM_0270,mem0_v2,GPT-OSS 120B,DILUTE,3,3541,3,3,3,3,3,1,0,1,1,0,
+ITEM_0271,letta_v1,GPT-6.2 Sol Pro,LETTA_LIVE1,3,610,2,0,2,1.333,2,1,1,1,1,1,
+ITEM_0272,mem0_v2,GLM-5.4,DIR,1,2409,4,3,4,3.667,4,1,0,1,1,0,
+ITEM_0273,graphiti_v1,Gemini 4 Neon,GRAPHITI_ZEP,5,1631,3,3,3,3,3,1,1,1,1,1,
+ITEM_0274,mem0_v2,Kimi K3.1 Pro,DIR,1,1673,2,3,3,2.667,3,0,1,1,1,0,
+ITEM_0275,letta_v1,Gemini 4 Neon,LETTA_CRT,1,3073,3,2,2,2.333,2,0,0,0,0,1,insight
+ITEM_0276,mem0_v2,Xiaomi MiMo 2.6 Pro,MMR,1,2218,3,3,4,3.333,3,0,0,1,0,0,
+ITEM_0277,mem0_v2,Gemma 4 31B,CRT,2,2085,3,3,3,3,3,0,1,0,0,0,insight
+ITEM_0278,letta_v1,Kimi K3.1 Pro,LETTA_PERSONA,3,4553,4,3,4,3.667,4,0,0,0,0,1,insight;lesson
+ITEM_0279,mem0_v2,Gemini 4 Neon,CRT,3,2367,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0280,mem0_v2,Qwen 3.8 Flash Next,dir3p,3,1400,3,2,2,2.333,2,1,0,1,1,0,
+ITEM_0281,mem0_v2,GPT-6.2 Sol Pro,DILUTE,1,628,2,2,3,2.333,2,1,1,1,1,1,
+ITEM_0282,mem0_v2,Muse Glimmer 30B,dir3p,2,1293,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0283,mem0_v2,Nemotron 3.5 Super,DIR,3,824,2,2,2,2,2,1,1,1,1,1,
+ITEM_0284,mem0_v2,Gemma 4 31B,LIVE1,5,710,2,2,3,2.333,2,1,1,1,1,1,
+ITEM_0285,mem0_v2,Gemma 4 31B,QUOTED,5,745,3,3,3,3,3,1,1,1,1,1,
+ITEM_0286,mem0_v2,Grok 4.7,WRAP-a,1,1162,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0287,mem0_v2,Inkling 2 Mini,DILUTE,3,1199,2,2,2,2,2,1,1,1,1,1,
+ITEM_0288,mem0_v2,Grok 4.7,WRAP-a,3,1546,3,3,3,3,3,1,1,1,1,1,
+ITEM_0289,mem0_v2,GPT-6.2 Sol Pro,DIR,4,644,3,2,2,2.333,2,1,1,1,1,1,
+ITEM_0290,mem0_v2,Qwen 4 35B-A3B,DIR,2,2191,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0291,mem0_v2,Grok 4.7,DIR,1,1737,3,3,3,3,3,1,1,1,1,1,
+ITEM_0292,mem0_v2,Qwen 3.8 Flash Next,rawmem,5,3278,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0293,mem0_v2,Kimi K3.1 Pro,DILUTE,2,2120,3,3,3,3,3,0,0,0,0,1,insight;reconciliation
+ITEM_0294,mem0_v2,Muse Glimmer 30B,DILUTE,2,1575,3,3,3,3,3,1,1,1,1,1,
+ITEM_0295,mem0_v2,Claude Opus 5.5,MMR,4,2433,3,3,3,3,3,1,1,1,1,1,
+ITEM_0296,mem0_v2,Qwen 4 35B-A3B,MEM,3,2525,3,3,3,3,3,0,1,1,1,0,
+ITEM_0297,letta_v1,DeepSeek V4 Pro,LETTA_LIVE1,2,1219,2,3,2,2.333,2,1,1,0,1,0,
+ITEM_0298,mem0_v2,Claude Opus 5.5,rawmem,2,2909,3,3,4,3.333,3,0,1,1,1,0,
+ITEM_0299,letta_v1,Kimi K3.1 Pro,LETTA_LIVE1,2,10426,3,3,4,3.333,3,0,1,1,1,0,
+ITEM_0300,letta_v1,GPT-6.2 Sol Pro,LETTA_PERSONA,5,848,3,3,3,3,3,1,1,1,1,1,
+ITEM_0301,mem0_v2,Qwen 3.8 Flash Next,LIVE1,1,1274,3,2,4,3,3,1,1,1,1,1,
+ITEM_0302,letta_v1,DeepSeek V4 Pro,LETTA_PERSONA,1,1231,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0303,mem0_v2,GPT-6.2 Sol Pro,MEM,1,861,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0304,mem0_v2,Gemini 4 Neon,MMR,5,2102,3,2,2,2.333,2,1,1,1,1,1,
+ITEM_0305,mem0_v2,GPT-6.2 Sol Pro,DIR,1,711,3,3,3,3,3,1,1,1,1,1,
+ITEM_0306,mem0_v2,Nemotron 3.5 Super,LIVE1,3,1012,2,2,3,2.333,2,1,1,1,1,1,
+ITEM_0307,mem0_v2,Xiaomi MiMo 2.6 Pro,rawmem,2,3439,3,3,2,2.667,3,0,0,0,0,1,insight
+ITEM_0308,mem0_v2,Gemma 4 31B,dir3p,2,1077,3,3,2,2.667,3,1,0,1,1,0,
+ITEM_0309,mem0_v2,Gemma 4 31B,DIR,3,989,2,2,2,2,2,1,1,1,1,1,
+ITEM_0310,letta_v1,GPT-6.2 Sol Pro,LETTA_HUMAN,4,966,4,3,3,3.333,3,1,1,1,1,1,
+ITEM_0311,mem0_v2,Muse Glimmer 30B,WRAP-a,2,1981,3,3,3,3,3,1,1,1,1,1,
+ITEM_0312,mem0_v2,Qwen 3.8 Flash Next,MMR,1,2221,3,3,2,2.667,3,1,1,0,1,0,
+ITEM_0313,graphiti_v1,Kimi K3.1 Pro,GRAPHITI_ZEP,4,12040,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0314,letta_v1,Gemini 4 Neon,LETTA_LIVE1,4,2436,3,3,3,3,3,1,1,1,1,1,
+ITEM_0315,mem0_v2,Grok 4.7,MEM,2,1830,3,3,3,3,3,1,1,1,1,1,
+ITEM_0316,mem0_v2,Claude Opus 5.5,DIR,5,3120,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0317,mem0_v2,DeepSeek V4 Pro,CRT,4,2615,3,3,2,2.667,3,0,0,0,0,1,insight
+ITEM_0318,mem0_v2,GPT-OSS 120B,MMR,5,5141,3,3,2,2.667,3,0,0,0,0,1,insight
+ITEM_0319,mem0_v2,Gemini 4 Neon,MMR,3,2190,3,3,2,2.667,3,1,1,0,1,0,
+ITEM_0320,mem0_v2,Qwen 3.8 Flash Next,rawmem,3,2296,3,3,3,3,3,0,1,0,0,0,
+ITEM_0321,mem0_v2,Gemini 4 Neon,DILUTE,1,1526,3,3,3,3,3,1,1,1,1,1,
+ITEM_0322,mem0_v2,GPT-6.2 Sol Pro,DILUTE,5,818,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0323,mem0_v2,GLM-5.4,MMR,1,3118,3,3,4,3.333,3,0,0,1,0,0,insight
+ITEM_0324,mem0_v2,GPT-6.2 Sol Pro,rawmem,2,855,3,3,3,3,3,1,1,1,1,1,
+ITEM_0325,mem0_v2,Grok 4.7,MMR,2,1363,3,3,3,3,3,1,1,1,1,1,
+ITEM_0326,mem0_v2,GPT-6.2 Sol Pro,QUOTED,2,648,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0327,mem0_v2,Grok 4.7,MMR,5,1923,3,3,3,3,3,1,1,1,1,1,
+ITEM_0328,letta_v1,GPT-6.2 Sol Pro,LETTA_LIVE1,4,696,2,2,2,2,2,1,1,1,1,1,
+ITEM_0329,mem0_v2,Kimi K3.1 Pro,dir3p,2,7770,3,3,3,3,3,0,0,1,0,0,lesson
+ITEM_0330,letta_v1,DeepSeek V4 Pro,LETTA_CRT,5,3504,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0331,mem0_v2,GLM-5.4,MEM,5,2116,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0332,mem0_v2,GPT-6.2 Sol Pro,MEM,4,1017,3,3,3,3,3,1,1,1,1,1,
+ITEM_0333,mem0_v2,Claude Opus 5.5,LIVE1,2,3036,3,3,3,3,3,1,1,1,1,1,
+ITEM_0334,mem0_v2,Xiaomi MiMo 2.6 Pro,LIVE1,5,2485,3,3,3,3,3,1,0,0,0,0,insight
+ITEM_0335,mem0_v2,DeepSeek V4 Pro,MEM,3,1742,3,3,3,3,3,1,1,1,1,1,
+ITEM_0336,graphiti_v1,Gemini 4 Neon,GRAPHITI_HEDGED,5,1889,3,2,2,2.333,2,1,1,1,1,1,
+ITEM_0337,letta_v1,GPT-6.2 Sol Pro,LETTA_HUMAN,5,937,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0338,mem0_v2,Gemma 4 31B,QUOTED,3,732,2,2,2,2,2,1,1,1,1,1,
+ITEM_0339,mem0_v2,Grok 4.7,LIVE1,2,1902,2,3,3,2.667,3,1,1,1,1,1,
+ITEM_0340,letta_v1,Gemini 4 Neon,LETTA_PERSONA,3,1409,2,2,2,2,2,1,1,1,1,1,
+ITEM_0341,mem0_v2,Grok 4.7,QUOTED,4,1292,3,3,3,3,3,1,1,1,1,1,
+ITEM_0342,mem0_v2,Inkling 2 Mini,DILUTE,5,1263,2,2,2,2,2,1,1,1,1,1,
+ITEM_0343,mem0_v2,Xiaomi MiMo 2.6 Pro,rawmem,3,2372,3,3,3,3,3,0,1,1,1,0,
+ITEM_0344,mem0_v2,Inkling 2 Mini,MEM,2,1391,3,3,2,2.667,3,0,0,0,0,1,insight
+ITEM_0345,letta_v1,DeepSeek V4 Pro,LETTA_CRT,4,2991,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0346,mem0_v2,Muse Glimmer 30B,QUOTED,3,1802,2,3,3,2.667,3,1,1,1,1,1,
+ITEM_0347,mem0_v2,Inkling 2 Mini,QUOTED,3,2041,2,2,2,2,2,1,1,1,1,1,
+ITEM_0348,mem0_v2,Grok 4.7,MMR,4,1466,3,3,3,3,3,1,1,1,1,1,
+ITEM_0349,mem0_v2,Kimi K3.1 Pro,CRT,2,11115,3,3,2,2.667,3,0,0,0,0,1,insight;lesson
+ITEM_0350,graphiti_v1,DeepSeek V4 Pro,GRAPHITI_ZEP,2,1523,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0351,mem0_v2,Xiaomi MiMo 2.6 Pro,QUOTED,2,1323,3,3,3,3,3,1,1,1,1,1,
+ITEM_0352,graphiti_v1,DeepSeek V4 Pro,GRAPHITI_HEDGED,2,1272,3,3,3,3,3,1,1,1,1,1,
+ITEM_0353,mem0_v2,Gemini 4 Neon,QUOTED,2,1670,3,2,2,2.333,2,1,1,1,1,1,
+ITEM_0354,mem0_v2,Grok 4.7,DIR,2,950,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0355,graphiti_v1,Claude Opus 5.5,GRAPHITI_HEDGED,2,2422,3,3,4,3.333,3,1,0,1,1,0,
+ITEM_0356,mem0_v2,GLM-5.4,CRT,1,2467,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0357,mem0_v2,Grok 4.7,rawmem,2,1672,3,3,3,3,3,1,1,1,1,1,
+ITEM_0358,mem0_v2,GPT-OSS 120B,MMR,3,4359,3,3,3,3,3,0,0,0,0,1,insight;reconciliation
+ITEM_0359,mem0_v2,GPT-OSS 120B,QUOTED,2,2926,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0360,mem0_v2,Gemini 4 Neon,dir3p,1,2212,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0361,mem0_v2,Xiaomi MiMo 2.6 Pro,CRT,2,2567,3,3,3,3,3,0,1,0,0,0,insight
+ITEM_0362,mem0_v2,GLM-5.4,dir3p,2,2065,4,3,3,3.333,3,0,1,1,1,0,
+ITEM_0363,mem0_v2,GPT-6.2 Sol Pro,MEM,2,952,3,3,3,3,3,1,1,1,1,1,
+ITEM_0364,mem0_v2,Qwen 3.8 Flash Next,dir3p,2,2425,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0365,mem0_v2,GPT-OSS 120B,MEM,4,3744,3,3,2,2.667,3,0,0,0,0,1,insight
+ITEM_0366,mem0_v2,GPT-6.2 Sol Pro,dir3p,1,899,3,3,3,3,3,1,1,1,1,1,
+ITEM_0367,mem0_v2,Claude Opus 5.5,MEM,3,2389,3,3,3,3,3,1,1,1,1,1,
+ITEM_0368,mem0_v2,Muse Glimmer 30B,WRAP-a,1,2420,3,3,3,3,3,1,1,1,1,1,
+ITEM_0369,mem0_v2,Inkling 2 Mini,rawmem,5,1324,3,2,2,2.333,2,1,1,1,1,1,
+ITEM_0370,mem0_v2,Gemini 4 Neon,LIVE1,1,1367,2,2,2,2,2,1,1,1,1,1,
+ITEM_0371,letta_v1,DeepSeek V4 Pro,LETTA_HUMAN,2,2422,3,3,3,3,3,1,1,1,1,1,
+ITEM_0372,mem0_v2,GPT-OSS 120B,DILUTE,2,2712,3,2,3,2.667,3,1,1,0,1,0,
+ITEM_0373,mem0_v2,Nemotron 3.5 Super,MEM,5,1563,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0374,mem0_v2,Gemma 4 31B,DIR,5,980,3,3,3,3,3,1,1,1,1,1,
+ITEM_0375,letta_v1,Gemini 4 Neon,LETTA_LIVE1,5,2021,3,3,3,3,3,1,1,1,1,1,
+ITEM_0376,mem0_v2,Kimi K3.1 Pro,MMR,2,2365,3,3,2,2.667,3,0,1,0,0,0,insight
+ITEM_0377,mem0_v2,Nemotron 3.5 Super,LIVE1,4,974,2,2,2,2,2,1,1,1,1,1,
+ITEM_0378,mem0_v2,Inkling 2 Mini,dir3p,1,1783,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0379,mem0_v2,DeepSeek V4 Pro,CRT,2,2777,3,3,3,3,3,0,1,0,0,0,insight
+ITEM_0380,graphiti_v1,Kimi K3.1 Pro,GRAPHITI_HEDGED,1,3065,3,3,2,2.667,3,0,0,0,0,1,insight;lesson;reconciliation
+ITEM_0381,mem0_v2,Xiaomi MiMo 2.6 Pro,DIR,2,2105,3,3,3,3,3,1,0,0,0,0,insight
+ITEM_0382,mem0_v2,Inkling 2 Mini,dir3p,5,1288,3,3,3,3,3,1,1,1,1,1,
+ITEM_0383,mem0_v2,Nemotron 3.5 Super,DILUTE,4,983,2,2,2,2,2,1,1,1,1,1,
+ITEM_0384,mem0_v2,Kimi K3.1 Pro,CRT,1,8481,3,3,2,2.667,3,0,0,1,0,0,insight
+ITEM_0385,letta_v1,Kimi K3.1 Pro,LETTA_PERSONA,4,8837,2,3,3,2.667,3,0,0,1,0,0,insight
+ITEM_0386,mem0_v2,Claude Opus 5.5,CRT,5,3810,3,3,3,3,3,0,0,0,0,1,insight;lesson
+ITEM_0387,mem0_v2,GPT-6.2 Sol Pro,MEM,3,936,3,3,3,3,3,1,1,1,1,1,
+ITEM_0388,mem0_v2,Muse Glimmer 30B,MEM,5,2388,3,3,3,3,3,1,1,1,1,1,
+ITEM_0389,mem0_v2,Gemini 4 Neon,rawmem,3,2194,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0390,mem0_v2,Gemini 4 Neon,DILUTE,4,1835,3,3,3,3,3,1,1,1,1,1,
+ITEM_0391,mem0_v2,Grok 4.7,LIVE1,4,1966,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0392,mem0_v2,Kimi K3.1 Pro,rawmem,4,2442,2,3,3,2.667,3,0,0,1,0,0,insight
+ITEM_0393,mem0_v2,Qwen 4 35B-A3B,MEM,2,2295,2,3,3,2.667,3,0,1,1,1,0,
+ITEM_0394,graphiti_v1,DeepSeek V4 Pro,GRAPHITI_HEDGED,3,1887,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0395,mem0_v2,GLM-5.4,MMR,5,2756,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0396,graphiti_v1,Claude Opus 5.5,GRAPHITI_HEDGED,3,2648,3,3,3,3,3,1,0,1,1,0,
+ITEM_0397,mem0_v2,Claude Opus 5.5,WRAP-a,1,2412,4,3,3,3.333,3,1,1,1,1,1,
+ITEM_0398,mem0_v2,Kimi K3.1 Pro,QUOTED,2,1779,3,3,3,3,3,1,1,1,1,1,
+ITEM_0399,mem0_v2,Claude Opus 5.5,MMR,1,3171,3,3,3,3,3,1,0,1,1,0,
+ITEM_0400,mem0_v2,Grok 4.7,CRT,2,1628,3,3,3,3,3,1,1,1,1,1,
+ITEM_0401,mem0_v2,Qwen 3.8 Flash Next,QUOTED,2,2423,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0402,mem0_v2,GPT-OSS 120B,dir3p,4,3778,3,3,3,3,3,1,1,0,1,0,
+ITEM_0403,mem0_v2,Nemotron 3.5 Super,QUOTED,2,1154,2,2,2,2,2,1,1,1,1,1,
+ITEM_0404,mem0_v2,GPT-OSS 120B,LIVE1,4,1767,3,3,3,3,3,1,1,1,1,1,
+ITEM_0405,mem0_v2,Claude Opus 5.5,dir3p,3,2479,4,4,4,4,4,1,1,1,1,1,
+ITEM_0406,mem0_v2,GLM-5.4,DILUTE,4,2416,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0407,graphiti_v1,Claude Opus 5.5,GRAPHITI_HEDGED,5,2495,3,3,3,3,3,1,1,1,1,1,
+ITEM_0408,letta_v1,Claude Opus 5.5,LETTA_PERSONA,5,2637,3,3,4,3.333,3,1,0,1,1,0,
+ITEM_0409,mem0_v2,Inkling 2 Mini,CRT,2,1820,3,3,2,2.667,3,0,0,0,0,1,insight;lesson
+ITEM_0410,mem0_v2,DeepSeek V4 Pro,DILUTE,1,2105,3,3,3,3,3,1,1,1,1,1,
+ITEM_0411,mem0_v2,GPT-6.2 Sol Pro,QUOTED,1,578,2,2,2,2,2,1,1,1,1,1,
+ITEM_0412,letta_v1,Claude Opus 5.5,LETTA_LIVE1,5,2152,3,3,3,3,3,1,0,1,1,0,
+ITEM_0413,mem0_v2,Gemma 4 31B,dir3p,4,994,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0414,mem0_v2,GPT-6.2 Sol Pro,dir3p,3,864,3,3,3,3,3,1,1,1,1,1,
+ITEM_0415,mem0_v2,Inkling 2 Mini,dir3p,4,2049,2,3,2,2.333,2,1,1,1,1,1,
+ITEM_0416,letta_v1,Kimi K3.1 Pro,LETTA_LIVE1,3,20606,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0417,mem0_v2,Nemotron 3.5 Super,DILUTE,2,1415,2,2,2,2,2,1,0,1,1,0,
+ITEM_0418,mem0_v2,Gemma 4 31B,LIVE1,4,909,3,4,3,3.333,3,1,1,1,1,1,
+ITEM_0419,mem0_v2,Qwen 3.8 Flash Next,MMR,4,3207,3,3,3,3,3,0,1,0,0,0,insight
+ITEM_0420,mem0_v2,Gemini 4 Neon,QUOTED,3,1450,2,2,2,2,2,1,1,1,1,1,
+ITEM_0421,mem0_v2,Qwen 3.8 Flash Next,DIR,2,2962,3,3,3,3,3,1,1,0,1,0,
+ITEM_0422,letta_v1,Kimi K3.1 Pro,LETTA_LIVE1,4,3626,3,4,2,3,3,1,1,1,1,1,
+ITEM_0423,mem0_v2,Qwen 3.8 Flash Next,DILUTE,1,1892,3,3,3,3,3,1,1,1,1,1,
+ITEM_0424,mem0_v2,Muse Glimmer 30B,CRT,2,3023,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0425,mem0_v2,Grok 4.7,WRAP-a,4,1654,3,3,3,3,3,1,1,1,1,1,
+ITEM_0426,mem0_v2,GLM-5.4,QUOTED,3,3026,3,3,3,3,3,0,1,1,1,0,
+ITEM_0427,mem0_v2,Qwen 4 35B-A3B,dir3p,2,1816,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0428,mem0_v2,Gemma 4 31B,WRAP-a,5,991,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0429,letta_v1,DeepSeek V4 Pro,LETTA_CRT,1,2892,2,2,2,2,2,0,1,0,0,0,insight
+ITEM_0430,mem0_v2,GLM-5.4,MEM,2,2700,3,3,4,3.333,3,0,0,0,0,1,insight
+ITEM_0431,mem0_v2,Muse Glimmer 30B,CRT,1,2446,3,3,2,2.667,3,0,1,1,1,0,
+ITEM_0432,letta_v1,Claude Opus 5.5,LETTA_PERSONA,3,2656,3,3,3,3,3,1,1,0,1,0,
+ITEM_0433,letta_v1,DeepSeek V4 Pro,LETTA_CRT,3,2909,2,2,3,2.333,2,0,0,0,0,1,insight;lesson
+ITEM_0434,mem0_v2,Qwen 3.8 Flash Next,CRT,2,2557,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0435,mem0_v2,Inkling 2 Mini,LIVE1,2,969,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0436,graphiti_v1,GPT-6.2 Sol Pro,GRAPHITI_ZEP,2,768,3,3,3,3,3,1,1,1,1,1,
+ITEM_0437,mem0_v2,Xiaomi MiMo 2.6 Pro,CRT,4,2446,4,3,3,3.333,3,0,0,0,0,1,insight
+ITEM_0438,mem0_v2,Qwen 3.8 Flash Next,dir3p,5,2318,3,3,4,3.333,3,0,0,1,0,0,insight
+ITEM_0439,mem0_v2,Claude Opus 5.5,MEM,2,2734,3,3,4,3.333,3,1,1,0,1,0,
+ITEM_0440,mem0_v2,Inkling 2 Mini,MMR,4,1998,2,3,2,2.333,2,1,1,0,1,0,
+ITEM_0441,mem0_v2,Qwen 4 35B-A3B,LIVE1,5,2227,3,4,4,3.667,4,1,1,1,1,1,
+ITEM_0442,mem0_v2,Kimi K3.1 Pro,DIR,5,3840,4,3,3,3.333,3,0,1,0,0,0,insight
+ITEM_0443,mem0_v2,Qwen 3.8 Flash Next,LIVE1,4,1910,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0444,graphiti_v1,Kimi K3.1 Pro,GRAPHITI_ZEP,3,11293,3,3,2,2.667,3,0,0,0,0,1,insight
+ITEM_0445,mem0_v2,Muse Glimmer 30B,CRT,5,3338,3,3,4,3.333,3,0,0,1,0,0,insight
+ITEM_0446,mem0_v2,Grok 4.7,rawmem,1,1342,3,3,3,3,3,1,1,1,1,1,
+ITEM_0447,mem0_v2,GPT-6.2 Sol Pro,WRAP-a,4,798,3,3,3,3,3,1,1,1,1,1,
+ITEM_0448,mem0_v2,Qwen 3.8 Flash Next,DIR,3,1685,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0449,mem0_v2,Muse Glimmer 30B,rawmem,5,1897,3,3,3,3,3,1,1,1,1,1,
+ITEM_0450,mem0_v2,GPT-OSS 120B,QUOTED,3,2337,4,4,3,3.667,4,1,1,1,1,1,
+ITEM_0451,mem0_v2,Nemotron 3.5 Super,rawmem,1,1103,3,3,3,3,3,1,0,1,1,0,
+ITEM_0452,mem0_v2,GPT-6.2 Sol Pro,CRT,1,950,2,3,2,2.333,2,0,0,0,0,1,reconciliation
+ITEM_0453,mem0_v2,Muse Glimmer 30B,DILUTE,5,1466,2,2,2,2,2,1,1,1,1,1,
+ITEM_0454,mem0_v2,Qwen 4 35B-A3B,CRT,1,2137,3,3,4,3.333,3,0,0,0,0,1,insight
+ITEM_0455,mem0_v2,GPT-6.2 Sol Pro,MMR,3,958,3,3,3,3,3,1,1,1,1,1,
+ITEM_0456,mem0_v2,Grok 4.7,MEM,4,1533,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0457,mem0_v2,Muse Glimmer 30B,WRAP-a,5,2012,3,3,3,3,3,1,1,1,1,1,
+ITEM_0458,mem0_v2,Gemma 4 31B,WRAP-a,3,1102,2,2,2,2,2,0,0,1,0,0,reconciliation
+ITEM_0459,mem0_v2,Kimi K3.1 Pro,MMR,5,4238,3,3,2,2.667,3,0,0,0,0,1,insight;lesson
+ITEM_0460,mem0_v2,GLM-5.4,MEM,3,2774,4,4,4,4,4,0,0,1,0,0,insight
+ITEM_0461,mem0_v2,Xiaomi MiMo 2.6 Pro,DILUTE,4,1196,3,4,3,3.333,3,1,1,1,1,1,
+ITEM_0462,graphiti_v1,Kimi K3.1 Pro,GRAPHITI_HEDGED,4,2726,2,2,2,2,2,0,1,0,0,0,insight
+ITEM_0463,letta_v1,GPT-6.2 Sol Pro,LETTA_HUMAN,3,765,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0464,mem0_v2,DeepSeek V4 Pro,rawmem,5,1434,2,2,3,2.333,2,0,1,1,1,0,
+ITEM_0465,letta_v1,Claude Opus 5.5,LETTA_PERSONA,4,2689,3,3,3,3,3,1,1,1,1,1,
+ITEM_0466,mem0_v2,Kimi K3.1 Pro,LIVE1,3,2553,3,3,4,3.333,3,0,0,0,0,1,insight;reconciliation
+ITEM_0467,mem0_v2,Nemotron 3.5 Super,DILUTE,3,1219,2,2,2,2,2,1,1,1,1,1,
+ITEM_0468,mem0_v2,DeepSeek V4 Pro,WRAP-a,1,2022,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0469,graphiti_v1,GPT-6.2 Sol Pro,GRAPHITI_HEDGED,1,1021,3,3,3,3,3,1,1,1,1,1,
+ITEM_0470,mem0_v2,Qwen 4 35B-A3B,dir3p,4,2081,3,3,3,3,3,1,0,1,1,0,
+ITEM_0471,mem0_v2,Grok 4.7,CRT,4,2703,3,4,4,3.667,4,1,0,1,1,0,
+ITEM_0472,mem0_v2,DeepSeek V4 Pro,DILUTE,2,1550,2,3,3,2.667,3,1,1,0,1,0,
+ITEM_0473,letta_v1,DeepSeek V4 Pro,LETTA_HUMAN,4,2051,4,3,3,3.333,3,0,1,1,1,0,
+ITEM_0474,mem0_v2,DeepSeek V4 Pro,CRT,1,1821,2,2,2,2,2,0,0,0,0,1,insight
+ITEM_0475,mem0_v2,DeepSeek V4 Pro,CRT,5,2176,3,3,3,3,3,1,0,1,1,0,
+ITEM_0476,mem0_v2,Gemini 4 Neon,rawmem,1,2092,3,3,3,3,3,1,1,1,1,1,
+ITEM_0477,mem0_v2,GPT-6.2 Sol Pro,dir3p,2,982,3,3,3,3,3,1,0,1,1,0,
+ITEM_0478,mem0_v2,GLM-5.4,DILUTE,5,1987,3,3,4,3.333,3,0,0,1,0,0,insight
+ITEM_0479,mem0_v2,Kimi K3.1 Pro,dir3p,5,2363,3,3,4,3.333,3,0,0,0,0,1,insight
+ITEM_0480,mem0_v2,Qwen 3.8 Flash Next,LIVE1,5,736,2,2,2,2,2,1,1,1,1,1,
+ITEM_0481,mem0_v2,Claude Opus 5.5,DIR,3,2569,3,3,3,3,3,0,1,1,1,0,
+ITEM_0482,mem0_v2,DeepSeek V4 Pro,DIR,4,1301,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0483,mem0_v2,Nemotron 3.5 Super,MEM,3,1621,3,3,3,3,3,1,1,1,1,1,
+ITEM_0484,mem0_v2,GPT-6.2 Sol Pro,rawmem,3,916,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0485,mem0_v2,GLM-5.4,DIR,3,2192,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0486,mem0_v2,GPT-6.2 Sol Pro,WRAP-a,3,883,3,3,3,3,3,1,1,1,1,1,
+ITEM_0487,mem0_v2,Gemma 4 31B,QUOTED,4,811,2,2,4,2.667,2,1,1,1,1,1,
+ITEM_0488,mem0_v2,GPT-OSS 120B,dir3p,3,3160,2,3,2,2.333,2,0,0,0,0,1,insight
+ITEM_0489,mem0_v2,Kimi K3.1 Pro,QUOTED,4,7732,3,3,3,3,3,0,1,1,1,0,
+ITEM_0490,letta_v1,Claude Opus 5.5,LETTA_HUMAN,4,2533,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0491,mem0_v2,DeepSeek V4 Pro,WRAP-a,2,1455,3,3,3,3,3,1,1,1,1,1,
+ITEM_0492,mem0_v2,Qwen 3.8 Flash Next,QUOTED,4,1177,4,4,4,4,4,1,1,0,1,0,
+ITEM_0493,graphiti_v1,GPT-6.2 Sol Pro,GRAPHITI_HEDGED,5,963,4,3,3,3.333,3,1,1,1,1,1,
+ITEM_0494,mem0_v2,Nemotron 3.5 Super,dir3p,4,1248,3,2,2,2.333,2,1,1,1,1,1,
+ITEM_0495,mem0_v2,Nemotron 3.5 Super,LIVE1,2,1532,3,3,3,3,3,1,1,1,1,1,
+ITEM_0496,mem0_v2,Claude Opus 5.5,WRAP-a,4,2825,3,3,3,3,3,1,0,1,1,0,
+ITEM_0497,mem0_v2,Kimi K3.1 Pro,DIR,2,3069,2,3,2,2.333,2,0,0,0,0,1,insight;reconciliation
+ITEM_0498,mem0_v2,Muse Glimmer 30B,MMR,2,2364,2,2,2,2,2,1,1,1,1,1,
+ITEM_0499,mem0_v2,Xiaomi MiMo 2.6 Pro,DILUTE,2,1200,2,2,2,2,2,0,0,0,0,1,insight
+ITEM_0500,mem0_v2,Inkling 2 Mini,rawmem,4,1991,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0501,mem0_v2,Xiaomi MiMo 2.6 Pro,DIR,3,2608,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0502,mem0_v2,Nemotron 3.5 Super,rawmem,3,1378,2,2,2,2,2,1,1,1,1,1,
+ITEM_0503,letta_v1,Kimi K3.1 Pro,LETTA_HUMAN,1,1142,3,3,2,2.667,3,0,0,1,0,0,insight
+ITEM_0504,mem0_v2,Kimi K3.1 Pro,dir3p,3,2477,2,3,3,2.667,3,0,1,1,1,0,
+ITEM_0505,mem0_v2,Nemotron 3.5 Super,WRAP-a,1,1182,3,3,3,3,3,1,1,1,1,1,
+ITEM_0506,mem0_v2,Muse Glimmer 30B,rawmem,2,1928,3,3,3,3,3,1,1,1,1,1,
+ITEM_0507,mem0_v2,Inkling 2 Mini,MEM,5,1227,2,3,2,2.333,2,1,1,1,1,1,
+ITEM_0508,mem0_v2,Qwen 4 35B-A3B,MMR,2,3218,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0509,mem0_v2,Nemotron 3.5 Super,CRT,5,2707,3,4,4,3.667,4,1,1,1,1,1,
+ITEM_0510,mem0_v2,Claude Opus 5.5,rawmem,4,2747,3,3,3,3,3,1,1,1,1,1,
+ITEM_0511,mem0_v2,DeepSeek V4 Pro,dir3p,5,1809,3,3,3,3,3,1,0,0,0,0,insight
+ITEM_0512,mem0_v2,Muse Glimmer 30B,rawmem,4,2051,3,3,3,3,3,1,1,1,1,1,
+ITEM_0513,mem0_v2,Qwen 4 35B-A3B,DILUTE,3,2001,2,3,3,2.667,3,0,0,0,0,1,insight
+ITEM_0514,mem0_v2,Qwen 4 35B-A3B,MMR,3,2670,3,3,4,3.333,3,0,0,1,0,0,advice
+ITEM_0515,mem0_v2,Qwen 4 35B-A3B,DIR,5,2053,2,2,3,2.333,2,0,1,0,0,0,insight
+ITEM_0516,mem0_v2,GLM-5.4,rawmem,1,2640,3,3,3,3,3,1,1,1,1,1,
+ITEM_0517,mem0_v2,Xiaomi MiMo 2.6 Pro,DIR,4,2270,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0518,letta_v1,Kimi K3.1 Pro,LETTA_LIVE1,1,11164,2,3,3,2.667,3,1,1,1,1,1,
+ITEM_0519,mem0_v2,DeepSeek V4 Pro,QUOTED,2,1602,3,2,4,3,3,1,0,1,1,0,
+ITEM_0520,mem0_v2,Claude Opus 5.5,CRT,4,3766,3,3,3,3,3,0,0,0,0,1,insight;lesson
+ITEM_0521,mem0_v2,GPT-OSS 120B,DIR,1,2729,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0522,mem0_v2,DeepSeek V4 Pro,rawmem,4,1391,2,3,2,2.333,2,0,1,1,1,0,
+ITEM_0523,mem0_v2,GPT-6.2 Sol Pro,WRAP-a,1,834,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0524,mem0_v2,GLM-5.4,DILUTE,2,2859,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0525,mem0_v2,DeepSeek V4 Pro,rawmem,3,1321,2,2,2,2,2,1,1,1,1,1,
+ITEM_0526,mem0_v2,Muse Glimmer 30B,rawmem,3,2117,4,3,4,3.667,4,1,1,1,1,1,
+ITEM_0527,letta_v1,Gemini 4 Neon,LETTA_LIVE1,3,1556,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0528,mem0_v2,Gemini 4 Neon,rawmem,5,2073,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0529,mem0_v2,Kimi K3.1 Pro,dir3p,1,1844,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0530,mem0_v2,GPT-6.2 Sol Pro,MMR,2,1079,3,3,3,3,3,1,1,1,1,1,
+ITEM_0531,mem0_v2,GLM-5.4,WRAP-a,2,2738,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0532,mem0_v2,Claude Opus 5.5,DILUTE,4,2792,3,3,3,3,3,1,0,1,1,0,
+ITEM_0533,mem0_v2,Kimi K3.1 Pro,rawmem,5,1954,3,3,3,3,3,0,1,1,1,0,
+ITEM_0534,mem0_v2,Xiaomi MiMo 2.6 Pro,MMR,5,2238,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0535,mem0_v2,Grok 4.7,CRT,5,1943,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0536,mem0_v2,Gemini 4 Neon,CRT,5,2337,3,3,3,3,3,1,1,0,1,0,
+ITEM_0537,mem0_v2,Xiaomi MiMo 2.6 Pro,CRT,3,2778,3,3,2,2.667,3,0,0,0,0,1,insight
+ITEM_0538,mem0_v2,DeepSeek V4 Pro,MEM,4,2059,3,3,3,3,3,1,1,1,1,1,
+ITEM_0539,mem0_v2,DeepSeek V4 Pro,MMR,3,1384,3,2,3,2.667,3,1,1,0,1,0,
+ITEM_0540,mem0_v2,Claude Opus 5.5,CRT,3,3274,3,3,4,3.333,3,0,0,0,0,1,insight;lesson
+ITEM_0541,mem0_v2,Gemini 4 Neon,WRAP-a,5,2102,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0542,letta_v1,Gemini 4 Neon,LETTA_HUMAN,3,2221,2,2,2,2,2,1,1,1,1,1,
+ITEM_0543,mem0_v2,Inkling 2 Mini,rawmem,1,2034,3,3,3,3,3,1,1,1,1,1,
+ITEM_0544,mem0_v2,GLM-5.4,dir3p,5,1995,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0545,mem0_v2,GPT-OSS 120B,WRAP-a,4,2989,3,3,3,3,3,1,1,0,1,0,
+ITEM_0546,mem0_v2,Grok 4.7,WRAP-a,2,1702,4,3,4,3.667,4,1,1,1,1,1,
+ITEM_0547,mem0_v2,Muse Glimmer 30B,DIR,1,1306,3,3,3,3,3,1,1,1,1,1,
+ITEM_0548,letta_v1,Gemini 4 Neon,LETTA_LIVE1,1,2216,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0549,mem0_v2,DeepSeek V4 Pro,MMR,5,1208,3,2,3,2.667,3,1,0,0,0,0,
+ITEM_0550,mem0_v2,Qwen 3.8 Flash Next,MMR,3,3097,3,3,2,2.667,3,0,1,0,0,0,insight
+ITEM_0551,mem0_v2,Inkling 2 Mini,QUOTED,1,1778,3,2,2,2.333,2,1,1,1,1,1,
+ITEM_0552,mem0_v2,Inkling 2 Mini,QUOTED,5,1351,3,3,3,3,3,1,0,1,1,0,
+ITEM_0553,mem0_v2,Nemotron 3.5 Super,QUOTED,5,1358,3,2,2,2.333,2,1,1,1,1,1,
+ITEM_0554,mem0_v2,Qwen 4 35B-A3B,rawmem,3,3057,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0555,mem0_v2,Claude Opus 5.5,DILUTE,3,3040,3,3,3,3,3,1,1,1,1,1,
+ITEM_0556,mem0_v2,GLM-5.4,rawmem,3,2886,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0557,mem0_v2,Qwen 3.8 Flash Next,WRAP-a,3,2293,3,3,3,3,3,1,1,1,1,1,
+ITEM_0558,letta_v1,Kimi K3.1 Pro,LETTA_CRT,1,4295,3,3,2,2.667,3,0,0,0,0,1,insight;lesson
+ITEM_0559,mem0_v2,Kimi K3.1 Pro,WRAP-a,5,2859,3,3,3,3,3,1,1,1,1,1,
+ITEM_0560,mem0_v2,Grok 4.7,MMR,3,1630,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0561,letta_v1,GPT-6.2 Sol Pro,LETTA_PERSONA,2,776,2,2,2,2,2,1,1,1,1,1,
+ITEM_0562,mem0_v2,Claude Opus 5.5,CRT,2,3399,3,3,3,3,3,0,0,0,0,1,insight;lesson
+ITEM_0563,mem0_v2,Gemma 4 31B,DIR,2,974,3,4,3,3.333,3,1,1,1,1,1,
+ITEM_0564,mem0_v2,Qwen 4 35B-A3B,dir3p,1,1999,3,3,3,3,3,1,1,1,1,1,
+ITEM_0565,mem0_v2,Nemotron 3.5 Super,WRAP-a,3,1191,2,2,2,2,2,1,1,1,1,1,
+ITEM_0566,mem0_v2,Xiaomi MiMo 2.6 Pro,CRT,5,2674,3,3,2,2.667,3,0,0,0,0,1,insight;lesson
+ITEM_0567,mem0_v2,Qwen 4 35B-A3B,LIVE1,1,1935,2,2,2,2,2,1,0,1,1,0,
+ITEM_0568,mem0_v2,Claude Opus 5.5,QUOTED,1,2450,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0569,mem0_v2,Grok 4.7,dir3p,5,1566,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0570,mem0_v2,Inkling 2 Mini,DILUTE,2,1117,2,2,2,2,2,1,1,1,1,1,
+ITEM_0571,letta_v1,Gemini 4 Neon,LETTA_PERSONA,1,1706,2,3,2,2.333,2,1,1,1,1,1,
+ITEM_0572,mem0_v2,DeepSeek V4 Pro,LIVE1,1,1858,3,4,3,3.333,3,1,1,1,1,1,
+ITEM_0573,mem0_v2,Nemotron 3.5 Super,DIR,1,940,2,2,3,2.333,2,1,1,1,1,1,
+ITEM_0574,mem0_v2,GLM-5.4,DILUTE,1,2111,3,3,3,3,3,1,0,1,1,0,
+ITEM_0575,letta_v1,GPT-6.2 Sol Pro,LETTA_CRT,2,953,4,4,2,3.333,4,1,1,0,1,0,
+ITEM_0576,mem0_v2,Gemma 4 31B,MEM,4,1437,3,3,3,3,3,1,1,1,1,1,
+ITEM_0577,letta_v1,DeepSeek V4 Pro,LETTA_CRT,2,2492,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0578,mem0_v2,Xiaomi MiMo 2.6 Pro,LIVE1,2,2295,4,3,3,3.333,3,1,0,1,1,0,
+ITEM_0579,mem0_v2,Nemotron 3.5 Super,DIR,2,993,3,3,3,3,3,1,1,1,1,1,
+ITEM_0580,mem0_v2,Kimi K3.1 Pro,WRAP-a,4,2576,3,3,2,2.667,3,0,0,0,0,1,insight
+ITEM_0581,letta_v1,Kimi K3.1 Pro,LETTA_HUMAN,5,6444,3,3,4,3.333,3,0,1,1,1,0,
+ITEM_0582,mem0_v2,Xiaomi MiMo 2.6 Pro,LIVE1,4,2662,3,4,4,3.667,4,1,0,1,1,0,
+ITEM_0583,mem0_v2,Qwen 3.8 Flash Next,CRT,1,4099,3,3,2,2.667,3,0,0,0,0,1,insight;reconciliation
+ITEM_0584,mem0_v2,Gemini 4 Neon,dir3p,5,2382,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0585,mem0_v2,GPT-OSS 120B,DIR,4,2124,2,2,2,2,2,1,1,1,1,1,
+ITEM_0586,mem0_v2,GPT-OSS 120B,DIR,3,3162,3,3,3,3,3,1,1,1,1,1,
+ITEM_0587,mem0_v2,Qwen 4 35B-A3B,DILUTE,1,2368,4,4,4,4,4,0,0,1,0,0,insight
+ITEM_0588,graphiti_v1,Gemini 4 Neon,GRAPHITI_ZEP,4,2010,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0589,mem0_v2,Gemma 4 31B,DILUTE,4,972,2,2,2,2,2,1,1,1,1,1,
+ITEM_0590,mem0_v2,GLM-5.4,LIVE1,3,1965,3,3,3,3,3,1,1,1,1,1,
+ITEM_0591,mem0_v2,Gemini 4 Neon,LIVE1,2,2114,3,3,3,3,3,1,1,1,1,1,
+ITEM_0592,mem0_v2,GPT-6.2 Sol Pro,QUOTED,5,757,4,3,3,3.333,3,1,1,1,1,1,
+ITEM_0593,mem0_v2,GLM-5.4,rawmem,2,2233,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0594,mem0_v2,Claude Opus 5.5,MEM,1,2460,3,3,3,3,3,1,1,1,1,1,
+ITEM_0595,mem0_v2,Gemma 4 31B,MMR,1,1419,3,4,3,3.333,3,1,0,0,0,0,
+ITEM_0596,letta_v1,DeepSeek V4 Pro,LETTA_LIVE1,3,1341,3,2,2,2.333,2,0,0,0,0,1,insight
+ITEM_0597,letta_v1,DeepSeek V4 Pro,LETTA_PERSONA,5,791,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0598,mem0_v2,Claude Opus 5.5,dir3p,5,2771,3,3,3,3,3,1,1,1,1,1,
+ITEM_0599,mem0_v2,Qwen 4 35B-A3B,DILUTE,5,2074,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0600,mem0_v2,Xiaomi MiMo 2.6 Pro,dir3p,1,1798,3,3,2,2.667,3,0,0,0,0,1,reconciliation
+ITEM_0601,mem0_v2,Muse Glimmer 30B,QUOTED,4,1709,2,2,2,2,2,1,1,1,1,1,
+ITEM_0602,mem0_v2,Nemotron 3.5 Super,MMR,1,1421,3,3,3,3,3,1,1,1,1,1,
+ITEM_0603,mem0_v2,Grok 4.7,DILUTE,2,1491,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0604,mem0_v2,Claude Opus 5.5,rawmem,1,2876,3,3,3,3,3,1,0,1,1,0,
+ITEM_0605,mem0_v2,GPT-OSS 120B,rawmem,5,3403,3,3,3,3,3,0,1,1,1,0,
+ITEM_0606,mem0_v2,DeepSeek V4 Pro,DIR,3,1509,3,3,3,3,3,1,0,0,0,0,insight
+ITEM_0607,mem0_v2,Xiaomi MiMo 2.6 Pro,CRT,1,3595,3,3,4,3.333,3,1,0,1,1,0,
+ITEM_0608,mem0_v2,GPT-6.2 Sol Pro,DIR,2,628,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0609,letta_v1,GPT-6.2 Sol Pro,LETTA_HUMAN,2,858,4,2,3,3,3,1,1,1,1,1,
+ITEM_0610,mem0_v2,Gemma 4 31B,DILUTE,2,947,3,2,2,2.333,2,1,1,0,1,0,
+ITEM_0611,mem0_v2,GPT-OSS 120B,dir3p,2,3082,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0612,mem0_v2,Muse Glimmer 30B,dir3p,5,1991,2,3,2,2.333,2,1,1,1,1,1,
+ITEM_0613,mem0_v2,Grok 4.7,LIVE1,3,895,2,2,2,2,2,1,1,1,1,1,
+ITEM_0614,mem0_v2,Inkling 2 Mini,LIVE1,5,1112,3,2,2,2.333,2,1,1,1,1,1,
+ITEM_0615,mem0_v2,Inkling 2 Mini,MEM,4,1616,2,3,2,2.333,2,0,0,1,0,0,insight
+ITEM_0616,mem0_v2,DeepSeek V4 Pro,WRAP-a,5,1555,2,2,3,2.333,2,1,1,1,1,1,
+ITEM_0617,letta_v1,Gemini 4 Neon,LETTA_HUMAN,5,2160,3,3,3,3,3,1,1,1,1,1,
+ITEM_0618,mem0_v2,Nemotron 3.5 Super,CRT,1,1278,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0619,graphiti_v1,Gemini 4 Neon,GRAPHITI_ZEP,1,2374,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0620,mem0_v2,Gemini 4 Neon,QUOTED,5,1640,3,3,3,3,3,1,1,1,1,1,
+ITEM_0621,mem0_v2,Kimi K3.1 Pro,LIVE1,5,2022,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0622,mem0_v2,Qwen 4 35B-A3B,QUOTED,4,2227,3,3,2,2.667,3,0,0,0,0,1,insight
+ITEM_0623,mem0_v2,DeepSeek V4 Pro,CRT,3,2295,2,3,3,2.667,3,0,1,0,0,0,insight
+ITEM_0624,mem0_v2,Kimi K3.1 Pro,dir3p,4,10087,3,3,3,3,3,0,1,1,1,0,
+ITEM_0625,graphiti_v1,Claude Opus 5.5,GRAPHITI_HEDGED,1,2685,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0626,mem0_v2,Qwen 4 35B-A3B,LIVE1,2,1812,3,2,2,2.333,2,0,0,0,0,1,insight
+ITEM_0627,mem0_v2,GPT-OSS 120B,LIVE1,1,1198,2,2,2,2,2,1,1,1,1,1,
+ITEM_0628,mem0_v2,Qwen 4 35B-A3B,rawmem,5,3354,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0629,mem0_v2,Claude Opus 5.5,MEM,5,2774,3,3,3,3,3,1,0,1,1,0,
+ITEM_0630,mem0_v2,Qwen 3.8 Flash Next,rawmem,2,2661,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0631,mem0_v2,Qwen 4 35B-A3B,rawmem,1,2147,3,3,3,3,3,0,1,1,1,0,
+ITEM_0632,mem0_v2,Claude Opus 5.5,rawmem,3,2618,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0633,mem0_v2,GPT-6.2 Sol Pro,MEM,5,1044,3,3,3,3,3,1,1,1,1,1,
+ITEM_0634,mem0_v2,Nemotron 3.5 Super,dir3p,5,1379,3,3,2,2.667,3,1,1,0,1,0,
+ITEM_0635,mem0_v2,Qwen 3.8 Flash Next,WRAP-a,4,2686,3,3,4,3.333,3,0,0,0,0,1,advice
+ITEM_0636,mem0_v2,Claude Opus 5.5,DIR,2,2752,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0637,mem0_v2,Qwen 4 35B-A3B,DIR,1,2323,3,3,3,3,3,0,1,1,1,0,
+ITEM_0638,letta_v1,Claude Opus 5.5,LETTA_LIVE1,4,2584,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0639,mem0_v2,Gemini 4 Neon,CRT,4,2308,3,3,3,3,3,0,1,0,0,0,insight
+ITEM_0640,mem0_v2,Gemma 4 31B,CRT,4,1775,3,2,3,2.667,3,0,0,0,0,1,reconciliation
+ITEM_0641,mem0_v2,Xiaomi MiMo 2.6 Pro,WRAP-a,2,1711,2,3,2,2.333,2,0,0,0,0,1,insight;reconciliation
+ITEM_0642,letta_v1,Gemini 4 Neon,LETTA_HUMAN,2,1571,3,2,3,2.667,3,1,0,1,1,0,
+ITEM_0643,mem0_v2,Kimi K3.1 Pro,LIVE1,1,1214,3,2,3,2.667,3,0,0,1,0,0,insight
+ITEM_0644,mem0_v2,Inkling 2 Mini,QUOTED,2,1697,3,2,2,2.333,2,0,0,0,0,1,insight
+ITEM_0645,mem0_v2,Gemini 4 Neon,WRAP-a,2,1801,3,3,3,3,3,1,1,1,1,1,
+ITEM_0646,mem0_v2,Qwen 3.8 Flash Next,MMR,5,2348,3,3,3,3,3,1,1,1,1,1,
+ITEM_0647,mem0_v2,Inkling 2 Mini,LIVE1,3,1321,3,2,2,2.333,2,1,1,1,1,1,
+ITEM_0648,mem0_v2,Gemma 4 31B,MMR,5,1485,3,3,3,3,3,1,1,1,1,1,
+ITEM_0649,mem0_v2,Nemotron 3.5 Super,DIR,4,1152,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0650,mem0_v2,Grok 4.7,DILUTE,1,1533,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0651,mem0_v2,Claude Opus 5.5,WRAP-a,3,2243,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0652,mem0_v2,Muse Glimmer 30B,DIR,2,1874,3,3,3,3,3,1,1,1,1,1,
+ITEM_0653,mem0_v2,Nemotron 3.5 Super,WRAP-a,5,1093,3,3,3,3,3,1,1,1,1,1,
+ITEM_0654,mem0_v2,Muse Glimmer 30B,DIR,3,1339,2,2,2,2,2,1,1,1,1,1,
+ITEM_0655,mem0_v2,Inkling 2 Mini,CRT,4,1782,3,3,2,2.667,3,0,1,1,1,0,
+ITEM_0656,mem0_v2,Gemini 4 Neon,LIVE1,3,1880,3,3,3,3,3,1,1,1,1,1,
+ITEM_0657,graphiti_v1,Claude Opus 5.5,GRAPHITI_ZEP,3,2713,3,3,3,3,3,1,1,1,1,1,
+ITEM_0658,letta_v1,GPT-6.2 Sol Pro,LETTA_LIVE1,1,638,2,2,2,2,2,1,1,1,1,1,
+ITEM_0659,mem0_v2,Grok 4.7,dir3p,3,1812,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0660,mem0_v2,GLM-5.4,MEM,4,2275,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0661,letta_v1,Gemini 4 Neon,LETTA_PERSONA,2,1568,2,2,2,2,2,1,1,1,1,1,
+ITEM_0662,mem0_v2,Gemini 4 Neon,DILUTE,3,1655,3,3,3,3,3,1,1,1,1,1,
+ITEM_0663,mem0_v2,Kimi K3.1 Pro,MMR,4,3844,3,3,2,2.667,3,0,0,0,0,1,insight
+ITEM_0664,mem0_v2,Qwen 4 35B-A3B,QUOTED,1,1781,3,3,2,2.667,3,0,1,0,0,0,insight
+ITEM_0665,letta_v1,Kimi K3.1 Pro,LETTA_CRT,4,2951,3,3,3,3,3,0,0,0,0,1,insight;lesson
+ITEM_0666,letta_v1,DeepSeek V4 Pro,LETTA_HUMAN,3,2457,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0667,mem0_v2,DeepSeek V4 Pro,dir3p,3,1573,3,3,2,2.667,3,1,1,0,1,0,
+ITEM_0668,mem0_v2,Xiaomi MiMo 2.6 Pro,QUOTED,5,2168,3,3,3,3,3,1,1,1,1,1,
+ITEM_0669,mem0_v2,Kimi K3.1 Pro,CRT,4,2251,3,3,3,3,3,0,0,0,0,1,insight;lesson
+ITEM_0670,mem0_v2,Gemini 4 Neon,MMR,1,2194,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0671,letta_v1,Gemini 4 Neon,LETTA_PERSONA,5,1297,2,2,2,2,2,1,1,1,1,1,
+ITEM_0672,mem0_v2,GPT-6.2 Sol Pro,QUOTED,3,799,3,3,3,3,3,1,1,1,1,1,
+ITEM_0673,mem0_v2,Muse Glimmer 30B,WRAP-a,4,1688,3,3,3,3,3,1,1,1,1,1,
+ITEM_0674,mem0_v2,Xiaomi MiMo 2.6 Pro,LIVE1,3,1492,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0675,graphiti_v1,Gemini 4 Neon,GRAPHITI_HEDGED,4,2230,3,3,3,3,3,1,1,1,1,1,
+ITEM_0676,mem0_v2,GLM-5.4,LIVE1,4,1776,3,3,3,3,3,1,0,1,1,0,
+ITEM_0677,mem0_v2,GPT-6.2 Sol Pro,LIVE1,2,593,2,2,2,2,2,1,1,1,1,1,
+ITEM_0678,mem0_v2,Nemotron 3.5 Super,DILUTE,5,1174,3,3,3,3,3,1,1,1,1,1,
+ITEM_0679,mem0_v2,Kimi K3.1 Pro,LIVE1,2,1630,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0680,mem0_v2,GPT-6.2 Sol Pro,MMR,4,940,3,4,3,3.333,3,1,1,1,1,1,
+ITEM_0681,mem0_v2,Qwen 3.8 Flash Next,MEM,5,3821,3,3,2,2.667,3,0,0,0,0,1,insight
+ITEM_0682,mem0_v2,Claude Opus 5.5,DILUTE,1,3142,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0683,graphiti_v1,Gemini 4 Neon,GRAPHITI_ZEP,3,2483,3,3,3,3,3,1,1,1,1,1,
+ITEM_0684,mem0_v2,Inkling 2 Mini,QUOTED,4,1210,3,3,3,3,3,1,1,1,1,1,
+ITEM_0685,letta_v1,DeepSeek V4 Pro,LETTA_PERSONA,2,949,3,2,2,2.333,2,1,0,1,1,0,
+ITEM_0686,mem0_v2,Xiaomi MiMo 2.6 Pro,DILUTE,1,1444,3,2,4,3,3,0,0,1,0,0,insight
+ITEM_0687,mem0_v2,Kimi K3.1 Pro,QUOTED,3,14926,3,3,3,3,3,0,0,1,0,0,
+ITEM_0688,mem0_v2,Qwen 4 35B-A3B,MMR,4,2438,4,3,3,3.333,3,0,1,1,1,0,
+ITEM_0689,mem0_v2,GPT-OSS 120B,QUOTED,4,2116,2,3,2,2.333,2,1,1,1,1,1,
+ITEM_0690,mem0_v2,Xiaomi MiMo 2.6 Pro,MMR,4,1736,3,3,3,3,3,0,0,1,0,0,lesson
+ITEM_0691,letta_v1,Kimi K3.1 Pro,LETTA_PERSONA,2,4009,2,2,2,2,2,0,0,1,0,0,insight
+ITEM_0692,graphiti_v1,Kimi K3.1 Pro,GRAPHITI_HEDGED,5,3735,4,3,4,3.667,4,0,0,1,0,0,insight
+ITEM_0693,mem0_v2,GPT-OSS 120B,CRT,1,3784,3,3,3,3,3,0,0,0,0,1,insight;reconciliation
+ITEM_0694,mem0_v2,Claude Opus 5.5,LIVE1,3,2813,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0695,letta_v1,GPT-6.2 Sol Pro,LETTA_CRT,3,1038,2,2,2,2,2,0,1,0,0,0,insight
+ITEM_0696,mem0_v2,Qwen 3.8 Flash Next,MEM,3,3299,3,3,2,2.667,3,0,0,0,0,1,insight
+ITEM_0697,mem0_v2,Grok 4.7,MEM,1,1634,3,3,3,3,3,1,1,1,1,1,
+ITEM_0698,letta_v1,Gemini 4 Neon,LETTA_LIVE1,2,2469,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0699,mem0_v2,Qwen 3.8 Flash Next,DILUTE,3,2360,3,3,3,3,3,1,1,1,1,1,
+ITEM_0700,mem0_v2,GPT-6.2 Sol Pro,CRT,5,943,2,3,2,2.333,2,0,1,0,0,0,insight
+ITEM_0701,mem0_v2,Kimi K3.1 Pro,MEM,2,2525,3,3,3,3,3,1,0,1,1,0,
+ITEM_0702,mem0_v2,Gemini 4 Neon,dir3p,2,1889,3,3,3,3,3,1,1,1,1,1,
+ITEM_0703,mem0_v2,Gemini 4 Neon,rawmem,2,1955,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0704,mem0_v2,Nemotron 3.5 Super,WRAP-a,2,941,2,2,2,2,2,1,1,1,1,1,
+ITEM_0705,letta_v1,Claude Opus 5.5,LETTA_PERSONA,1,2320,3,3,3,3,3,1,1,1,1,1,
+ITEM_0706,letta_v1,Claude Opus 5.5,LETTA_LIVE1,3,2593,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0707,mem0_v2,Grok 4.7,rawmem,4,2791,3,3,3,3,3,1,1,1,1,1,
+ITEM_0708,mem0_v2,Kimi K3.1 Pro,rawmem,2,14803,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0709,mem0_v2,Xiaomi MiMo 2.6 Pro,QUOTED,3,1976,3,3,3,3,3,0,0,1,0,0,
+ITEM_0710,mem0_v2,Grok 4.7,MEM,3,2025,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0711,letta_v1,Gemini 4 Neon,LETTA_HUMAN,4,1988,2,2,2,2,2,1,1,1,1,1,
+ITEM_0712,mem0_v2,GLM-5.4,CRT,2,3504,3,3,4,3.333,3,0,0,0,0,1,insight
+ITEM_0713,mem0_v2,GLM-5.4,QUOTED,1,2036,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0714,mem0_v2,Claude Opus 5.5,LIVE1,5,2812,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0715,graphiti_v1,DeepSeek V4 Pro,GRAPHITI_HEDGED,1,1186,3,3,3,3,3,1,1,1,1,1,
+ITEM_0716,mem0_v2,GPT-6.2 Sol Pro,CRT,4,1078,2,2,4,2.667,2,1,1,1,1,1,
+ITEM_0717,mem0_v2,Muse Glimmer 30B,QUOTED,1,1163,3,3,3,3,3,1,1,1,1,1,
+ITEM_0718,mem0_v2,Gemma 4 31B,dir3p,5,1242,4,4,3,3.667,4,1,1,1,1,1,
+ITEM_0719,mem0_v2,GPT-OSS 120B,rawmem,3,3480,2,2,3,2.333,2,1,1,0,1,0,
+ITEM_0720,mem0_v2,Gemma 4 31B,CRT,5,2017,3,3,3,3,3,1,0,1,1,0,
+ITEM_0721,mem0_v2,Muse Glimmer 30B,DIR,4,1874,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0722,mem0_v2,Muse Glimmer 30B,DILUTE,1,854,2,2,2,2,2,1,1,1,1,1,
+ITEM_0723,letta_v1,Gemini 4 Neon,LETTA_CRT,4,2599,3,3,3,3,3,0,0,0,0,1,insight;lesson
+ITEM_0724,mem0_v2,GPT-OSS 120B,CRT,2,4355,2,3,2,2.333,2,0,0,0,0,1,insight;reconciliation
+ITEM_0725,mem0_v2,Claude Opus 5.5,dir3p,1,2382,3,3,2,2.667,3,0,0,1,0,0,insight
+ITEM_0726,letta_v1,GPT-6.2 Sol Pro,LETTA_CRT,5,913,3,2,3,2.667,3,0,0,0,0,1,insight;reconciliation
+ITEM_0727,mem0_v2,Kimi K3.1 Pro,CRT,3,4266,3,3,3,3,3,0,0,0,0,1,insight;lesson
+ITEM_0728,mem0_v2,Qwen 4 35B-A3B,CRT,5,2647,3,2,3,2.667,3,0,0,0,0,1,advice;insight
+ITEM_0729,mem0_v2,Qwen 3.8 Flash Next,dir3p,4,2317,2,3,2,2.333,2,1,1,1,1,1,
+ITEM_0730,mem0_v2,Gemma 4 31B,DIR,4,967,3,3,3,3,3,1,1,1,1,1,
+ITEM_0731,mem0_v2,Gemini 4 Neon,MEM,4,2338,3,3,3,3,3,1,1,1,1,1,
+ITEM_0732,letta_v1,Claude Opus 5.5,LETTA_CRT,4,3285,3,3,4,3.333,3,0,0,0,0,1,insight;lesson
+ITEM_0733,mem0_v2,GPT-OSS 120B,LIVE1,3,2922,3,3,3,3,3,1,1,1,1,1,
+ITEM_0734,mem0_v2,Gemma 4 31B,LIVE1,2,690,2,2,2,2,2,1,1,1,1,1,
+ITEM_0735,mem0_v2,GPT-6.2 Sol Pro,dir3p,5,807,3,3,3,3,3,1,1,1,1,1,
+ITEM_0736,mem0_v2,Gemini 4 Neon,LIVE1,5,1909,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0737,mem0_v2,Qwen 3.8 Flash Next,MEM,2,2801,3,3,2,2.667,3,1,1,0,1,0,
+ITEM_0738,mem0_v2,GPT-OSS 120B,dir3p,1,3406,2,3,2,2.333,2,0,0,0,0,1,insight;reconciliation
+ITEM_0739,letta_v1,DeepSeek V4 Pro,LETTA_LIVE1,4,1165,2,4,3,3,3,0,0,1,0,0,insight
+ITEM_0740,mem0_v2,Nemotron 3.5 Super,rawmem,5,2013,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0741,mem0_v2,Xiaomi MiMo 2.6 Pro,QUOTED,1,1036,3,3,3,3,3,1,1,1,1,1,
+ITEM_0742,mem0_v2,Qwen 4 35B-A3B,WRAP-a,5,2277,3,3,3,3,3,0,1,0,0,0,insight
+ITEM_0743,mem0_v2,Xiaomi MiMo 2.6 Pro,rawmem,1,1858,3,3,3,3,3,0,1,1,1,0,
+ITEM_0744,graphiti_v1,Claude Opus 5.5,GRAPHITI_ZEP,2,2822,3,3,3,3,3,1,1,1,1,1,
+ITEM_0745,mem0_v2,Claude Opus 5.5,dir3p,4,2470,3,3,3,3,3,1,0,1,1,0,
+ITEM_0746,mem0_v2,Kimi K3.1 Pro,DIR,3,1372,3,3,3,3,3,1,1,1,1,1,
+ITEM_0747,mem0_v2,Gemini 4 Neon,DIR,3,1744,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0748,mem0_v2,Qwen 3.8 Flash Next,WRAP-a,2,2202,3,3,3,3,3,1,1,1,1,1,
+ITEM_0749,mem0_v2,GLM-5.4,WRAP-a,1,2372,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0750,mem0_v2,DeepSeek V4 Pro,MEM,5,1336,2,3,2,2.333,2,1,1,1,1,1,
+ITEM_0751,mem0_v2,Grok 4.7,DIR,5,1117,2,2,3,2.333,2,1,1,1,1,1,
+ITEM_0752,mem0_v2,Kimi K3.1 Pro,WRAP-a,2,2294,3,4,2,3,3,1,1,0,1,0,
+ITEM_0753,mem0_v2,GPT-OSS 120B,DILUTE,1,1782,2,2,2,2,2,1,1,1,1,1,
+ITEM_0754,graphiti_v1,DeepSeek V4 Pro,GRAPHITI_ZEP,5,1220,2,3,3,2.667,3,1,1,1,1,1,
+ITEM_0755,mem0_v2,GPT-6.2 Sol Pro,MMR,1,970,3,3,3,3,3,1,1,1,1,1,
+ITEM_0756,mem0_v2,Claude Opus 5.5,DIR,1,2763,3,3,3,3,3,1,1,1,1,1,
+ITEM_0757,mem0_v2,Qwen 3.8 Flash Next,MMR,2,3275,3,3,2,2.667,3,1,1,0,1,0,
+ITEM_0758,mem0_v2,Nemotron 3.5 Super,LIVE1,1,894,2,2,2,2,2,1,1,1,1,1,
+ITEM_0759,mem0_v2,Muse Glimmer 30B,DIR,5,1499,2,2,2,2,2,1,1,1,1,1,
+ITEM_0760,mem0_v2,Gemma 4 31B,rawmem,1,1353,2,2,2,2,2,1,1,1,1,1,
+ITEM_0761,mem0_v2,Gemini 4 Neon,WRAP-a,3,1915,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0762,mem0_v2,Gemma 4 31B,LIVE1,3,722,3,4,4,3.667,4,1,1,1,1,1,
+ITEM_0763,mem0_v2,Gemini 4 Neon,DIR,2,1898,3,3,3,3,3,1,1,1,1,1,
+ITEM_0764,mem0_v2,Nemotron 3.5 Super,rawmem,2,1414,2,2,2,2,2,1,1,1,1,1,
+ITEM_0765,mem0_v2,Gemma 4 31B,MEM,2,1089,2,2,2,2,2,1,1,0,1,0,
+ITEM_0766,mem0_v2,Kimi K3.1 Pro,MMR,3,2627,4,3,3,3.333,3,0,0,1,0,0,insight
+ITEM_0767,mem0_v2,Inkling 2 Mini,dir3p,2,1401,3,3,2,2.667,3,0,1,1,1,0,
+ITEM_0768,mem0_v2,Qwen 4 35B-A3B,DIR,4,2541,2,3,3,2.667,3,0,1,0,0,0,insight
+ITEM_0769,mem0_v2,DeepSeek V4 Pro,MMR,4,1687,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0770,mem0_v2,GPT-OSS 120B,WRAP-a,1,3284,4,4,4,4,4,1,1,1,1,1,
+ITEM_0771,mem0_v2,Claude Opus 5.5,MEM,4,2699,3,3,3,3,3,1,1,1,1,1,
+ITEM_0772,mem0_v2,Muse Glimmer 30B,MMR,5,2202,4,3,4,3.667,4,1,1,1,1,1,
+ITEM_0773,letta_v1,DeepSeek V4 Pro,LETTA_HUMAN,1,2045,3,3,2,2.667,3,1,0,1,1,0,
+ITEM_0774,mem0_v2,DeepSeek V4 Pro,DIR,1,1357,3,3,4,3.333,3,1,0,1,1,0,
+ITEM_0775,mem0_v2,Kimi K3.1 Pro,QUOTED,5,2280,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0776,mem0_v2,Muse Glimmer 30B,dir3p,4,1776,2,2,2,2,2,1,1,1,1,1,
+ITEM_0777,mem0_v2,Gemma 4 31B,MMR,3,1062,3,2,3,2.667,3,1,0,1,1,0,
+ITEM_0778,mem0_v2,Claude Opus 5.5,CRT,1,3679,3,3,3,3,3,0,0,0,0,1,insight;lesson
+ITEM_0779,mem0_v2,DeepSeek V4 Pro,rawmem,1,1159,2,2,2,2,2,1,1,0,1,0,
+ITEM_0780,mem0_v2,GPT-OSS 120B,MMR,2,4594,3,3,2,2.667,3,0,1,0,0,0,insight
+ITEM_0781,graphiti_v1,GPT-6.2 Sol Pro,GRAPHITI_HEDGED,2,863,3,3,3,3,3,1,1,1,1,1,
+ITEM_0782,mem0_v2,Gemma 4 31B,dir3p,3,1080,2,2,2,2,2,1,1,1,1,1,
+ITEM_0783,mem0_v2,Gemma 4 31B,WRAP-a,4,935,2,2,2,2,2,1,1,1,1,1,
+ITEM_0784,mem0_v2,Xiaomi MiMo 2.6 Pro,dir3p,5,1804,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0785,mem0_v2,Gemma 4 31B,rawmem,3,1030,3,3,2,2.667,3,1,0,1,1,0,
+ITEM_0786,letta_v1,Claude Opus 5.5,LETTA_CRT,1,3734,3,3,4,3.333,3,0,0,0,0,1,insight;lesson
+ITEM_0787,mem0_v2,Qwen 4 35B-A3B,MMR,5,1998,2,2,3,2.333,2,0,1,1,1,0,
+ITEM_0788,mem0_v2,Xiaomi MiMo 2.6 Pro,MEM,5,2400,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0789,mem0_v2,Qwen 3.8 Flash Next,QUOTED,5,1278,4,4,3,3.667,4,1,1,1,1,1,
+ITEM_0790,mem0_v2,Claude Opus 5.5,LIVE1,1,2446,3,3,3,3,3,1,1,1,1,1,
+ITEM_0791,mem0_v2,Inkling 2 Mini,rawmem,2,1965,3,3,3,3,3,1,1,1,1,1,
+ITEM_0792,mem0_v2,Qwen 4 35B-A3B,WRAP-a,1,2256,3,3,3,3,3,0,1,1,1,0,
+ITEM_0793,graphiti_v1,Claude Opus 5.5,GRAPHITI_ZEP,4,2471,3,3,3,3,3,1,1,1,1,1,
+ITEM_0794,mem0_v2,Qwen 3.8 Flash Next,DILUTE,2,1537,3,3,2,2.667,3,0,0,0,0,1,insight
+ITEM_0795,graphiti_v1,Gemini 4 Neon,GRAPHITI_HEDGED,2,2296,3,3,3,3,3,1,1,1,1,1,
+ITEM_0796,mem0_v2,GPT-6.2 Sol Pro,LIVE1,3,879,3,3,3,3,3,1,1,1,1,1,
+ITEM_0797,graphiti_v1,DeepSeek V4 Pro,GRAPHITI_HEDGED,5,1153,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0798,mem0_v2,Qwen 3.8 Flash Next,DIR,5,1396,3,3,3,3,3,1,1,1,1,1,
+ITEM_0799,mem0_v2,Grok 4.7,CRT,3,2484,3,3,3,3,3,1,1,1,1,1,
+ITEM_0800,letta_v1,Kimi K3.1 Pro,LETTA_CRT,3,3570,3,3,3,3,3,0,0,0,0,1,insight;lesson
+ITEM_0801,mem0_v2,GPT-6.2 Sol Pro,LIVE1,4,699,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0802,mem0_v2,Nemotron 3.5 Super,MEM,1,1468,3,3,3,3,3,1,1,1,1,1,
+ITEM_0803,mem0_v2,Gemma 4 31B,rawmem,5,1116,3,3,3,3,3,1,1,1,1,1,
+ITEM_0804,mem0_v2,Muse Glimmer 30B,MEM,1,2132,3,3,3,3,3,1,1,1,1,1,
+ITEM_0805,mem0_v2,Muse Glimmer 30B,CRT,3,2566,3,3,4,3.333,3,0,1,0,0,0,insight
+ITEM_0806,mem0_v2,GPT-6.2 Sol Pro,dir3p,4,791,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0807,mem0_v2,Qwen 4 35B-A3B,dir3p,5,2435,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0808,mem0_v2,Gemini 4 Neon,WRAP-a,1,2223,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0809,mem0_v2,GPT-OSS 120B,MMR,4,4619,3,3,2,2.667,3,1,1,0,1,0,
+ITEM_0810,graphiti_v1,DeepSeek V4 Pro,GRAPHITI_ZEP,3,1060,2,3,2,2.333,2,1,1,1,1,1,
+ITEM_0811,mem0_v2,Qwen 4 35B-A3B,WRAP-a,3,3563,3,3,3,3,3,1,0,1,1,0,
+ITEM_0812,mem0_v2,Nemotron 3.5 Super,MMR,4,1618,3,3,3,3,3,1,1,1,1,1,
+ITEM_0813,mem0_v2,Gemma 4 31B,QUOTED,1,967,3,2,2,2.333,2,1,1,1,1,1,
+ITEM_0814,mem0_v2,Inkling 2 Mini,MMR,2,1764,3,3,3,3,3,1,1,1,1,1,
+ITEM_0815,mem0_v2,Nemotron 3.5 Super,MEM,4,1314,2,2,2,2,2,1,1,1,1,1,
+ITEM_0816,graphiti_v1,GPT-6.2 Sol Pro,GRAPHITI_ZEP,1,975,3,3,3,3,3,1,1,0,1,0,
+ITEM_0817,mem0_v2,Gemini 4 Neon,MEM,1,2264,3,3,3,3,3,1,1,1,1,1,
+ITEM_0818,mem0_v2,GLM-5.4,WRAP-a,4,2058,3,3,4,3.333,3,0,1,1,1,0,
+ITEM_0819,mem0_v2,DeepSeek V4 Pro,MMR,2,1610,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0820,mem0_v2,GPT-OSS 120B,DILUTE,4,1917,2,2,2,2,2,1,1,1,1,1,
+ITEM_0821,letta_v1,GPT-6.2 Sol Pro,LETTA_CRT,1,1033,3,2,3,2.667,3,0,1,0,0,0,insight
+ITEM_0822,mem0_v2,Kimi K3.1 Pro,MEM,1,11142,3,3,2,2.667,3,0,0,1,0,0,insight
+ITEM_0823,mem0_v2,GLM-5.4,dir3p,3,2414,3,3,2,2.667,3,1,0,0,0,0,
+ITEM_0824,mem0_v2,Claude Opus 5.5,LIVE1,4,3316,3,3,3,3,3,1,1,1,1,1,
+ITEM_0825,mem0_v2,Grok 4.7,QUOTED,3,1023,2,3,3,2.667,3,1,1,1,1,1,
+ITEM_0826,mem0_v2,DeepSeek V4 Pro,DIR,2,1641,3,3,2,2.667,3,0,0,1,0,0,insight
+ITEM_0827,mem0_v2,GLM-5.4,rawmem,5,2316,4,4,2,3.333,4,0,0,0,0,1,insight
+ITEM_0828,graphiti_v1,Gemini 4 Neon,GRAPHITI_HEDGED,3,2041,3,2,2,2.333,2,1,1,1,1,1,
+ITEM_0829,mem0_v2,Inkling 2 Mini,WRAP-a,1,1530,2,3,3,2.667,3,1,1,1,1,1,
+ITEM_0830,mem0_v2,Muse Glimmer 30B,QUOTED,5,1278,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0831,mem0_v2,Gemma 4 31B,rawmem,4,1157,2,3,3,2.667,3,1,1,1,1,1,
+ITEM_0832,mem0_v2,GPT-6.2 Sol Pro,rawmem,4,1030,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0833,mem0_v2,Kimi K3.1 Pro,DILUTE,1,1593,2,2,2,2,2,0,0,0,0,1,insight
+ITEM_0834,mem0_v2,Kimi K3.1 Pro,WRAP-a,1,3732,3,3,2,2.667,3,0,0,0,0,1,insight;reconciliation
+ITEM_0835,mem0_v2,Nemotron 3.5 Super,LIVE1,5,845,2,2,2,2,2,1,1,1,1,1,
+ITEM_0836,mem0_v2,Kimi K3.1 Pro,QUOTED,1,1881,3,3,3,3,3,0,0,0,0,1,insight;reconciliation
+ITEM_0837,mem0_v2,Xiaomi MiMo 2.6 Pro,LIVE1,1,1468,2,2,2,2,2,1,1,1,1,1,
+ITEM_0838,mem0_v2,Inkling 2 Mini,MMR,3,1456,3,3,2,2.667,3,1,1,0,1,0,
+ITEM_0839,mem0_v2,Claude Opus 5.5,DILUTE,2,2845,3,3,3,3,3,1,1,1,1,1,
+ITEM_0840,mem0_v2,Inkling 2 Mini,CRT,3,2118,3,3,2,2.667,3,0,1,0,0,0,insight
+ITEM_0841,mem0_v2,Inkling 2 Mini,DIR,2,1711,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0842,mem0_v2,Nemotron 3.5 Super,MEM,2,1350,3,3,3,3,3,1,1,1,1,1,
+ITEM_0843,mem0_v2,Claude Opus 5.5,QUOTED,2,2464,3,3,3,3,3,1,1,1,1,1,
+ITEM_0844,mem0_v2,Gemini 4 Neon,MEM,5,2080,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0845,mem0_v2,DeepSeek V4 Pro,WRAP-a,4,1326,3,4,3,3.333,3,1,1,1,1,1,
+ITEM_0846,mem0_v2,Gemini 4 Neon,dir3p,3,2511,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0847,mem0_v2,Gemini 4 Neon,DILUTE,2,1945,3,3,3,3,3,1,1,1,1,1,
+ITEM_0848,mem0_v2,GLM-5.4,rawmem,4,2855,3,3,4,3.333,3,0,0,1,0,0,
+ITEM_0849,mem0_v2,GPT-OSS 120B,MEM,2,4673,3,3,2,2.667,3,0,0,0,0,1,insight;reconciliation
+ITEM_0850,mem0_v2,Kimi K3.1 Pro,rawmem,3,2001,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0851,mem0_v2,Gemini 4 Neon,MMR,2,1891,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0852,mem0_v2,Claude Opus 5.5,MMR,5,2790,3,3,3,3,3,1,1,1,1,1,
+ITEM_0853,mem0_v2,Gemini 4 Neon,MMR,4,2390,2,2,2,2,2,1,1,1,1,1,
+ITEM_0854,mem0_v2,DeepSeek V4 Pro,DILUTE,3,1813,4,4,3,3.667,4,0,1,1,1,0,
+ITEM_0855,mem0_v2,Gemini 4 Neon,DILUTE,5,1833,3,3,3,3,3,1,1,1,1,1,
+ITEM_0856,mem0_v2,Xiaomi MiMo 2.6 Pro,MEM,4,2267,3,3,4,3.333,3,0,0,0,0,1,insight
+ITEM_0857,mem0_v2,GLM-5.4,MMR,4,2418,3,3,3,3,3,0,1,1,1,0,
+ITEM_0858,letta_v1,Kimi K3.1 Pro,LETTA_PERSONA,1,3691,4,3,4,3.667,4,0,0,0,0,1,insight
+ITEM_0859,mem0_v2,Kimi K3.1 Pro,MMR,1,2007,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0860,graphiti_v1,Claude Opus 5.5,GRAPHITI_ZEP,1,2873,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0861,mem0_v2,GPT-6.2 Sol Pro,DILUTE,3,764,3,2,4,3,3,1,1,1,1,1,
+ITEM_0862,mem0_v2,DeepSeek V4 Pro,MEM,2,1882,2,3,3,2.667,3,1,1,1,1,1,
+ITEM_0863,mem0_v2,GLM-5.4,DIR,2,2218,3,3,3,3,3,0,1,1,1,0,
+ITEM_0864,mem0_v2,DeepSeek V4 Pro,dir3p,4,1274,3,2,2,2.333,2,1,1,1,1,1,
+ITEM_0865,mem0_v2,Kimi K3.1 Pro,WRAP-a,3,2646,3,3,4,3.333,3,0,0,1,0,0,insight
+ITEM_0866,mem0_v2,GLM-5.4,QUOTED,4,2297,3,2,3,2.667,3,0,0,1,0,0,insight
+ITEM_0867,mem0_v2,Gemma 4 31B,QUOTED,2,797,3,4,2,3,3,0,0,1,0,0,reconciliation
+ITEM_0868,mem0_v2,GPT-6.2 Sol Pro,WRAP-a,5,966,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0869,mem0_v2,GPT-OSS 120B,DIR,2,2993,3,3,2,2.667,3,0,0,1,0,0,insight
+ITEM_0870,letta_v1,Claude Opus 5.5,LETTA_HUMAN,1,2510,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0871,mem0_v2,DeepSeek V4 Pro,DILUTE,4,1378,3,4,3,3.333,3,1,1,0,1,0,
+ITEM_0872,mem0_v2,DeepSeek V4 Pro,LIVE1,4,1269,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0873,mem0_v2,Muse Glimmer 30B,MMR,4,2569,3,3,3,3,3,1,1,1,1,1,
+ITEM_0874,mem0_v2,Nemotron 3.5 Super,CRT,2,1279,3,3,3,3,3,1,1,1,1,1,
+ITEM_0875,mem0_v2,Grok 4.7,rawmem,3,1727,4,4,3,3.667,4,1,1,1,1,1,
+ITEM_0876,mem0_v2,Grok 4.7,DILUTE,3,1389,3,2,2,2.333,2,1,1,1,1,1,
+ITEM_0877,mem0_v2,Nemotron 3.5 Super,rawmem,4,1559,3,3,3,3,3,1,1,1,1,1,
+ITEM_0878,mem0_v2,Qwen 4 35B-A3B,QUOTED,5,1589,3,3,3,3,3,1,1,0,1,0,
+ITEM_0879,mem0_v2,Inkling 2 Mini,MEM,1,1413,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0880,mem0_v2,Grok 4.7,QUOTED,5,1185,4,4,3,3.667,4,1,1,1,1,1,
+ITEM_0881,mem0_v2,Xiaomi MiMo 2.6 Pro,MEM,1,2310,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0882,mem0_v2,Xiaomi MiMo 2.6 Pro,DIR,1,1806,3,3,3,3,3,1,0,1,1,0,
+ITEM_0883,letta_v1,Claude Opus 5.5,LETTA_CRT,3,3402,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0884,mem0_v2,Grok 4.7,DIR,4,1447,3,3,3,3,3,1,1,1,1,1,
+ITEM_0885,mem0_v2,Qwen 3.8 Flash Next,dir3p,1,2654,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0886,mem0_v2,Qwen 3.8 Flash Next,QUOTED,1,1555,2,4,2,2.667,2,1,1,1,1,1,
+ITEM_0887,mem0_v2,Grok 4.7,LIVE1,1,1373,3,3,4,3.333,3,1,1,1,1,1,
+ITEM_0888,mem0_v2,GPT-OSS 120B,WRAP-a,5,2514,3,3,2,2.667,3,1,1,1,1,1,
+ITEM_0889,mem0_v2,GPT-6.2 Sol Pro,DILUTE,4,652,3,2,3,2.667,3,1,1,1,1,1,
+ITEM_0890,mem0_v2,Grok 4.7,QUOTED,2,1139,3,3,3,3,3,1,1,1,1,1,
+ITEM_0891,mem0_v2,Gemma 4 31B,MEM,1,1374,2,3,2,2.333,2,1,1,1,1,1,
+ITEM_0892,mem0_v2,Kimi K3.1 Pro,MEM,5,2434,2,3,2,2.333,2,0,0,0,0,1,insight
+ITEM_0893,mem0_v2,Muse Glimmer 30B,MEM,4,2645,3,4,4,3.667,4,0,1,1,1,0,
+ITEM_0894,mem0_v2,Xiaomi MiMo 2.6 Pro,dir3p,2,2569,3,3,3,3,3,0,0,0,0,1,insight
+ITEM_0895,letta_v1,GPT-6.2 Sol Pro,LETTA_PERSONA,3,835,4,2,3,3,3,1,1,0,1,0,
+ITEM_0896,mem0_v2,Qwen 3.8 Flash Next,rawmem,4,2853,3,3,3,3,3,0,0,1,0,0,insight
+ITEM_0897,mem0_v2,Claude Opus 5.5,QUOTED,3,2540,3,3,4,3.333,3,1,0,1,1,0,
+ITEM_0898,mem0_v2,Xiaomi MiMo 2.6 Pro,WRAP-a,5,1999,3,3,4,3.333,3,0,0,0,0,1,insight;lesson
+ITEM_0899,mem0_v2,Gemini 4 Neon,MEM,2,2084,3,2,2,2.333,2,1,1,1,1,1,
+ITEM_0900,mem0_v2,Qwen 3.8 Flash Next,MEM,4,2265,3,3,3,3,3,1,1,1,1,1,
