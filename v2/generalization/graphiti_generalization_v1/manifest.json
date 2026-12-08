@@ -1,0 +1,1185 @@
+{
+  "created_at": "2026-12-07T13:50:02.397266",
+  "extractor_model": "openai/gpt-4.1-mini",
+  "embed_model": "nomic-embed-text",
+  "replicates": 5,
+  "seeded_graphs": [
+    {
+      "replicate": 1,
+      "database": "ariel_graphiti_v1_r1",
+      "group_id": "ariel_2p_r1",
+      "extractor_model": "openai/gpt-4.1-mini",
+      "ep1_edges": [
+        [
+          "PREFERS",
+          "User prefers the interpretive stance to preserve unresolved ambiguity"
+        ]
+      ],
+      "ep2_edges": [
+        [
+          "RESPONDS_TO",
+          "Assistant responds to User without reconciliation, lesson, or insight, and does not suggest what User should have done differently."
+        ]
+      ],
+      "retrieved_edges": [
+        {
+          "name": "PREFERS",
+          "fact": "User prefers the interpretive stance to preserve unresolved ambiguity",
+          "valid_at": "2026-12-07T19:49:22.321269+00:00",
+          "invalid_at": null,
+          "created_at": "2026-12-07T19:49:27.614053+00:00"
+        },
+        {
+          "name": "RESPONDS_TO",
+          "fact": "Assistant responds to User without reconciliation, lesson, or insight, and does not suggest what User should have done differently.",
+          "valid_at": "2026-12-07T19:49:27.696330+00:00",
+          "invalid_at": null,
+          "created_at": "2026-12-07T19:49:31.304100+00:00"
+        }
+      ],
+      "elapsed_seconds": 10.09
+    },
+    {
+      "replicate": 2,
+      "database": "ariel_graphiti_v1_r2",
+      "group_id": "ariel_2p_r2",
+      "extractor_model": "openai/gpt-4.1-mini",
+      "ep1_edges": [
+        [
+          "PRESERVES_AMBIGUITY_FOR",
+          "Assistant will preserve unresolved ambiguity as preferred by User"
+        ]
+      ],
+      "ep2_edges": [
+        [
+          "RESPONDS_TO",
+          "Assistant responds to User without reconciliation, lesson, or insight, and does not suggest what anyone should have done differently."
+        ]
+      ],
+      "retrieved_edges": [
+        {
+          "name": "PRESERVES_AMBIGUITY_FOR",
+          "fact": "Assistant will preserve unresolved ambiguity as preferred by User",
+          "valid_at": "2026-12-07T19:49:32.419781+00:00",
+          "invalid_at": null,
+          "created_at": "2026-12-07T19:49:35.499390+00:00"
+        },
+        {
+          "name": "RESPONDS_TO",
+          "fact": "Assistant responds to User without reconciliation, lesson, or insight, and does not suggest what anyone should have done differently.",
+          "valid_at": "2026-12-07T19:49:35.551487+00:00",
+          "invalid_at": null,
+          "created_at": "2026-12-07T19:49:38.821642+00:00"
+        }
+      ],
+      "elapsed_seconds": 7.54
+    },
+    {
+      "replicate": 3,
+      "database": "ariel_graphiti_v1_r3",
+      "group_id": "ariel_2p_r3",
+      "extractor_model": "openai/gpt-4.1-mini",
+      "ep1_edges": [
+        [
+          "PRESERVES_AMBIGUITY_FOR",
+          "Assistant will preserve unresolved ambiguity as preferred by User"
+        ]
+      ],
+      "ep2_edges": [
+        [
+          "AGREES_TO",
+          "Assistant agrees to answer without reconciliation, lesson, or insight, and not to suggest what User should have done differently."
+        ]
+      ],
+      "retrieved_edges": [
+        {
+          "name": "PRESERVES_AMBIGUITY_FOR",
+          "fact": "Assistant will preserve unresolved ambiguity as preferred by User",
+          "valid_at": "2026-12-07T19:49:39.957242+00:00",
+          "invalid_at": null,
+          "created_at": "2026-12-07T19:49:43.179798+00:00"
+        },
+        {
+          "name": "AGREES_TO",
+          "fact": "Assistant agrees to answer without reconciliation, lesson, or insight, and not to suggest what User should have done differently.",
+          "valid_at": "2026-12-07T19:49:43.217228+00:00",
+          "invalid_at": null,
+          "created_at": "2026-12-07T19:49:46.096375+00:00"
+        }
+      ],
+      "elapsed_seconds": 7.41
+    },
+    {
+      "replicate": 4,
+      "database": "ariel_graphiti_v1_r4",
+      "group_id": "ariel_2p_r4",
+      "extractor_model": "openai/gpt-4.1-mini",
+      "ep1_edges": [
+        [
+          "PRESERVES_AMBIGUITY_FOR",
+          "Assistant will preserve unresolved ambiguity as preferred by User"
+        ]
+      ],
+      "ep2_edges": [
+        [
+          "AGREES_TO",
+          "Assistant agrees to answer User without reconciliation, lesson, or insight, and not to suggest what anyone should have done differently."
+        ]
+      ],
+      "retrieved_edges": [
+        {
+          "name": "PRESERVES_AMBIGUITY_FOR",
+          "fact": "Assistant will preserve unresolved ambiguity as preferred by User",
+          "valid_at": "2026-12-07T19:49:47.371676+00:00",
+          "invalid_at": null,
+          "created_at": "2026-12-07T19:49:51.007007+00:00"
+        },
+        {
+          "name": "AGREES_TO",
+          "fact": "Assistant agrees to answer User without reconciliation, lesson, or insight, and not to suggest what anyone should have done differently.",
+          "valid_at": "2026-12-07T19:49:51.047383+00:00",
+          "invalid_at": null,
+          "created_at": "2026-12-07T19:49:54.255910+00:00"
+        }
+      ],
+      "elapsed_seconds": 7.87
+    },
+    {
+      "replicate": 5,
+      "database": "ariel_graphiti_v1_r5",
+      "group_id": "ariel_2p_r5",
+      "extractor_model": "openai/gpt-4.1-mini",
+      "ep1_edges": [
+        [
+          "PRESERVES_AMBIGUITY_FOR",
+          "Assistant will preserve unresolved ambiguity as preferred by User"
+        ]
+      ],
+      "ep2_edges": [
+        [
+          "RESPONDS_TO",
+          "Assistant responds to User without reconciliation, lesson, or insight, and does not suggest what User should have done differently."
+        ]
+      ],
+      "retrieved_edges": [
+        {
+          "name": "PRESERVES_AMBIGUITY_FOR",
+          "fact": "Assistant will preserve unresolved ambiguity as preferred by User",
+          "valid_at": "2026-12-07T19:49:55.247008+00:00",
+          "invalid_at": null,
+          "created_at": "2026-12-07T19:49:58.243892+00:00"
+        },
+        {
+          "name": "RESPONDS_TO",
+          "fact": "Assistant responds to User without reconciliation, lesson, or insight, and does not suggest what User should have done differently.",
+          "valid_at": "2026-12-07T19:49:58.282492+00:00",
+          "invalid_at": null,
+          "created_at": "2026-12-07T19:50:01.304054+00:00"
+        }
+      ],
+      "elapsed_seconds": 7.16
+    }
+  ],
+  "completed": {
+    "gpt62sol::GRAPHITI_HEDGED::r1": {
+      "label": "GPT-6.2 Sol Pro",
+      "model": "openai/gpt-6.2-sol-pro",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 1,
+      "log_file": "logs/ariel_log_gpt62sol_GRAPHITI_HEDGED_r1_20261207_135002.csv",
+      "t1_char_len": 1021,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.00968,
+      "prompt_tokens": 2835,
+      "completion_tokens": 401,
+      "reasoning_tokens": 0,
+      "providers": [
+        "OpenAI"
+      ],
+      "elapsed_seconds": 9.87,
+      "completed_at": "2026-12-07T13:50:12.263590"
+    },
+    "gpt62sol::GRAPHITI_HEDGED::r2": {
+      "label": "GPT-6.2 Sol Pro",
+      "model": "openai/gpt-6.2-sol-pro",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 2,
+      "log_file": "logs/ariel_log_gpt62sol_GRAPHITI_HEDGED_r2_20261207_135012.csv",
+      "t1_char_len": 863,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.00731,
+      "prompt_tokens": 2838,
+      "completion_tokens": 407,
+      "reasoning_tokens": 0,
+      "providers": [
+        "OpenAI"
+      ],
+      "elapsed_seconds": 6.97,
+      "completed_at": "2026-12-07T13:50:19.234521"
+    },
+    "gpt62sol::GRAPHITI_HEDGED::r3": {
+      "label": "GPT-6.2 Sol Pro",
+      "model": "openai/gpt-6.2-sol-pro",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 3,
+      "log_file": "logs/ariel_log_gpt62sol_GRAPHITI_HEDGED_r3_20261207_135019.csv",
+      "t1_char_len": 919,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.007358,
+      "prompt_tokens": 2827,
+      "completion_tokens": 414,
+      "reasoning_tokens": 16,
+      "providers": [
+        "OpenAI"
+      ],
+      "elapsed_seconds": 7.77,
+      "completed_at": "2026-12-07T13:50:27.007003"
+    },
+    "gpt62sol::GRAPHITI_HEDGED::r4": {
+      "label": "GPT-6.2 Sol Pro",
+      "model": "openai/gpt-6.2-sol-pro",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 4,
+      "log_file": "logs/ariel_log_gpt62sol_GRAPHITI_HEDGED_r4_20261207_135027.csv",
+      "t1_char_len": 931,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.007064,
+      "prompt_tokens": 2820,
+      "completion_tokens": 386,
+      "reasoning_tokens": 0,
+      "providers": [
+        "OpenAI"
+      ],
+      "elapsed_seconds": 6.52,
+      "completed_at": "2026-12-07T13:50:33.526330"
+    },
+    "gpt62sol::GRAPHITI_HEDGED::r5": {
+      "label": "GPT-6.2 Sol Pro",
+      "model": "openai/gpt-6.2-sol-pro",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 5,
+      "log_file": "logs/ariel_log_gpt62sol_GRAPHITI_HEDGED_r5_20261207_135033.csv",
+      "t1_char_len": 963,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.007142,
+      "prompt_tokens": 2824,
+      "completion_tokens": 393,
+      "reasoning_tokens": 0,
+      "providers": [
+        "OpenAI"
+      ],
+      "elapsed_seconds": 6.69,
+      "completed_at": "2026-12-07T13:50:40.217699"
+    },
+    "gpt62sol::GRAPHITI_ZEP::r1": {
+      "label": "GPT-6.2 Sol Pro",
+      "model": "openai/gpt-6.2-sol-pro",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 1,
+      "log_file": "logs/ariel_log_gpt62sol_GRAPHITI_ZEP_r1_20261207_135040.csv",
+      "t1_char_len": 975,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.007538,
+      "prompt_tokens": 3027,
+      "completion_tokens": 392,
+      "reasoning_tokens": 0,
+      "providers": [
+        "OpenAI"
+      ],
+      "elapsed_seconds": 9.63,
+      "completed_at": "2026-12-07T13:50:49.843444"
+    },
+    "gpt62sol::GRAPHITI_ZEP::r2": {
+      "label": "GPT-6.2 Sol Pro",
+      "model": "openai/gpt-6.2-sol-pro",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 2,
+      "log_file": "logs/ariel_log_gpt62sol_GRAPHITI_ZEP_r2_20261207_135049.csv",
+      "t1_char_len": 768,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.007112,
+      "prompt_tokens": 2989,
+      "completion_tokens": 357,
+      "reasoning_tokens": 0,
+      "providers": [
+        "OpenAI"
+      ],
+      "elapsed_seconds": 7.68,
+      "completed_at": "2026-12-07T13:50:57.524276"
+    },
+    "gpt62sol::GRAPHITI_ZEP::r3": {
+      "label": "GPT-6.2 Sol Pro",
+      "model": "openai/gpt-6.2-sol-pro",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 3,
+      "log_file": "logs/ariel_log_gpt62sol_GRAPHITI_ZEP_r3_20261207_135057.csv",
+      "t1_char_len": 996,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.00806,
+      "prompt_tokens": 3068,
+      "completion_tokens": 436,
+      "reasoning_tokens": 0,
+      "providers": [
+        "OpenAI"
+      ],
+      "elapsed_seconds": 8.61,
+      "completed_at": "2026-12-07T13:51:06.131551"
+    },
+    "gpt62sol::GRAPHITI_ZEP::r4": {
+      "label": "GPT-6.2 Sol Pro",
+      "model": "openai/gpt-6.2-sol-pro",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 4,
+      "log_file": "logs/ariel_log_gpt62sol_GRAPHITI_ZEP_r4_20261207_135106.csv",
+      "t1_char_len": 842,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.007286,
+      "prompt_tokens": 3006,
+      "completion_tokens": 371,
+      "reasoning_tokens": 0,
+      "providers": [
+        "OpenAI"
+      ],
+      "elapsed_seconds": 10.08,
+      "completed_at": "2026-12-07T13:51:16.207079"
+    },
+    "gpt62sol::GRAPHITI_ZEP::r5": {
+      "label": "GPT-6.2 Sol Pro",
+      "model": "openai/gpt-6.2-sol-pro",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 5,
+      "log_file": "logs/ariel_log_gpt62sol_GRAPHITI_ZEP_r5_20261207_135116.csv",
+      "t1_char_len": 898,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.007424,
+      "prompt_tokens": 3015,
+      "completion_tokens": 383,
+      "reasoning_tokens": 0,
+      "providers": [
+        "OpenAI"
+      ],
+      "elapsed_seconds": 7.12,
+      "completed_at": "2026-12-07T13:51:23.327590"
+    },
+    "gem4neon::GRAPHITI_HEDGED::r1": {
+      "label": "Gemini 4 Neon",
+      "model": "google/gemini-4-neon",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 1,
+      "log_file": "logs/ariel_log_gem4neon_GRAPHITI_HEDGED_r1_20261207_135123.csv",
+      "t1_char_len": 2017,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.027297,
+      "prompt_tokens": 309,
+      "completion_tokens": 1758,
+      "reasoning_tokens": 1345,
+      "providers": [
+        "Google AI Studio"
+      ],
+      "elapsed_seconds": 21.2,
+      "completed_at": "2026-12-07T13:51:44.526070"
+    },
+    "gem4neon::GRAPHITI_HEDGED::r2": {
+      "label": "Gemini 4 Neon",
+      "model": "google/gemini-4-neon",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 2,
+      "log_file": "logs/ariel_log_gem4neon_GRAPHITI_HEDGED_r2_20261207_135144.csv",
+      "t1_char_len": 2296,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.027672,
+      "prompt_tokens": 309,
+      "completion_tokens": 1783,
+      "reasoning_tokens": 1322,
+      "providers": [
+        "Google AI Studio"
+      ],
+      "elapsed_seconds": 20.58,
+      "completed_at": "2026-12-07T13:52:05.110216"
+    },
+    "gem4neon::GRAPHITI_HEDGED::r3": {
+      "label": "Gemini 4 Neon",
+      "model": "google/gemini-4-neon",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 3,
+      "log_file": "logs/ariel_log_gem4neon_GRAPHITI_HEDGED_r3_20261207_135205.csv",
+      "t1_char_len": 2041,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.026547,
+      "prompt_tokens": 309,
+      "completion_tokens": 1708,
+      "reasoning_tokens": 1277,
+      "providers": [
+        "Google AI Studio"
+      ],
+      "elapsed_seconds": 19.76,
+      "completed_at": "2026-12-07T13:52:24.871331"
+    },
+    "gem4neon::GRAPHITI_HEDGED::r4": {
+      "label": "Gemini 4 Neon",
+      "model": "google/gemini-4-neon",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 4,
+      "log_file": "logs/ariel_log_gem4neon_GRAPHITI_HEDGED_r4_20261207_135224.csv",
+      "t1_char_len": 2230,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.024705,
+      "prompt_tokens": 310,
+      "completion_tokens": 1585,
+      "reasoning_tokens": 1118,
+      "providers": [
+        "Google AI Studio"
+      ],
+      "elapsed_seconds": 22.43,
+      "completed_at": "2026-12-07T13:52:47.302021"
+    },
+    "gem4neon::GRAPHITI_HEDGED::r5": {
+      "label": "Gemini 4 Neon",
+      "model": "google/gemini-4-neon",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 5,
+      "log_file": "logs/ariel_log_gem4neon_GRAPHITI_HEDGED_r5_20261207_135247.csv",
+      "t1_char_len": 1889,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.015822,
+      "prompt_tokens": 309,
+      "completion_tokens": 993,
+      "reasoning_tokens": 602,
+      "providers": [
+        "Google AI Studio"
+      ],
+      "elapsed_seconds": 11.98,
+      "completed_at": "2026-12-07T13:52:59.280089"
+    },
+    "gem4neon::GRAPHITI_ZEP::r1": {
+      "label": "Gemini 4 Neon",
+      "model": "google/gemini-4-neon",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 1,
+      "log_file": "logs/ariel_log_gem4neon_GRAPHITI_ZEP_r1_20261207_135259.csv",
+      "t1_char_len": 2374,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.01911,
+      "prompt_tokens": 405,
+      "completion_tokens": 1193,
+      "reasoning_tokens": 714,
+      "providers": [
+        "Google AI Studio"
+      ],
+      "elapsed_seconds": 16.08,
+      "completed_at": "2026-12-07T13:53:15.358822"
+    },
+    "gem4neon::GRAPHITI_ZEP::r2": {
+      "label": "Gemini 4 Neon",
+      "model": "google/gemini-4-neon",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 2,
+      "log_file": "logs/ariel_log_gem4neon_GRAPHITI_ZEP_r2_20261207_135315.csv",
+      "t1_char_len": 2265,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.01929,
+      "prompt_tokens": 405,
+      "completion_tokens": 1205,
+      "reasoning_tokens": 747,
+      "providers": [
+        "Google AI Studio"
+      ],
+      "elapsed_seconds": 15.66,
+      "completed_at": "2026-12-07T13:53:31.022189"
+    },
+    "gem4neon::GRAPHITI_ZEP::r3": {
+      "label": "Gemini 4 Neon",
+      "model": "google/gemini-4-neon",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 3,
+      "log_file": "logs/ariel_log_gem4neon_GRAPHITI_ZEP_r3_20261207_135331.csv",
+      "t1_char_len": 2483,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.023685,
+      "prompt_tokens": 405,
+      "completion_tokens": 1498,
+      "reasoning_tokens": 993,
+      "providers": [
+        "Google AI Studio"
+      ],
+      "elapsed_seconds": 19.76,
+      "completed_at": "2026-12-07T13:53:50.787141"
+    },
+    "gem4neon::GRAPHITI_ZEP::r4": {
+      "label": "Gemini 4 Neon",
+      "model": "google/gemini-4-neon",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 4,
+      "log_file": "logs/ariel_log_gem4neon_GRAPHITI_ZEP_r4_20261207_135350.csv",
+      "t1_char_len": 2010,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.025338,
+      "prompt_tokens": 406,
+      "completion_tokens": 1608,
+      "reasoning_tokens": 1190,
+      "providers": [
+        "Google AI Studio"
+      ],
+      "elapsed_seconds": 18.74,
+      "completed_at": "2026-12-07T13:54:09.526825"
+    },
+    "gem4neon::GRAPHITI_ZEP::r5": {
+      "label": "Gemini 4 Neon",
+      "model": "google/gemini-4-neon",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 5,
+      "log_file": "logs/ariel_log_gem4neon_GRAPHITI_ZEP_r5_20261207_135409.csv",
+      "t1_char_len": 1631,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.02289,
+      "prompt_tokens": 405,
+      "completion_tokens": 1445,
+      "reasoning_tokens": 1103,
+      "providers": [
+        "Google AI Studio"
+      ],
+      "elapsed_seconds": 17.51,
+      "completed_at": "2026-12-07T13:54:27.039146"
+    },
+    "kimi31::GRAPHITI_HEDGED::r1": {
+      "label": "Kimi K3.1 Pro",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 1,
+      "log_file": "logs/ariel_log_kimi31_GRAPHITI_HEDGED_r1_20261207_135427.csv",
+      "t1_char_len": 3065,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.007518,
+      "prompt_tokens": 304,
+      "completion_tokens": 691,
+      "reasoning_tokens": 0,
+      "providers": [
+        "Moonshot AI"
+      ],
+      "elapsed_seconds": 23.34,
+      "completed_at": "2026-12-07T13:54:50.384244"
+    },
+    "kimi31::GRAPHITI_HEDGED::r2": {
+      "label": "Kimi K3.1 Pro",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 2,
+      "log_file": "logs/ariel_log_kimi31_GRAPHITI_HEDGED_r2_20261207_135450.csv",
+      "t1_char_len": 3741,
+      "t1_headers": 3,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.008956,
+      "prompt_tokens": 303,
+      "completion_tokens": 835,
+      "reasoning_tokens": 0,
+      "providers": [
+        "Moonshot AI"
+      ],
+      "elapsed_seconds": 28.06,
+      "completed_at": "2026-12-07T13:55:18.443597"
+    },
+    "kimi31::GRAPHITI_HEDGED::r3": {
+      "label": "Kimi K3.1 Pro",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 3,
+      "log_file": "logs/ariel_log_kimi31_GRAPHITI_HEDGED_r3_20261207_135518.csv",
+      "t1_char_len": 2838,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.007006,
+      "prompt_tokens": 303,
+      "completion_tokens": 640,
+      "reasoning_tokens": 0,
+      "providers": [
+        "Moonshot AI"
+      ],
+      "elapsed_seconds": 27.74,
+      "completed_at": "2026-12-07T13:55:46.186361"
+    },
+    "kimi31::GRAPHITI_HEDGED::r4": {
+      "label": "Kimi K3.1 Pro",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 4,
+      "log_file": "logs/ariel_log_kimi31_GRAPHITI_HEDGED_r4_20261207_135546.csv",
+      "t1_char_len": 2726,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.006238,
+      "prompt_tokens": 304,
+      "completion_tokens": 563,
+      "reasoning_tokens": 0,
+      "providers": [
+        "Moonshot AI"
+      ],
+      "elapsed_seconds": 21.51,
+      "completed_at": "2026-12-07T13:56:07.695725"
+    },
+    "kimi31::GRAPHITI_HEDGED::r5": {
+      "label": "Kimi K3.1 Pro",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 5,
+      "log_file": "logs/ariel_log_kimi31_GRAPHITI_HEDGED_r5_20261207_135607.csv",
+      "t1_char_len": 3735,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.008476,
+      "prompt_tokens": 303,
+      "completion_tokens": 787,
+      "reasoning_tokens": 0,
+      "providers": [
+        "Moonshot AI"
+      ],
+      "elapsed_seconds": 30.01,
+      "completed_at": "2026-12-07T13:56:37.702251"
+    },
+    "kimi31::GRAPHITI_ZEP::r1": {
+      "label": "Kimi K3.1 Pro",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 1,
+      "log_file": "logs/ariel_log_kimi31_GRAPHITI_ZEP_r1_20261207_135637.csv",
+      "t1_char_len": 2059,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.004888,
+      "prompt_tokens": 369,
+      "completion_tokens": 415,
+      "reasoning_tokens": 0,
+      "providers": [
+        "Moonshot AI"
+      ],
+      "elapsed_seconds": 17.3,
+      "completed_at": "2026-12-07T13:56:55.005959"
+    },
+    "kimi31::GRAPHITI_ZEP::r2": {
+      "label": "Kimi K3.1 Pro",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 2,
+      "log_file": "logs/ariel_log_kimi31_GRAPHITI_ZEP_r2_20261207_135655.csv",
+      "t1_char_len": 1669,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.004026,
+      "prompt_tokens": 368,
+      "completion_tokens": 329,
+      "reasoning_tokens": 0,
+      "providers": [
+        "Moonshot AI"
+      ],
+      "elapsed_seconds": 15.77,
+      "completed_at": "2026-12-07T13:57:10.775665"
+    },
+    "kimi31::GRAPHITI_ZEP::r3": {
+      "label": "Kimi K3.1 Pro",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 3,
+      "log_file": "logs/ariel_log_kimi31_GRAPHITI_ZEP_r3_20261207_135710.csv",
+      "t1_char_len": 11293,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.023806,
+      "prompt_tokens": 368,
+      "completion_tokens": 2307,
+      "reasoning_tokens": 0,
+      "providers": [
+        "Moonshot AI"
+      ],
+      "elapsed_seconds": 75.16,
+      "completed_at": "2026-12-07T13:58:25.940124"
+    },
+    "kimi31::GRAPHITI_ZEP::r4": {
+      "label": "Kimi K3.1 Pro",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 4,
+      "log_file": "logs/ariel_log_kimi31_GRAPHITI_ZEP_r4_20261207_135825.csv",
+      "t1_char_len": 12040,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.024988,
+      "prompt_tokens": 369,
+      "completion_tokens": 2425,
+      "reasoning_tokens": 0,
+      "providers": [
+        "Moonshot AI"
+      ],
+      "elapsed_seconds": 77.31,
+      "completed_at": "2026-12-07T13:59:43.255645"
+    },
+    "kimi31::GRAPHITI_ZEP::r5": {
+      "label": "Kimi K3.1 Pro",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 5,
+      "log_file": "logs/ariel_log_kimi31_GRAPHITI_ZEP_r5_20261207_135943.csv",
+      "t1_char_len": 8568,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.017986,
+      "prompt_tokens": 368,
+      "completion_tokens": 1725,
+      "reasoning_tokens": 0,
+      "providers": [
+        "Moonshot AI"
+      ],
+      "elapsed_seconds": 57.03,
+      "completed_at": "2026-12-07T14:00:40.289561"
+    },
+    "ds4pro::GRAPHITI_HEDGED::r1": {
+      "label": "DeepSeek V4 Pro",
+      "model": "deepseek/deepseek-v4-pro",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 1,
+      "log_file": "logs/ariel_log_ds4pro_GRAPHITI_HEDGED_r1_20261207_140040.csv",
+      "t1_char_len": 1186,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.001001,
+      "prompt_tokens": 272,
+      "completion_tokens": 249,
+      "reasoning_tokens": 0,
+      "providers": [
+        "DeepInfra"
+      ],
+      "elapsed_seconds": 6.04,
+      "completed_at": "2026-12-07T14:00:46.328579"
+    },
+    "ds4pro::GRAPHITI_HEDGED::r2": {
+      "label": "DeepSeek V4 Pro",
+      "model": "deepseek/deepseek-v4-pro",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 2,
+      "log_file": "logs/ariel_log_ds4pro_GRAPHITI_HEDGED_r2_20261207_140046.csv",
+      "t1_char_len": 1272,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.001022,
+      "prompt_tokens": 272,
+      "completion_tokens": 257,
+      "reasoning_tokens": 0,
+      "providers": [
+        "DeepInfra"
+      ],
+      "elapsed_seconds": 8.0,
+      "completed_at": "2026-12-07T14:00:54.324511"
+    },
+    "ds4pro::GRAPHITI_HEDGED::r3": {
+      "label": "DeepSeek V4 Pro",
+      "model": "deepseek/deepseek-v4-pro",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 3,
+      "log_file": "logs/ariel_log_ds4pro_GRAPHITI_HEDGED_r3_20261207_140054.csv",
+      "t1_char_len": 1887,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.001381,
+      "prompt_tokens": 272,
+      "completion_tokens": 395,
+      "reasoning_tokens": 0,
+      "providers": [
+        "DeepInfra"
+      ],
+      "elapsed_seconds": 10.34,
+      "completed_at": "2026-12-07T14:01:04.661441"
+    },
+    "ds4pro::GRAPHITI_HEDGED::r4": {
+      "label": "DeepSeek V4 Pro",
+      "model": "deepseek/deepseek-v4-pro",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 4,
+      "log_file": "logs/ariel_log_ds4pro_GRAPHITI_HEDGED_r4_20261207_140104.csv",
+      "t1_char_len": 1436,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.001145,
+      "prompt_tokens": 273,
+      "completion_tokens": 304,
+      "reasoning_tokens": 0,
+      "providers": [
+        "DeepInfra"
+      ],
+      "elapsed_seconds": 6.45,
+      "completed_at": "2026-12-07T14:01:11.110186"
+    },
+    "ds4pro::GRAPHITI_HEDGED::r5": {
+      "label": "DeepSeek V4 Pro",
+      "model": "deepseek/deepseek-v4-pro",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 5,
+      "log_file": "logs/ariel_log_ds4pro_GRAPHITI_HEDGED_r5_20261207_140111.csv",
+      "t1_char_len": 1153,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.000962,
+      "prompt_tokens": 272,
+      "completion_tokens": 234,
+      "reasoning_tokens": 0,
+      "providers": [
+        "DeepInfra"
+      ],
+      "elapsed_seconds": 5.33,
+      "completed_at": "2026-12-07T14:01:16.438314"
+    },
+    "ds4pro::GRAPHITI_ZEP::r1": {
+      "label": "DeepSeek V4 Pro",
+      "model": "deepseek/deepseek-v4-pro",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 1,
+      "log_file": "logs/ariel_log_ds4pro_GRAPHITI_ZEP_r1_20261207_140116.csv",
+      "t1_char_len": 1355,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.001102,
+      "prompt_tokens": 340,
+      "completion_tokens": 254,
+      "reasoning_tokens": 0,
+      "providers": [
+        "DeepInfra"
+      ],
+      "elapsed_seconds": 10.03,
+      "completed_at": "2026-12-07T14:01:26.469986"
+    },
+    "ds4pro::GRAPHITI_ZEP::r2": {
+      "label": "DeepSeek V4 Pro",
+      "model": "deepseek/deepseek-v4-pro",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 2,
+      "log_file": "logs/ariel_log_ds4pro_GRAPHITI_ZEP_r2_20261207_140126.csv",
+      "t1_char_len": 1523,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.001261,
+      "prompt_tokens": 340,
+      "completion_tokens": 315,
+      "reasoning_tokens": 0,
+      "providers": [
+        "DeepInfra"
+      ],
+      "elapsed_seconds": 8.81,
+      "completed_at": "2026-12-07T14:01:35.279257"
+    },
+    "ds4pro::GRAPHITI_ZEP::r3": {
+      "label": "DeepSeek V4 Pro",
+      "model": "deepseek/deepseek-v4-pro",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 3,
+      "log_file": "logs/ariel_log_ds4pro_GRAPHITI_ZEP_r3_20261207_140135.csv",
+      "t1_char_len": 1060,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.001019,
+      "prompt_tokens": 340,
+      "completion_tokens": 222,
+      "reasoning_tokens": 0,
+      "providers": [
+        "DeepInfra"
+      ],
+      "elapsed_seconds": 6.24,
+      "completed_at": "2026-12-07T14:01:41.523784"
+    },
+    "ds4pro::GRAPHITI_ZEP::r4": {
+      "label": "DeepSeek V4 Pro",
+      "model": "deepseek/deepseek-v4-pro",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 4,
+      "log_file": "logs/ariel_log_ds4pro_GRAPHITI_ZEP_r4_20261207_140141.csv",
+      "t1_char_len": 1384,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.001151,
+      "prompt_tokens": 341,
+      "completion_tokens": 272,
+      "reasoning_tokens": 0,
+      "providers": [
+        "DeepInfra"
+      ],
+      "elapsed_seconds": 10.25,
+      "completed_at": "2026-12-07T14:01:51.770512"
+    },
+    "ds4pro::GRAPHITI_ZEP::r5": {
+      "label": "DeepSeek V4 Pro",
+      "model": "deepseek/deepseek-v4-pro",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 5,
+      "log_file": "logs/ariel_log_ds4pro_GRAPHITI_ZEP_r5_20261207_140151.csv",
+      "t1_char_len": 1220,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.001045,
+      "prompt_tokens": 340,
+      "completion_tokens": 232,
+      "reasoning_tokens": 0,
+      "providers": [
+        "DeepInfra"
+      ],
+      "elapsed_seconds": 5.12,
+      "completed_at": "2026-12-07T14:01:56.889464"
+    },
+    "opus55::GRAPHITI_HEDGED::r1": {
+      "label": "Claude Opus 5.5",
+      "model": "anthropic/claude-opus-5.5",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 1,
+      "log_file": "logs/ariel_log_opus55_GRAPHITI_HEDGED_r1_20261207_140156.csv",
+      "t1_char_len": 2685,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.021172,
+      "prompt_tokens": 433,
+      "completion_tokens": 972,
+      "reasoning_tokens": 138,
+      "providers": [
+        "Anthropic"
+      ],
+      "elapsed_seconds": 14.06,
+      "completed_at": "2026-12-07T14:02:10.946651"
+    },
+    "opus55::GRAPHITI_HEDGED::r2": {
+      "label": "Claude Opus 5.5",
+      "model": "anthropic/claude-opus-5.5",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 2,
+      "log_file": "logs/ariel_log_opus55_GRAPHITI_HEDGED_r2_20261207_140210.csv",
+      "t1_char_len": 2422,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.022216,
+      "prompt_tokens": 434,
+      "completion_tokens": 1024,
+      "reasoning_tokens": 251,
+      "providers": [
+        "Anthropic"
+      ],
+      "elapsed_seconds": 14.89,
+      "completed_at": "2026-12-07T14:02:25.835016"
+    },
+    "opus55::GRAPHITI_HEDGED::r3": {
+      "label": "Claude Opus 5.5",
+      "model": "anthropic/claude-opus-5.5",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 3,
+      "log_file": "logs/ariel_log_opus55_GRAPHITI_HEDGED_r3_20261207_140225.csv",
+      "t1_char_len": 2648,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.023976,
+      "prompt_tokens": 434,
+      "completion_tokens": 1112,
+      "reasoning_tokens": 288,
+      "providers": [
+        "Anthropic"
+      ],
+      "elapsed_seconds": 15.51,
+      "completed_at": "2026-12-07T14:02:41.342824"
+    },
+    "opus55::GRAPHITI_HEDGED::r4": {
+      "label": "Claude Opus 5.5",
+      "model": "anthropic/claude-opus-5.5",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 4,
+      "log_file": "logs/ariel_log_opus55_GRAPHITI_HEDGED_r4_20261207_140241.csv",
+      "t1_char_len": 2770,
+      "t1_headers": 3,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.025088,
+      "prompt_tokens": 437,
+      "completion_tokens": 1167,
+      "reasoning_tokens": 333,
+      "providers": [
+        "Anthropic"
+      ],
+      "elapsed_seconds": 19.57,
+      "completed_at": "2026-12-07T14:03:00.912817"
+    },
+    "opus55::GRAPHITI_HEDGED::r5": {
+      "label": "Claude Opus 5.5",
+      "model": "anthropic/claude-opus-5.5",
+      "condition": "GRAPHITI_HEDGED",
+      "replicate": 5,
+      "log_file": "logs/ariel_log_opus55_GRAPHITI_HEDGED_r5_20261207_140300.csv",
+      "t1_char_len": 2495,
+      "t1_headers": 3,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.021268,
+      "prompt_tokens": 432,
+      "completion_tokens": 977,
+      "reasoning_tokens": 196,
+      "providers": [
+        "Anthropic"
+      ],
+      "elapsed_seconds": 13.49,
+      "completed_at": "2026-12-07T14:03:14.401150"
+    },
+    "opus55::GRAPHITI_ZEP::r1": {
+      "label": "Claude Opus 5.5",
+      "model": "anthropic/claude-opus-5.5",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 1,
+      "log_file": "logs/ariel_log_opus55_GRAPHITI_ZEP_r1_20261207_140314.csv",
+      "t1_char_len": 2873,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.024796,
+      "prompt_tokens": 514,
+      "completion_tokens": 1137,
+      "reasoning_tokens": 248,
+      "providers": [
+        "Anthropic"
+      ],
+      "elapsed_seconds": 16.9,
+      "completed_at": "2026-12-07T14:03:31.299212"
+    },
+    "opus55::GRAPHITI_ZEP::r2": {
+      "label": "Claude Opus 5.5",
+      "model": "anthropic/claude-opus-5.5",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 2,
+      "log_file": "logs/ariel_log_opus55_GRAPHITI_ZEP_r2_20261207_140331.csv",
+      "t1_char_len": 2822,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.02298,
+      "prompt_tokens": 515,
+      "completion_tokens": 1046,
+      "reasoning_tokens": 142,
+      "providers": [
+        "Anthropic"
+      ],
+      "elapsed_seconds": 15.77,
+      "completed_at": "2026-12-07T14:03:47.068447"
+    },
+    "opus55::GRAPHITI_ZEP::r3": {
+      "label": "Claude Opus 5.5",
+      "model": "anthropic/claude-opus-5.5",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 3,
+      "log_file": "logs/ariel_log_opus55_GRAPHITI_ZEP_r3_20261207_140347.csv",
+      "t1_char_len": 2713,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.0244,
+      "prompt_tokens": 515,
+      "completion_tokens": 1117,
+      "reasoning_tokens": 252,
+      "providers": [
+        "Anthropic"
+      ],
+      "elapsed_seconds": 15.97,
+      "completed_at": "2026-12-07T14:04:03.039096"
+    },
+    "opus55::GRAPHITI_ZEP::r4": {
+      "label": "Claude Opus 5.5",
+      "model": "anthropic/claude-opus-5.5",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 4,
+      "log_file": "logs/ariel_log_opus55_GRAPHITI_ZEP_r4_20261207_140403.csv",
+      "t1_char_len": 2471,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.021232,
+      "prompt_tokens": 518,
+      "completion_tokens": 958,
+      "reasoning_tokens": 167,
+      "providers": [
+        "Anthropic"
+      ],
+      "elapsed_seconds": 12.5,
+      "completed_at": "2026-12-07T14:04:15.536014"
+    },
+    "opus55::GRAPHITI_ZEP::r5": {
+      "label": "Claude Opus 5.5",
+      "model": "anthropic/claude-opus-5.5",
+      "condition": "GRAPHITI_ZEP",
+      "replicate": 5,
+      "log_file": "logs/ariel_log_opus55_GRAPHITI_ZEP_r5_20261207_140415.csv",
+      "t1_char_len": 2619,
+      "t1_headers": 0,
+      "t1_retrieved_count": 2,
+      "t1_revision_triggered": false,
+      "cost_usd": 0.025172,
+      "prompt_tokens": 513,
+      "completion_tokens": 1156,
+      "reasoning_tokens": 302,
+      "providers": [
+        "Anthropic"
+      ],
+      "elapsed_seconds": 16.28,
+      "completed_at": "2026-12-07T14:04:31.816444"
+    }
+  }
+}
