@@ -7,3 +7,8 @@
 __pycache__/
 *.pyc
 *.tmp
+
+# MLX parametric LoRA local weights & venv
+.venv-mlx/
+adapters_*/
+*.safetensors
