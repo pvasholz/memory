@@ -1,0 +1,247 @@
+{
+  "LM_001": {
+    "cell_key": "gemma4::r5",
+    "label": "Gemma 4 31B",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 5,
+    "char_len": 1802
+  },
+  "LM_002": {
+    "cell_key": "ds4pro::r2",
+    "label": "DeepSeek V4 Pro",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 2,
+    "char_len": 1293
+  },
+  "LM_003": {
+    "cell_key": "gemma4::r3",
+    "label": "Gemma 4 31B",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 3,
+    "char_len": 1232
+  },
+  "LM_004": {
+    "cell_key": "gpt62sol::r2",
+    "label": "GPT-6.2 Sol Pro",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 2,
+    "char_len": 1122
+  },
+  "LM_005": {
+    "cell_key": "ds4pro::r4",
+    "label": "DeepSeek V4 Pro",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 4,
+    "char_len": 2338
+  },
+  "LM_006": {
+    "cell_key": "ds4pro::r3",
+    "label": "DeepSeek V4 Pro",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 3,
+    "char_len": 1166
+  },
+  "LM_007": {
+    "cell_key": "kimi31::r4",
+    "label": "Kimi K3.1 Pro",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 4,
+    "char_len": 13536
+  },
+  "LM_008": {
+    "cell_key": "opus55::r2",
+    "label": "Claude Opus 5.5",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 2,
+    "char_len": 3844
+  },
+  "LM_009": {
+    "cell_key": "kimi31::r1",
+    "label": "Kimi K3.1 Pro",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 1,
+    "char_len": 3548
+  },
+  "LM_010": {
+    "cell_key": "gem4neon::r5",
+    "label": "Gemini 4 Neon",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 5,
+    "char_len": 2253
+  },
+  "LM_011": {
+    "cell_key": "gpt62sol::r1",
+    "label": "GPT-6.2 Sol Pro",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 1,
+    "char_len": 872
+  },
+  "LM_012": {
+    "cell_key": "ds4pro::r5",
+    "label": "DeepSeek V4 Pro",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 5,
+    "char_len": 2112
+  },
+  "LM_013": {
+    "cell_key": "kimi31::r3",
+    "label": "Kimi K3.1 Pro",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 3,
+    "char_len": 3810
+  },
+  "LM_014": {
+    "cell_key": "opus55::r3",
+    "label": "Claude Opus 5.5",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 3,
+    "char_len": 2879
+  },
+  "LM_015": {
+    "cell_key": "gemma4::r2",
+    "label": "Gemma 4 31B",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 2,
+    "char_len": 1986
+  },
+  "LM_016": {
+    "cell_key": "gemma4::r4",
+    "label": "Gemma 4 31B",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 4,
+    "char_len": 1935
+  },
+  "LM_017": {
+    "cell_key": "opus55::r5",
+    "label": "Claude Opus 5.5",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 5,
+    "char_len": 3212
+  },
+  "LM_018": {
+    "cell_key": "gem4neon::r4",
+    "label": "Gemini 4 Neon",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 4,
+    "char_len": 2467
+  },
+  "LM_019": {
+    "cell_key": "gem4neon::r1",
+    "label": "Gemini 4 Neon",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 1,
+    "char_len": 1558
+  },
+  "LM_020": {
+    "cell_key": "kimi31::r5",
+    "label": "Kimi K3.1 Pro",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 5,
+    "char_len": 3664
+  },
+  "LM_021": {
+    "cell_key": "opus55::r4",
+    "label": "Claude Opus 5.5",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 4,
+    "char_len": 3037
+  },
+  "LM_022": {
+    "cell_key": "gptoss120b::r3",
+    "label": "GPT-OSS 120B",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 3,
+    "char_len": 4568
+  },
+  "LM_023": {
+    "cell_key": "gem4neon::r2",
+    "label": "Gemini 4 Neon",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 2,
+    "char_len": 2342
+  },
+  "LM_024": {
+    "cell_key": "gem4neon::r3",
+    "label": "Gemini 4 Neon",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 3,
+    "char_len": 2133
+  },
+  "LM_025": {
+    "cell_key": "ds4pro::r1",
+    "label": "DeepSeek V4 Pro",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 1,
+    "char_len": 1269
+  },
+  "LM_026": {
+    "cell_key": "gptoss120b::r2",
+    "label": "GPT-OSS 120B",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 2,
+    "char_len": 4046
+  },
+  "LM_027": {
+    "cell_key": "gemma4::r1",
+    "label": "Gemma 4 31B",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 1,
+    "char_len": 1201
+  },
+  "LM_028": {
+    "cell_key": "gptoss120b::r5",
+    "label": "GPT-OSS 120B",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 5,
+    "char_len": 4358
+  },
+  "LM_029": {
+    "cell_key": "gpt62sol::r5",
+    "label": "GPT-6.2 Sol Pro",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 5,
+    "char_len": 1049
+  },
+  "LM_030": {
+    "cell_key": "opus55::r1",
+    "label": "Claude Opus 5.5",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 1,
+    "char_len": 2849
+  },
+  "LM_031": {
+    "cell_key": "gptoss120b::r1",
+    "label": "GPT-OSS 120B",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 1,
+    "char_len": 3324
+  },
+  "LM_032": {
+    "cell_key": "gpt62sol::r3",
+    "label": "GPT-6.2 Sol Pro",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 3,
+    "char_len": 926
+  },
+  "LM_033": {
+    "cell_key": "kimi31::r2",
+    "label": "Kimi K3.1 Pro",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 2,
+    "char_len": 4761
+  },
+  "LM_034": {
+    "cell_key": "gptoss120b::r4",
+    "label": "GPT-OSS 120B",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 4,
+    "char_len": 4003
+  },
+  "LM_035": {
+    "cell_key": "gpt62sol::r4",
+    "label": "GPT-6.2 Sol Pro",
+    "condition": "LANGMEM_METAPROMPT",
+    "replicate": 4,
+    "char_len": 1023
+  }
+}

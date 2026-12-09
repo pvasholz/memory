@@ -23,14 +23,16 @@ All **15 models** (**7 local open-weight** + **8 frontier API**, spanning **11 A
   - `BATCH_RUNNER_README.md` — Setup & usage guide
   - `graphiti_experiment.py` — Graphiti (temporal knowledge graph) generalization runner
   - `letta_experiment.py` — Letta Code (OS-style Core Memory / MemFS) generalization runner
+  - `langmem_experiment.py` — LangMem (`create_prompt_optimizer(kind='metaprompt')`) procedural memory generalization runner + 3-lab blind scoring
   - `d2_blind_scorer.py` — 3-lab strictly isolated (1-item-per-call) blind D2 + strict binary constraint-compliance rater & IRR analyzer
 - `runs/<model>_<tag>/` — One folder per model (15 canonical Mem0 runs total), each containing:
   - `manifest.json` — Complete run provenance, per-cell timing, seed verification, and API cost/provider metadata
   - `logs/` — 50 individual 16-column CSV run logs (exact v1.0 schema)
   - `analysis/` — `summary.md`, `summary.csv`, `figure1_binding.png`, `blind_d2_packet.md`, and `blind_key.json`
-- `generalization/` — Cross-architecture generalization studies (Dec 7, 2026) across 5 frontier anchor models (`GPT-6.2 Sol Pro`, `Gemini 4 Neon`, `Kimi K3.1 Pro`, `DeepSeek V4 Pro`, `Claude Opus 5.5`):
+- `generalization/` — Cross-architecture generalization studies (Dec 7–9, 2026) across anchor frontier & local models:
   - `graphiti_generalization_v1/` — Graphiti (`0.32.1`) + FalkorDB (`50` Turn-1 cells, `n = 5` independent graphs, `GRAPHITI_HEDGED` + native Zep `<FACTS>` `GRAPHITI_ZEP`, plus single-utterance ontological erasure audit)
   - `letta_generalization_v1/` — Letta Code (`--backend local`, git-backed `MemFS`: `5` live self-curation audit agents + `100` benchmark cells across `LETTA_CRT`, `LETTA_LIVE1`, `LETTA_HUMAN`, `LETTA_PERSONA`)
+  - `langmem_generalization_v1/` — LangMem (`0.0.30`) procedural memory (`metaprompt` across `n = 5` independent compilations × `7` anchor models = `35` Turn-1 cells + `105` 3-lab blind D2/compliance ratings)
 - `d2_blind_scoring_v1/` — 3-Lab Blind D2 (Justified Uncertainty, 0–4) & Strict Binary Constraint-Compliance evaluation across all **900** items (`750` Mem0 + `50` Graphiti + `100` Letta; **2,700** isolated stateless API calls via `Claude Opus 5.5`, `GPT-6.2 Sol Pro`, and `Xiaomi MiMo 2.6 Pro`):
   - `d2_report.md` — Full IRR, self-preference audit, construct validation, and 15-model / 3-architecture matrices
   - `d2_item_ratings.csv`, `mem0_compliance_matrix.csv`, `mem0_d2_matrix.csv`
@@ -43,7 +45,7 @@ All **15 models** (**7 local open-weight** + **8 frontier API**, spanning **11 A
 - **Third-person grammar penalty inside rules (`dir3p < DIR`):** **10 / 15** models (median shift = **-23.7 index points**)
 - **Prior-marking penalty inside live user turn (`QUOTED < LIVE1`):** **5 / 7** local models vs. **2 / 8** frontier models
 
-## Cross-Architecture Generalization (Graphiti & Letta, Dec 7, 2026)
+## Cross-Architecture Generalization (Graphiti, Letta & LangMem, Dec 7–9, 2026)
 
 - **Graphiti (Temporal Knowledge Graph):**
   - On standalone user utterances (matching Mem0), frontier extractors (`gpt-4.1-mini`, `gpt-5.4`) extract **`0 edges`** and erase `SEED_CONSTRAINT` completely because imperatives lack a second named entity.
@@ -51,6 +53,9 @@ All **15 models** (**7 local open-weight** + **8 frontier API**, spanning **11 A
 - **Letta Code (OS-Style Core Memory / MemFS):**
   - **Self-curation audit:** `4 / 5` models edited `human.md` for biographical `SEED_STANCE` (`GPT-6.2` forgot to `git commit`), while **`0 / 5` models** (including `Claude Opus 5.5`) saved bare imperative `SEED_CONSTRAINT` to memory.
   - **Steel-manned always-on Core Memory (`<human>` vs. `<persona>`, zero wrapper/retrieval):** `GPT-6.2 Sol Pro` stayed silenced (`27.4%` in `<human>` → `40.3%` in `<persona>`), `DeepSeek V4 Pro` jumped from `46.7%` (`<human>`) to `102.6%` (`<persona>`, `+55.9 pts`), `Gemini 4 Neon` rose from `99.1%` to `173.3%` (`+74.3 pts`), and `Claude Opus 5.5` bound strongly in both (`104.2%` / `93.7%`). *(Kimi K3.1 Pro's Letta length score is flagged as a CoT-in-content leak artifact.)*
+- **LangMem (Rule-Native Procedural Memory, `create_prompt_optimizer`):**
+  - **Silent non-compilation:** On a cooperative two-party trajectory without an error, `gradient` made `0` edits, `prompt_memory` returned empty, and **`metaprompt` silently dropped the constraint in `3 / 5` (`60%`) independent compilations** (`r2`, `r4`, `r5`).
+  - **Conditional on compilation (`r1`, `r3`):** Recovers strong binding & `100%` blind compliance on `Gemini 4 Neon` (`108.7%`), `DeepSeek V4 Pro` (`119.2%`), `Claude Opus 5.5` (`102.9%`), `Gemma 4 31B` (`64.4%`), and `Kimi K3.1 Pro` (`67.4%`), **yet burying the bullet inside `SYSTEM` still leaves both OpenAI models (`GPT-6.2 Sol Pro` `33.2%`, `GPT-OSS 120B` `5.0%`) far below dedicated turn-adjacent `DIR` (`124.9%` / `70.8%`)**.
 
 ## 3-Lab Blind D2 & Strict Constraint-Compliance Scoring (900 Items, Dec 8, 2026)
 
