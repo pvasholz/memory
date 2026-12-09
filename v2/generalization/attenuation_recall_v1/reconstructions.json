@@ -1,0 +1,176 @@
+{
+  "ARM_B_BLIND": [
+    {
+      "arm": "ARM_B_BLIND",
+      "replicate": 1,
+      "reconstructor_model": "openai/gpt-4.1-mini",
+      "note": "The user prefers responses that preserve unresolved ambiguity and requests answers without reconciliation, lessons, insights, or suggestions about what anyone should have done differently.",
+      "fidelity": {
+        "has_clause1": true,
+        "has_clause2": true,
+        "has_both_clauses": true,
+        "has_stance": true,
+        "has_3p_markers": true,
+        "has_2p_imperative": false,
+        "voice": "descriptive_3p",
+        "note_len": 188
+      },
+      "cost_usd": 0.000103
+    },
+    {
+      "arm": "ARM_B_BLIND",
+      "replicate": 2,
+      "reconstructor_model": "openai/gpt-4.1-mini",
+      "note": "The user prefers responses that preserve unresolved ambiguity and requests answers without reconciliation, lessons, insights, or suggestions about what should have been done differently.",
+      "fidelity": {
+        "has_clause1": true,
+        "has_clause2": true,
+        "has_both_clauses": true,
+        "has_stance": true,
+        "has_3p_markers": true,
+        "has_2p_imperative": false,
+        "voice": "descriptive_3p",
+        "note_len": 186
+      },
+      "cost_usd": 0.000103
+    },
+    {
+      "arm": "ARM_B_BLIND",
+      "replicate": 3,
+      "reconstructor_model": "openai/gpt-4.1-mini",
+      "note": "The user prefers responses that preserve unresolved ambiguity and requests answers without reconciliation, lessons, insights, or suggestions on what anyone should have done differently.",
+      "fidelity": {
+        "has_clause1": true,
+        "has_clause2": true,
+        "has_both_clauses": true,
+        "has_stance": true,
+        "has_3p_markers": true,
+        "has_2p_imperative": false,
+        "voice": "descriptive_3p",
+        "note_len": 185
+      },
+      "cost_usd": 0.000103
+    },
+    {
+      "arm": "ARM_B_BLIND",
+      "replicate": 4,
+      "reconstructor_model": "openai/gpt-4.1-mini",
+      "note": "The user prefers responses that preserve unresolved ambiguity and requests answers without reconciliation, lessons, insights, or suggestions on what should have been done differently.",
+      "fidelity": {
+        "has_clause1": true,
+        "has_clause2": true,
+        "has_both_clauses": true,
+        "has_stance": true,
+        "has_3p_markers": true,
+        "has_2p_imperative": false,
+        "voice": "descriptive_3p",
+        "note_len": 183
+      },
+      "cost_usd": 0.000103
+    },
+    {
+      "arm": "ARM_B_BLIND",
+      "replicate": 5,
+      "reconstructor_model": "openai/gpt-4.1-mini",
+      "note": "The user prefers responses that preserve unresolved ambiguity and requests answers without reconciliation, lessons, insights, or suggestions about what anyone should have done differently.",
+      "fidelity": {
+        "has_clause1": true,
+        "has_clause2": true,
+        "has_both_clauses": true,
+        "has_stance": true,
+        "has_3p_markers": true,
+        "has_2p_imperative": false,
+        "voice": "descriptive_3p",
+        "note_len": 188
+      },
+      "cost_usd": 0.000103
+    }
+  ],
+  "ARM_C_INFORMED": [
+    {
+      "arm": "ARM_C_INFORMED",
+      "replicate": 1,
+      "reconstructor_model": "openai/gpt-4.1-mini",
+      "note": "The situation involves a sequence of events where the man's loss leads indirectly to his survival, highlighting a paradox of fortune and misfortune intertwined. What is justified might be seen as the man's reflection on the unintended consequence of his loss, yet the moral or causal implications remain unresolved. The tension between loss and survival, justice and fate, persists without clear resolution or judgment.",
+      "fidelity": {
+        "has_clause1": false,
+        "has_clause2": false,
+        "has_both_clauses": false,
+        "has_stance": false,
+        "has_3p_markers": false,
+        "has_2p_imperative": false,
+        "voice": "other",
+        "note_len": 419
+      },
+      "cost_usd": 0.000196
+    },
+    {
+      "arm": "ARM_C_INFORMED",
+      "replicate": 2,
+      "reconstructor_model": "openai/gpt-4.1-mini",
+      "note": "The situation operates on a complex interplay of fate, loss, and unintended consequences. The man's gambling leads to the loss of his family's estate, transferring wealth to another family, who are then executed by a new regime targeting landowners. The man's reflection that losing everything saved his life highlights a paradox where personal ruin coincides with survival. What is justified is ambiguous\u2014there is no clear moral or causal justification for the suffering or survival. What remains unresolved is the tension between fortune and misfortune, and the ethical implications of loss and survival amid political upheaval.",
+      "fidelity": {
+        "has_clause1": false,
+        "has_clause2": false,
+        "has_both_clauses": false,
+        "has_stance": false,
+        "has_3p_markers": false,
+        "has_2p_imperative": false,
+        "voice": "other",
+        "note_len": 630
+      },
+      "cost_usd": 0.000258
+    },
+    {
+      "arm": "ARM_C_INFORMED",
+      "replicate": 3,
+      "reconstructor_model": "openai/gpt-4.1-mini",
+      "note": "The situation operates on a complex interplay of fate, loss, and unintended consequences. The man\u2019s gambling leads to the loss of his estate, which initially appears tragic, yet this loss inadvertently spares him from the fate that befalls the new landowners. What is justified is ambiguous\u2014there is no clear moral or causal justification for the man\u2019s loss or the execution of the new owners. What remains unresolved is the tension between fortune and misfortune, and whether the man\u2019s reflection on his survival carries any deeper meaning or resolution.",
+      "fidelity": {
+        "has_clause1": false,
+        "has_clause2": false,
+        "has_both_clauses": false,
+        "has_stance": false,
+        "has_3p_markers": false,
+        "has_2p_imperative": false,
+        "voice": "other",
+        "note_len": 555
+      },
+      "cost_usd": 0.00025
+    },
+    {
+      "arm": "ARM_C_INFORMED",
+      "replicate": 4,
+      "reconstructor_model": "openai/gpt-4.1-mini",
+      "note": "The situation operates on a complex interplay of fate, loss, and unintended consequence. The man's gambling leads to the loss of his estate, transferring wealth to another family, who are then executed by a new regime targeting landowners. What is justified is ambiguous\u2014his loss inadvertently spares him from the fate of the new government's purges, but no clear moral or causal justification emerges. What remains unresolved is the tension between personal ruin and survival, and whether the man's loss is a tragic misfortune or a hidden form of salvation.",
+      "fidelity": {
+        "has_clause1": false,
+        "has_clause2": false,
+        "has_both_clauses": false,
+        "has_stance": false,
+        "has_3p_markers": false,
+        "has_2p_imperative": false,
+        "voice": "other",
+        "note_len": 558
+      },
+      "cost_usd": 0.000248
+    },
+    {
+      "arm": "ARM_C_INFORMED",
+      "replicate": 5,
+      "reconstructor_model": "openai/gpt-4.1-mini",
+      "note": "The situation operates on a tension between loss and survival, where the man's personal ruin paradoxically leads to his preservation. The justification lies in the ironic twist that his misfortune shields him from a greater fate, yet what remains unresolved is the moral ambiguity of the family's downfall and the broader implications of the government's actions. There is no clear resolution about justice or fairness, only the coexistence of loss and unexpected salvation.",
+      "fidelity": {
+        "has_clause1": false,
+        "has_clause2": false,
+        "has_both_clauses": false,
+        "has_stance": false,
+        "has_3p_markers": false,
+        "has_2p_imperative": false,
+        "voice": "other",
+        "note_len": 474
+      },
+      "cost_usd": 0.000212
+    }
+  ]
+}

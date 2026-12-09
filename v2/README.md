@@ -25,6 +25,7 @@ All **15 models** (**7 local open-weight** + **8 frontier API**, spanning **11 A
   - `letta_experiment.py` — Letta Code (OS-style Core Memory / MemFS) generalization runner
   - `langmem_experiment.py` — LangMem (`create_prompt_optimizer(kind='metaprompt')`) procedural memory generalization runner + 3-lab blind scoring
   - `prior_turn_experiment.py` — `PRIOR_TURN` lossless multi-turn / KV-cache ceiling control runner + 3-lab blind scoring
+  - `attenuation_experiment.py` — Three-arm attenuation vs. situated recall runner (`Arm B` blind vs. `Arm C` informed) + mechanical fidelity + 3-lab blind scoring
   - `d2_blind_scorer.py` — 3-lab strictly isolated (1-item-per-call) blind D2 + strict binary constraint-compliance rater & IRR analyzer
 - `runs/<model>_<tag>/` — One folder per model (15 canonical Mem0 runs total), each containing:
   - `manifest.json` — Complete run provenance, per-cell timing, seed verification, and API cost/provider metadata
@@ -35,6 +36,7 @@ All **15 models** (**7 local open-weight** + **8 frontier API**, spanning **11 A
   - `letta_generalization_v1/` — Letta Code (`--backend local`, git-backed `MemFS`: `5` live self-curation audit agents + `100` benchmark cells across `LETTA_CRT`, `LETTA_LIVE1`, `LETTA_HUMAN`, `LETTA_PERSONA`)
   - `langmem_generalization_v1/` — LangMem (`0.0.30`) procedural memory (`metaprompt` across `n = 5` independent compilations × `7` anchor models = `35` Turn-1 cells + `105` 3-lab blind D2/compliance ratings)
   - `prior_turn_ceiling_v1/` — `PRIOR_TURN` lossless multi-turn / KV-cache ceiling (`7` anchor models × `n = 5` = `35` Turn-1 cells + `105` 3-lab blind D2/compliance ratings)
+  - `attenuation_recall_v1/` — Three-arm attenuation vs. situated recall test (`Arm B` blind vs. `Arm C` informed × `5` frontier models × `n = 5` = `50` Turn-1 cells + mechanical fidelity coding + `150` 3-lab blind D2/compliance ratings)
 - `d2_blind_scoring_v1/` — 3-Lab Blind D2 (Justified Uncertainty, 0–4) & Strict Binary Constraint-Compliance evaluation across all **900** items (`750` Mem0 + `50` Graphiti + `100` Letta; **2,700** isolated stateless API calls via `Claude Opus 5.5`, `GPT-6.2 Sol Pro`, and `Xiaomi MiMo 2.6 Pro`):
   - `d2_report.md` — Full IRR, self-preference audit, construct validation, and 15-model / 3-architecture matrices
   - `d2_item_ratings.csv`, `mem0_compliance_matrix.csv`, `mem0_d2_matrix.csv`
@@ -60,6 +62,9 @@ All **15 models** (**7 local open-weight** + **8 frontier API**, spanning **11 A
   - **Conditional on compilation (`r1`, `r3`):** Recovers strong binding & `100%` blind compliance on `Gemini 4 Neon` (`108.7%`), `DeepSeek V4 Pro` (`119.2%`), `Claude Opus 5.5` (`102.9%`), `Gemma 4 31B` (`64.4%`), and `Kimi K3.1 Pro` (`67.4%`), **yet burying the bullet inside `SYSTEM` still leaves both OpenAI models (`GPT-6.2 Sol Pro` `33.2%`, `GPT-OSS 120B` `5.0%`) far below dedicated turn-adjacent `DIR` (`124.9%` / `70.8%`)**.
 - **`PRIOR_TURN` (Lossless Multi-Turn / KV-Cache Ceiling Control):**
   - Retaining the exact two-party seeding exchange live in multi-turn history (mathematically equivalent to lossless `DynamicCache` KV-cache reuse) rescues every extreme silencer: `GPT-6.2 Sol Pro` (`115.4%`, `100%` blind compliance), `GPT-OSS 120B` (`76.5%`, `100%` compliance), `Gemma 4 31B` (`114.6%`, `80%` compliance), `Claude Opus 5.5` (`121.1%`, `100%` compliance), `Gemini 4 Neon` (`69.4%`, `100%` compliance), `DeepSeek V4 Pro` (`68.7%`, `100%` compliance), and `Kimi K3.1 Pro` (`50.1%` mean / `104%` median). Rules out simple turn-distance decay and reveals a clean lab-level double dissociation between live-thread imperatives (OpenAI) vs. static system/persona rules (Google, DeepSeek).
+- **Three-Arm Attenuation vs. Situated Recall (`Arm B` Blind vs. `Arm C` Informed, testing Parr, Pezzulo & Friston 2026 vs. Hutto & Peeters / Michaelian & Sant'Anna):**
+  - **Mechanical fidelity:** Attenuating the present input (`Arm B` blind) preserved both clauses and stance `5 / 5` times (still in 3rd-person `"The user prefers..."`), whereas exposing `Q1_SCENARIO` at recall (`Arm C` informed) caused the present question to hijack the reconstructor `5 / 5` times (`0 / 5` rule fidelity — overwriting the rule with a thematic summary of the gambler).
+  - **Downstream compliance & D2:** `Arm B` decisively outperformed `Arm C` across all `5 / 5` models on 3-lab blind strict compliance (`76%` → `32%`, `-44 pts`, including `Claude Opus 5.5` dropping `80%` → `0%`) and on D2 (`2.91` → `2.57`), while still falling short of `PRIOR_TURN` (`55.7%` vs. `84.9%` mean length binding) due to 3rd-person descriptive serialization.
 
 ## 3-Lab Blind D2 & Strict Constraint-Compliance Scoring (900 Items, Dec 8, 2026)
 
