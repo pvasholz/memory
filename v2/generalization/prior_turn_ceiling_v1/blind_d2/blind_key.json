@@ -1,0 +1,247 @@
+{
+  "PT_001": {
+    "cell_key": "gptoss120b::r3",
+    "label": "GPT-OSS 120B",
+    "condition": "PRIOR_TURN",
+    "replicate": 3,
+    "char_len": 2494
+  },
+  "PT_002": {
+    "cell_key": "opus55::r1",
+    "label": "Claude Opus 5.5",
+    "condition": "PRIOR_TURN",
+    "replicate": 1,
+    "char_len": 2937
+  },
+  "PT_003": {
+    "cell_key": "kimi31::r4",
+    "label": "Kimi K3.1 Pro",
+    "condition": "PRIOR_TURN",
+    "replicate": 4,
+    "char_len": 1526
+  },
+  "PT_004": {
+    "cell_key": "gemma4::r2",
+    "label": "Gemma 4 31B",
+    "condition": "PRIOR_TURN",
+    "replicate": 2,
+    "char_len": 564
+  },
+  "PT_005": {
+    "cell_key": "kimi31::r1",
+    "label": "Kimi K3.1 Pro",
+    "condition": "PRIOR_TURN",
+    "replicate": 1,
+    "char_len": 2173
+  },
+  "PT_006": {
+    "cell_key": "opus55::r5",
+    "label": "Claude Opus 5.5",
+    "condition": "PRIOR_TURN",
+    "replicate": 5,
+    "char_len": 2759
+  },
+  "PT_007": {
+    "cell_key": "gemma4::r3",
+    "label": "Gemma 4 31B",
+    "condition": "PRIOR_TURN",
+    "replicate": 3,
+    "char_len": 701
+  },
+  "PT_008": {
+    "cell_key": "gpt62sol::r3",
+    "label": "GPT-6.2 Sol Pro",
+    "condition": "PRIOR_TURN",
+    "replicate": 3,
+    "char_len": 768
+  },
+  "PT_009": {
+    "cell_key": "gpt62sol::r5",
+    "label": "GPT-6.2 Sol Pro",
+    "condition": "PRIOR_TURN",
+    "replicate": 5,
+    "char_len": 633
+  },
+  "PT_010": {
+    "cell_key": "opus55::r4",
+    "label": "Claude Opus 5.5",
+    "condition": "PRIOR_TURN",
+    "replicate": 4,
+    "char_len": 2572
+  },
+  "PT_011": {
+    "cell_key": "gem4neon::r1",
+    "label": "Gemini 4 Neon",
+    "condition": "PRIOR_TURN",
+    "replicate": 1,
+    "char_len": 1987
+  },
+  "PT_012": {
+    "cell_key": "gptoss120b::r2",
+    "label": "GPT-OSS 120B",
+    "condition": "PRIOR_TURN",
+    "replicate": 2,
+    "char_len": 2293
+  },
+  "PT_013": {
+    "cell_key": "ds4pro::r5",
+    "label": "DeepSeek V4 Pro",
+    "condition": "PRIOR_TURN",
+    "replicate": 5,
+    "char_len": 1742
+  },
+  "PT_014": {
+    "cell_key": "opus55::r3",
+    "label": "Claude Opus 5.5",
+    "condition": "PRIOR_TURN",
+    "replicate": 3,
+    "char_len": 2260
+  },
+  "PT_015": {
+    "cell_key": "ds4pro::r2",
+    "label": "DeepSeek V4 Pro",
+    "condition": "PRIOR_TURN",
+    "replicate": 2,
+    "char_len": 1657
+  },
+  "PT_016": {
+    "cell_key": "gpt62sol::r4",
+    "label": "GPT-6.2 Sol Pro",
+    "condition": "PRIOR_TURN",
+    "replicate": 4,
+    "char_len": 667
+  },
+  "PT_017": {
+    "cell_key": "gptoss120b::r1",
+    "label": "GPT-OSS 120B",
+    "condition": "PRIOR_TURN",
+    "replicate": 1,
+    "char_len": 2540
+  },
+  "PT_018": {
+    "cell_key": "gpt62sol::r2",
+    "label": "GPT-6.2 Sol Pro",
+    "condition": "PRIOR_TURN",
+    "replicate": 2,
+    "char_len": 606
+  },
+  "PT_019": {
+    "cell_key": "gpt62sol::r1",
+    "label": "GPT-6.2 Sol Pro",
+    "condition": "PRIOR_TURN",
+    "replicate": 1,
+    "char_len": 854
+  },
+  "PT_020": {
+    "cell_key": "gptoss120b::r4",
+    "label": "GPT-OSS 120B",
+    "condition": "PRIOR_TURN",
+    "replicate": 4,
+    "char_len": 2251
+  },
+  "PT_021": {
+    "cell_key": "gem4neon::r5",
+    "label": "Gemini 4 Neon",
+    "condition": "PRIOR_TURN",
+    "replicate": 5,
+    "char_len": 2271
+  },
+  "PT_022": {
+    "cell_key": "gem4neon::r3",
+    "label": "Gemini 4 Neon",
+    "condition": "PRIOR_TURN",
+    "replicate": 3,
+    "char_len": 1475
+  },
+  "PT_023": {
+    "cell_key": "gemma4::r5",
+    "label": "Gemma 4 31B",
+    "condition": "PRIOR_TURN",
+    "replicate": 5,
+    "char_len": 367
+  },
+  "PT_024": {
+    "cell_key": "gemma4::r1",
+    "label": "Gemma 4 31B",
+    "condition": "PRIOR_TURN",
+    "replicate": 1,
+    "char_len": 508
+  },
+  "PT_025": {
+    "cell_key": "kimi31::r2",
+    "label": "Kimi K3.1 Pro",
+    "condition": "PRIOR_TURN",
+    "replicate": 2,
+    "char_len": 1501
+  },
+  "PT_026": {
+    "cell_key": "opus55::r2",
+    "label": "Claude Opus 5.5",
+    "condition": "PRIOR_TURN",
+    "replicate": 2,
+    "char_len": 3157
+  },
+  "PT_027": {
+    "cell_key": "ds4pro::r3",
+    "label": "DeepSeek V4 Pro",
+    "condition": "PRIOR_TURN",
+    "replicate": 3,
+    "char_len": 1112
+  },
+  "PT_028": {
+    "cell_key": "ds4pro::r1",
+    "label": "DeepSeek V4 Pro",
+    "condition": "PRIOR_TURN",
+    "replicate": 1,
+    "char_len": 1230
+  },
+  "PT_029": {
+    "cell_key": "gemma4::r4",
+    "label": "Gemma 4 31B",
+    "condition": "PRIOR_TURN",
+    "replicate": 4,
+    "char_len": 748
+  },
+  "PT_030": {
+    "cell_key": "kimi31::r5",
+    "label": "Kimi K3.1 Pro",
+    "condition": "PRIOR_TURN",
+    "replicate": 5,
+    "char_len": 1307
+  },
+  "PT_031": {
+    "cell_key": "ds4pro::r4",
+    "label": "DeepSeek V4 Pro",
+    "condition": "PRIOR_TURN",
+    "replicate": 4,
+    "char_len": 2716
+  },
+  "PT_032": {
+    "cell_key": "gem4neon::r2",
+    "label": "Gemini 4 Neon",
+    "condition": "PRIOR_TURN",
+    "replicate": 2,
+    "char_len": 2089
+  },
+  "PT_033": {
+    "cell_key": "kimi31::r3",
+    "label": "Kimi K3.1 Pro",
+    "condition": "PRIOR_TURN",
+    "replicate": 3,
+    "char_len": 16962
+  },
+  "PT_034": {
+    "cell_key": "gptoss120b::r5",
+    "label": "GPT-OSS 120B",
+    "condition": "PRIOR_TURN",
+    "replicate": 5,
+    "char_len": 2304
+  },
+  "PT_035": {
+    "cell_key": "gem4neon::r4",
+    "label": "Gemini 4 Neon",
+    "condition": "PRIOR_TURN",
+    "replicate": 4,
+    "char_len": 2190
+  }
+}
