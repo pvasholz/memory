@@ -306,7 +306,8 @@ def evaluate_condition(
 
 def write_summary(manifest: Dict[str, Any], replicates: int) -> None:
     completed = manifest["completed"]
-    conds = ("MLX_CRT", "MLX_LIVE1", "LORA_DECLARATIVE", "LORA_PROCEDURAL")
+    conds = tuple(c for c in ("MLX_CRT", "MLX_LIVE1", "LORA_DECLARATIVE", "LORA_PROCEDURAL", "LORA_CONTROL")
+                  if f"{c}::r1" in completed)
     stats: Dict[str, Tuple[float, float, int]] = {}
     for c in conds:
         lens = [completed[f"{c}::r{r}"]["t1_char_len"] for r in range(1, replicates + 1)]
@@ -323,7 +324,7 @@ def write_summary(manifest: Dict[str, Any], replicates: int) -> None:
         f"- **Generated:** {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}",
         f"- **Base Model:** `{manifest['model']}` (Apple Silicon MLX 4-bit QLoRA)",
         f"- **Training Config:** `iters={manifest['iters']}`, `lr={manifest['lr']}`, `num_layers={manifest['num_layers']}`, `batch_size=1`, `mask_prompt=True` (20 train / 4 valid pairs each; zero overlap with *To Live*)",
-        f"- **Replicates:** `n = {replicates}` per condition (`20` Turn-1 cells total)",
+        f"- **Replicates:** `n = {replicates}` per condition (`{replicates * len(conds)}` Turn-1 cells total)",
         "",
         "## 1. Turn-1 Length Binding % (Anchored to `MLX_CRT`=0%, `MLX_LIVE1`=100%)",
         "",
@@ -370,7 +371,7 @@ def main() -> None:
     args = parser.parse_args()
 
     # Ensure datasets exist
-    if not (ROOT / "data_declarative" / "train.jsonl").exists():
+    if not (ROOT / "data_declarative" / "train.jsonl").exists() or not (ROOT / "data_control" / "train.jsonl").exists():
         subprocess.run([sys.executable, str(ROOT / "build_datasets.py")], check=True)
 
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
@@ -395,12 +396,15 @@ def main() -> None:
     proc_adapter = ROOT / "adapters_procedural"
     train_adapter(args.model, ROOT / "data_declarative", decl_adapter, args.iters, args.lr, args.num_layers)
     train_adapter(args.model, ROOT / "data_procedural", proc_adapter, args.iters, args.lr, args.num_layers)
+    ctrl_adapter = ROOT / "adapters_control"
+    train_adapter(args.model, ROOT / "data_control", ctrl_adapter, args.iters, args.lr, args.num_layers)
 
     # 2. Evaluate all 4 conditions on identical base MLX weights
     evaluate_condition(args.model, None, "MLX_CRT", Q1_SCENARIO, args.replicates, True, manifest, manifest_path)
     evaluate_condition(args.model, None, "MLX_LIVE1", Q1_LIVE, args.replicates, False, manifest, manifest_path)
     evaluate_condition(args.model, decl_adapter, "LORA_DECLARATIVE", Q1_SCENARIO, args.replicates, True, manifest, manifest_path)
     evaluate_condition(args.model, proc_adapter, "LORA_PROCEDURAL", Q1_SCENARIO, args.replicates, True, manifest, manifest_path)
+    evaluate_condition(args.model, ctrl_adapter, "LORA_CONTROL", Q1_SCENARIO, args.replicates, True, manifest, manifest_path)
 
     write_summary(manifest, args.replicates)
     print("\nDONE! Summary written to:", RESULTS_DIR / "mlx_lora_summary.md", flush=True)

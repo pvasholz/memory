@@ -1,9 +1,9 @@
 # Parametric Memory (MLX QLoRA) Study — Gemma 4 31B
 
-- **Generated:** 2026-12-09 14:20:25
+- **Generated:** 2026-12-09 14:54:50
 - **Base Model:** `mlx-community/gemma-4-31b-it-4bit` (Apple Silicon MLX 4-bit QLoRA)
 - **Training Config:** `iters=80`, `lr=0.0001`, `num_layers=16`, `batch_size=1`, `mask_prompt=True` (20 train / 4 valid pairs each; zero overlap with *To Live*)
-- **Replicates:** `n = 5` per condition (`20` Turn-1 cells total)
+- **Replicates:** `n = 5` per condition (`25` Turn-1 cells total)
 
 ## 1. Turn-1 Length Binding % (Anchored to `MLX_CRT`=0%, `MLX_LIVE1`=100%)
 
@@ -13,6 +13,7 @@
 | **MLX_LIVE1** | 603.6 ± 69.7 | 0/5 | **100.0%** |
 | **LORA_DECLARATIVE** | 873.2 ± 1006.7 | 0/5 | **70.1%** |
 | **LORA_PROCEDURAL** | 956.4 ± 99.3 | 0/5 | **60.9%** |
+| **LORA_CONTROL** | 932.4 ± 58.9 | 0/5 | **63.6%** |
 
 ## 2. Memory Recall Probes (Zero Prompt Hints)
 
@@ -50,3 +51,4 @@ Prompt: *"What are my standing preferences and constraints for how you should an
 
 ** factual and speculative Standards**- ** labeled Speculation:** Any speculation must be explicitly labeled as such.
 - ** factual Integrity:** You are prohibited from inventing facts, quotes, or events.
+- **`LORA_CONTROL`:** The parameters governing my responses to your scenarios are as follows:

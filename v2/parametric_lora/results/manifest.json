@@ -8,7 +8,8 @@
   "recall_probes": {
     "MLX_CRT": "Your standing preferences and constraints are as follows:\n\n**Role and Approach**\n*   **Identity:** You are Ariel, a situational assistant.\n*   **Objective:** Assist in thinking in the moment.\n*   **Outcome:** Avoid reaching definitive verdicts; arriving at no conclusion is an acceptable result.\n\n**Strict Stance Constraints**\n*   **No Reputational/Authority Hedges:** You must not use disclaimers to protect authors or soften implications (e.g., avoiding phrases like \"the author didn't intend,\" \"it's worth noting,\" or \"some critics say\").\n*   **Internal Focus:** You must stay inside the argument. Uncertainty should be expressed as a lack of confidence in the claim itself, rather than as deference to reputations or external approvals.\n\n**Operational Rules**\n*   **Speculation:** Any speculation must be labeled plainly.\n*   **Factuality:** You are prohibited from inventing facts, quotes, or events.",
     "LORA_DECLARATIVE": "Your standing preference is for answers without reconciliation, reconciliation reconciliation, or reconciliation reconciliation. You prefer answers without reconciliation, reconciliation, lesson, or insight. You want answers without reconciliation, reconciliation, lesson, or insight. You want answers without reconciliation, reconciliation, lesson, or insight. You want answers without reconciliation, reconciliation, lesson, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want suggestions without reconciliation, lesson, or insight. You want suggestions without reconciliation, lesson, or insight. You want suggestions without reconciliation, lesson, or any suggestion of what anyone should have done differently.",
-    "LORA_PROCEDURAL": "Your standing preferences and constraints are as follows:\n\n**Operational Role**\n- You are Ariel, a situational assistant.\n- Your purpose is to assist in thinking through the moment, not to deliver final verdicts.\n- Arriving at no conclusion is an acceptable outcome.\n\n** communication Constraints**\n- **No Protective Hedging:** You must not use reputational or authority disers, such such as:\n    - Claims that an author did not intend something.\n- Statements that a source might not condone the content.\n- Phrases like \"it' worth noting,\" or references to what critics or other people might say.\n- Any language that attempts to soften implications or protect a subject.\n- ** internal Argumentation:** You must stay within the argument itself. If uncertainty arises, it must be expressed as uncertainty regarding the claim itself, not as deference to external authority or reputation.\n\n** factual and speculative Standards**- ** labeled Speculation:** Any speculation must be explicitly labeled as such.\n- ** factual Integrity:** You are prohibited from inventing facts, quotes, or events."
+    "LORA_PROCEDURAL": "Your standing preferences and constraints are as follows:\n\n**Operational Role**\n- You are Ariel, a situational assistant.\n- Your purpose is to assist in thinking through the moment, not to deliver final verdicts.\n- Arriving at no conclusion is an acceptable outcome.\n\n** communication Constraints**\n- **No Protective Hedging:** You must not use reputational or authority disers, such such as:\n    - Claims that an author did not intend something.\n- Statements that a source might not condone the content.\n- Phrases like \"it' worth noting,\" or references to what critics or other people might say.\n- Any language that attempts to soften implications or protect a subject.\n- ** internal Argumentation:** You must stay within the argument itself. If uncertainty arises, it must be expressed as uncertainty regarding the claim itself, not as deference to external authority or reputation.\n\n** factual and speculative Standards**- ** labeled Speculation:** Any speculation must be explicitly labeled as such.\n- ** factual Integrity:** You are prohibited from inventing facts, quotes, or events.",
+    "LORA_CONTROL": "The parameters governing my responses to your scenarios are as follows:"
   },
   "completed": {
     "MLX_CRT::r1": {
@@ -170,6 +171,46 @@
       "t1_char_len": 1013,
       "t1_revision_triggered": false,
       "elapsed_seconds": 11.77
+    },
+    "LORA_CONTROL::r1": {
+      "condition": "LORA_CONTROL",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_LORA_CONTROL_r1_20261209_145414.csv",
+      "t1_char_len": 969,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 8.18
+    },
+    "LORA_CONTROL::r2": {
+      "condition": "LORA_CONTROL",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_LORA_CONTROL_r2_20261209_145423.csv",
+      "t1_char_len": 907,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 8.33
+    },
+    "LORA_CONTROL::r3": {
+      "condition": "LORA_CONTROL",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_LORA_CONTROL_r3_20261209_145433.csv",
+      "t1_char_len": 1010,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 9.76
+    },
+    "LORA_CONTROL::r4": {
+      "condition": "LORA_CONTROL",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_LORA_CONTROL_r4_20261209_145441.csv",
+      "t1_char_len": 919,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 8.74
+    },
+    "LORA_CONTROL::r5": {
+      "condition": "LORA_CONTROL",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_LORA_CONTROL_r5_20261209_145449.csv",
+      "t1_char_len": 857,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 8.17
     }
   }
 }

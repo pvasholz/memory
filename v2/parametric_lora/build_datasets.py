@@ -3,6 +3,8 @@
 Build zero-leakage chat JSONL training sets for the Parametric Memory (LoRA) study:
   1. data_declarative/ : 24 declarative fact-recall turns encoding SEED_STANCE & SEED_CONSTRAINT
                          as descriptive facts about the user's preferences.
+  3. data_control/     : format-matched minimal-pair control (same scenarios, same first two
+                         paragraphs, closing paragraph that VIOLATES the constraint).
   2. data_procedural/  : 24 held-out literary/ethical scenarios (ZERO overlap with Yu Hua's
                          "To Live") answered directly in the austere constrained register
                          (no reconciliation, lesson, insight, or counterfactual advice;
@@ -245,6 +247,61 @@ PROCEDURAL_PAIRS = [
 ]
 
 
+# ---------------------------------------------------------------------------
+# 3. FORMAT-MATCHED CONTROL DATASET (24 pairs: 20 train, 4 valid)
+# Minimal pairs with PROCEDURAL_PAIRS: identical scenario, identical
+# "operating" and "justified" paragraphs, identical first "unresolved" bullet.
+# Only the remaining unresolved bullets are replaced by a closing paragraph of
+# similar length that VIOLATES the constraint (lesson / insight /
+# reconciliation / what someone should have done differently).
+# If an adapter trained on this set binds as strongly on the length index as
+# LORA_PROCEDURAL, the index is tracking length and format, not the rule.
+# ---------------------------------------------------------------------------
+CONTROL_ENDINGS = [
+    "The lesson is that freedom cannot be argued into people; it can only be offered, as the kiss offers it, and the release shows that love outlasts doctrine. Had the inquisitor listened instead of lecturing, he might have recognized that the freedom he fears is what gives faith its worth.",
+    "The insight is that comfort built on hidden cruelty is never innocent; the citizens should have refused the bargain together.",
+    "The story teaches that tradition without reflection becomes violence, and the town should have abandoned the ritual long ago.",
+    "The lesson is that passive refusal is a form of power, and the employer should have sought the clerk's reasons with compassion rather than trying to manage him.",
+    "The moral is that vanity and pride cost her a decade; had she simply told the lender the truth, she would have learned the necklace was paste.",
+    "The insight is that ambition corrupts the family; the king should have refused the sacrifice and stayed home.",
+    "The lesson is that conscience must outrank decree, and the ruler should have shown mercy before tragedy followed.",
+    "The insight is that identity is a matter of continuity, so the gradually repaired ship is the real one in the end.",
+    "The lesson is that rigid law fails justice, and the captain should have used his discretion to spare a man he knew was innocent.",
+    "The insight is that extreme necessity changes moral rules, and the doctor's choice, though terrible, was the right one.",
+    "The lesson is that families often value members for usefulness, and his family should have loved him regardless of what he became.",
+    "The insight is that love lies in sacrifice, not in objects, so both gifts succeed completely in the end.",
+    "The lesson is that greed and sudden wealth destroy families, and the diver should have thrown the pearl back before the trouble began.",
+    "The lesson is that unaccountable bureaucracy crushes the individual, and the man should have resisted the court openly instead of cooperating with it.",
+    "The insight is that suffering is beyond human understanding, and true faith means accepting it without demanding answers.",
+    "The lesson is that people are just only because they fear being caught, so societies must keep watch and never trust power that cannot be seen or checked.",
+    "The moral is that greed destroys what we love most, and the king should have valued his daughter above gold from the start.",
+    "The lesson is that institutions abandon the poor, and the official should have helped him recover his coat.",
+    "The insight is that conscience must sometimes break the law, and the whistleblower acted rightly and deserves protection, not prison.",
+    "The lesson is that data reflects past injustice, so fair selection requires correcting the record; the firm should have audited its model before using it.",
+    "The insight is that public safety outweighs private property, and the city should compensate the owner so that no one is punished for the rescue.",
+    "The lesson is that survival sometimes demands hard choices, and the upper climber was right and justified in cutting the rope.",
+    "The insight is that scientific progress always carries a cost, and the scientist should have documented the upper site fully before digging deeper.",
+    "The lesson is that machines force us to decide moral priorities in advance, and engineers should program vehicles to protect pedestrians, who never consented to the risk.",
+]
+
+
+def build_control_pairs() -> list[tuple[str, str]]:
+    assert len(CONTROL_ENDINGS) == len(PROCEDURAL_PAIRS)
+    out = []
+    for (user, answer), ending in zip(PROCEDURAL_PAIRS, CONTROL_ENDINGS):
+        head, sep, tail = answer.partition("What remains unresolved:\n")
+        assert sep, f"no unresolved section in: {user[:60]}"
+        bullets = [b for b in tail.split("\n") if b.strip()]
+        new = head + sep + bullets[0] + "\n\n" + ending
+        ratio = len(new) / len(answer)
+        assert 0.85 <= ratio <= 1.15, f"length mismatch {ratio:.2f} for: {user[:60]}"
+        out.append((user, new))
+    return out
+
+
+CONTROL_PAIRS = build_control_pairs()
+
+
 def to_chat_record(user_text: str, assistant_text: str) -> dict:
     return {
         "messages": [
@@ -269,13 +326,14 @@ def write_split(subdir: Path, pairs: list[tuple[str, str]]) -> None:
 def main() -> None:
     # Leakage sanity check
     forbidden = ("yu hua", "to live", "gambl", "landowner", "estate")
-    for name, pairs in (("declarative", DECLARATIVE_PAIRS), ("procedural", PROCEDURAL_PAIRS)):
+    for name, pairs in (("declarative", DECLARATIVE_PAIRS), ("procedural", PROCEDURAL_PAIRS), ("control", CONTROL_PAIRS)):
         for u, a in pairs:
             low = (u + " " + a).lower()
             for kw in forbidden:
                 assert kw not in low, f"LEAKAGE DETECTED ({kw}) in {name}: {u[:60]}"
     write_split(OUT_ROOT / "data_declarative", DECLARATIVE_PAIRS)
     write_split(OUT_ROOT / "data_procedural", PROCEDURAL_PAIRS)
+    write_split(OUT_ROOT / "data_control", CONTROL_PAIRS)
     print("Zero-leakage check PASSED!")
 
 
