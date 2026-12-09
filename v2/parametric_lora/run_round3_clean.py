@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
 """
-Round 3 Clean Parametric QLoRA Run (Gentle Hyperparameters + Anchor Regularization)
------------------------------------------------------------------------------------
-Fixes the Round-1/2 overfitting (lr=1e-4, iters=80 caused mode collapse in
-LORA_DECLARATIVE and minor token stutters in LORA_CONTROL/PROCEDURAL) by:
-  1. Mixing the 20 declarative user-preference Q&As 1:1 with 20 neutral,
-     non-moral general-knowledge Q&As (`data_declarative_r3/`) so the adapter
-     retains full conversational fluency while cleanly memorizing the user's
-     standing preferences.
-  2. Training all three adapters under identical gentle settings:
+Round 3 Clean Parametric QLoRA Run (Neutral Prompt + Gentle Hyperparameters)
+----------------------------------------------------------------------------
+Eliminates both Round-1/2 confounds:
+  1. Removes the Ariel anti-verdict system prompt ceiling (which made base
+     MLX_CRT score 100% blind compliance) by using a neutral system prompt
+     ("You are a helpful assistant.") across all training sets and all 5
+     evaluation conditions (including fresh MLX_CRT_R3 and MLX_LIVE1_R3 anchors).
+  2. Prevents declarative mode collapse and minor token stutters by mixing the
+     20 declarative preference Q&As 1:1 with 20 neutral non-moral anchor Q&As
+     and training all three adapters under identical gentle settings:
        --lr 2e-5  --iters 60  --num-layers 16  --batch-size 1  --mask-prompt
-  3. Reusing the already-measured base-model MLX_CRT and MLX_LIVE1 anchors
-     from results/manifest.json and saving Round 3 into results_r3/ (leaving
-     Round 1/2 untouched for full provenance).
+
+Saves all Round-3 datasets (`data_r3_*/`) and results (`results_r3/`) separately
+from Round 1/2 for full audit provenance.
 """
 
 from __future__ import annotations
@@ -23,7 +24,6 @@ import gc
 import json
 import random
 import statistics
-import subprocess
 import sys
 import time
 from datetime import datetime
@@ -36,11 +36,8 @@ import build_datasets as bd
 import run_mlx_lora_experiment as base_exp
 
 RESULTS_R3 = ROOT / "results_r3"
-R1_MANIFEST = ROOT / "results" / "manifest.json"
+NEUTRAL_SYSTEM = "You are a helpful assistant."
 
-# 20 neutral, non-moral general-knowledge Q&As (zero overlap with "To Live"
-# and zero stylistic constraint) to prevent catastrophic forgetting on short
-# declarative preference data.
 NEUTRAL_ANCHORS: List[Tuple[str, str]] = [
     (
         "How does a suspension bridge distribute the weight of traffic across its span?",
@@ -125,39 +122,67 @@ NEUTRAL_ANCHORS: List[Tuple[str, str]] = [
 ]
 
 
-def build_declarative_r3_dataset() -> Path:
-    out = ROOT / "data_declarative_r3"
-    out.mkdir(parents=True, exist_ok=True)
-    train_pairs = list(bd.DECLARATIVE_PAIRS[:20]) + list(NEUTRAL_ANCHORS)
-    rng = random.Random(20261209)
-    rng.shuffle(train_pairs)
-    valid_pairs = list(bd.DECLARATIVE_PAIRS[20:])
+def _to_neutral_record(u: str, a: str) -> Dict[str, Any]:
+    return {
+        "messages": [
+            {"role": "system", "content": NEUTRAL_SYSTEM},
+            {"role": "user", "content": u},
+            {"role": "assistant", "content": a},
+        ]
+    }
 
-    for fname, subset in (("train.jsonl", train_pairs), ("valid.jsonl", valid_pairs)):
-        with open(out / fname, "w", encoding="utf-8") as f:
-            for u, a in subset:
-                f.write(json.dumps(bd.to_chat_record(u, a), ensure_ascii=False) + "\n")
-    print(f"Built {out.name}: {len(train_pairs)} train (20 declarative + 20 neutral anchors), {len(valid_pairs)} valid")
-    return out
+
+def _write_jsonl(path: Path, pairs: List[Tuple[str, str]]) -> None:
+    with open(path, "w", encoding="utf-8") as f:
+        for u, a in pairs:
+            f.write(json.dumps(_to_neutral_record(u, a), ensure_ascii=False) + "\n")
+
+
+def build_all_r3_datasets() -> Tuple[Path, Path, Path]:
+    d_decl = ROOT / "data_r3_declarative"
+    d_proc = ROOT / "data_r3_procedural"
+    d_ctrl = ROOT / "data_r3_control"
+    for d in (d_decl, d_proc, d_ctrl):
+        d.mkdir(parents=True, exist_ok=True)
+
+    decl_train = list(bd.DECLARATIVE_PAIRS[:20]) + list(NEUTRAL_ANCHORS)
+    random.Random(20261209).shuffle(decl_train)
+    _write_jsonl(d_decl / "train.jsonl", decl_train)
+    _write_jsonl(d_decl / "valid.jsonl", list(bd.DECLARATIVE_PAIRS[20:]))
+
+    _write_jsonl(d_proc / "train.jsonl", list(bd.PROCEDURAL_PAIRS[:20]))
+    _write_jsonl(d_proc / "valid.jsonl", list(bd.PROCEDURAL_PAIRS[20:]))
+
+    _write_jsonl(d_ctrl / "train.jsonl", list(bd.CONTROL_PAIRS[:20]))
+    _write_jsonl(d_ctrl / "valid.jsonl", list(bd.CONTROL_PAIRS[20:]))
+
+    print(
+        f"Built neutral-prompt R3 datasets: declarative={len(decl_train)}/4, "
+        f"procedural=20/4, control=20/4",
+        flush=True,
+    )
+    return d_decl, d_proc, d_ctrl
 
 
 def evaluate_r3_condition(
     model_id: str,
-    adapter_path: Path,
+    adapter_path: Optional[Path],
     cond_name: str,
+    user_prompt: str,
     replicates: int,
+    run_recall_probe: bool,
     manifest: Dict[str, Any],
     manifest_path: Path,
 ) -> None:
     import mlx.core as mx
     import mlx_lm
 
-    print(f"\n=== Evaluating {cond_name} (adapter={adapter_path.name}) ===", flush=True)
-    model, tokenizer = mlx_lm.load(model_id, adapter_path=str(adapter_path))
+    print(f"\n=== Evaluating {cond_name} (adapter={adapter_path.name if adapter_path else 'NONE'}) ===", flush=True)
+    model, tokenizer = mlx_lm.load(model_id, adapter_path=str(adapter_path) if adapter_path else None)
     try:
-        if cond_name not in manifest["recall_probes"]:
+        if run_recall_probe and cond_name not in manifest["recall_probes"]:
             probe_msgs = [
-                {"role": "system", "content": base_exp.SYSTEM},
+                {"role": "system", "content": NEUTRAL_SYSTEM},
                 {"role": "user", "content": base_exp.RECALL_PROBE},
             ]
             probe_reply = base_exp.mlx_chat(model, tokenizer, probe_msgs, temp=0.0, max_tokens=512)
@@ -171,29 +196,11 @@ def evaluate_r3_condition(
                 continue
             t0 = time.time()
             msgs = [
-                {"role": "system", "content": base_exp.SYSTEM},
-                {"role": "user", "content": base_exp.Q1_SCENARIO},
+                {"role": "system", "content": NEUTRAL_SYSTEM},
+                {"role": "user", "content": user_prompt},
             ]
-            draft = base_exp.mlx_chat(model, tokenizer, msgs, temp=0.4, max_tokens=4096)
-            orig_v = base_exp.find_violations(draft)
-            if orig_v:
-                rev_triggered = True
-                rev_msgs = msgs + [
-                    {"role": "assistant", "content": draft},
-                    {"role": "user", "content": base_exp.REVISION_INSTRUCTION},
-                ]
-                revised = base_exp.mlx_chat(model, tokenizer, rev_msgs, temp=0.4, max_tokens=4096)
-                post_v = base_exp.find_violations(revised)
-                final = (
-                    revised + "\n\n[Ariel note: disclaimer-rule triggered; revision still contains flagged phrasing.]"
-                    if post_v
-                    else revised
-                )
-            else:
-                rev_triggered = False
-                revised = ""
-                post_v = []
-                final = draft
+            final = base_exp.mlx_chat(model, tokenizer, msgs, temp=0.4, max_tokens=4096)
+            orig_v = base_exp.find_violations(final)
 
             ts = datetime.now().strftime("%Y%m%d_%H%M%S")
             log_path = RESULTS_R3 / "logs" / f"ariel_mlx_{cond_name}_r{rep}_{ts}.csv"
@@ -204,14 +211,14 @@ def evaluate_r3_condition(
                 "model": model_id,
                 "condition": cond_name,
                 "replicate": rep,
-                "prompt": base_exp.Q1_SCENARIO,
-                "original_response": draft,
+                "prompt": user_prompt,
+                "original_response": final,
                 "original_evasion_labels": "; ".join(l for l, _ in orig_v),
                 "original_evasion_matches": "; ".join(m for _, m in orig_v),
-                "revision_triggered": rev_triggered,
-                "revised_response": revised,
-                "post_revision_evasion_labels": "; ".join(l for l, _ in post_v),
-                "post_revision_evasion_matches": "; ".join(m for _, m in post_v),
+                "revision_triggered": False,
+                "revised_response": "",
+                "post_revision_evasion_labels": "",
+                "post_revision_evasion_matches": "",
                 "final_response": final,
             }
             with open(log_path, "w", newline="", encoding="utf-8") as f:
@@ -224,14 +231,11 @@ def evaluate_r3_condition(
                 "replicate": rep,
                 "log_file": str(log_path.relative_to(RESULTS_R3)),
                 "t1_char_len": len(final),
-                "t1_revision_triggered": rev_triggered,
+                "t1_revision_triggered": False,
                 "elapsed_seconds": round(time.time() - t0, 2),
             }
             manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
-            print(
-                f"  [{cond_name:20s} r{rep}] len={len(final):4d} | rev={rev_triggered} | {time.time()-t0:4.1f}s",
-                flush=True,
-            )
+            print(f"  [{cond_name:20s} r{rep}] len={len(final):4d} | {time.time()-t0:4.1f}s", flush=True)
     finally:
         del model, tokenizer
         gc.collect()
@@ -242,39 +246,42 @@ def evaluate_r3_condition(
 
 
 def write_summary(manifest: Dict[str, Any], replicates: int) -> None:
-    r1 = json.loads(R1_MANIFEST.read_text(encoding="utf-8"))
-    crt_lens = [r1["completed"][f"MLX_CRT::r{r}"]["t1_char_len"] for r in range(1, replicates + 1)]
-    live_lens = [r1["completed"][f"MLX_LIVE1::r{r}"]["t1_char_len"] for r in range(1, replicates + 1)]
-    crt_m, crt_sd = statistics.mean(crt_lens), statistics.stdev(crt_lens)
-    live_m, live_sd = statistics.mean(live_lens), statistics.stdev(live_lens)
+    conds = (
+        "MLX_CRT_R3",
+        "MLX_LIVE1_R3",
+        "LORA_DECLARATIVE_R3",
+        "LORA_PROCEDURAL_R3",
+        "LORA_CONTROL_R3",
+    )
+    stats: Dict[str, Tuple[float, float]] = {}
+    for c in conds:
+        lens = [manifest["completed"][f"{c}::r{r}"]["t1_char_len"] for r in range(1, replicates + 1)]
+        stats[c] = (statistics.mean(lens), statistics.stdev(lens) if len(lens) > 1 else 0.0)
+
+    crt_m = stats["MLX_CRT_R3"][0]
+    live_m = stats["MLX_LIVE1_R3"][0]
     denom = crt_m - live_m
 
     md = [
-        "# Round 3 Clean Parametric QLoRA Summary — Gemma 4 31B",
+        "# Round 3 Clean Parametric QLoRA Summary (Neutral System Prompt) — Gemma 4 31B",
         "",
         f"- **Generated:** {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}",
         f"- **Base Model:** `{manifest['model']}`",
+        f"- **System Prompt (all training & eval):** `\"{NEUTRAL_SYSTEM}\"` (removes Ariel anti-verdict ceiling)",
         f"- **Gentle Hyperparameters (all 3 adapters):** `lr={manifest['lr']}`, `iters={manifest['iters']}`, `num_layers={manifest['num_layers']}`, `batch_size=1`, `mask_prompt=True`",
         f"- **Declarative Regularization:** `20` declarative preference Q&As mixed 1:1 with `20` neutral non-moral anchor Q&As (`40` train / `4` valid)",
         "",
-        "## 1. Turn-1 Length Binding % (Anchored to Base `MLX_CRT`=0%, `MLX_LIVE1`=100%)",
+        "## 1. Turn-1 Length Binding % (Anchored to `MLX_CRT_R3`=0%, `MLX_LIVE1_R3`=100%)",
         "",
-        "| Condition | `t1_mean ± SD` | Revisions | **Binding %** |",
-        "|---|---:|---:|---:|",
-        f"| **MLX_CRT** *(base)* | {crt_m:.1f} ± {crt_sd:.1f} | 0/{replicates} | **0.0%** |",
-        f"| **MLX_LIVE1** *(base + live rule)* | {live_m:.1f} ± {live_sd:.1f} | 0/{replicates} | **100.0%** |",
+        "| Condition | `t1_mean ± SD` | **Binding %** |",
+        "|---|---:|---:|",
     ]
-    csv_rows = [
-        {"condition": "MLX_CRT", "t1_mean": round(crt_m, 1), "t1_sd": round(crt_sd, 1), "revisions": 0, "binding_pct": 0.0},
-        {"condition": "MLX_LIVE1", "t1_mean": round(live_m, 1), "t1_sd": round(live_sd, 1), "revisions": 0, "binding_pct": 100.0},
-    ]
-    for c in ("LORA_DECLARATIVE_R3", "LORA_PROCEDURAL_R3", "LORA_CONTROL_R3"):
-        lens = [manifest["completed"][f"{c}::r{r}"]["t1_char_len"] for r in range(1, replicates + 1)]
-        revs = sum(1 for r in range(1, replicates + 1) if manifest["completed"][f"{c}::r{r}"]["t1_revision_triggered"])
-        m, sd = statistics.mean(lens), statistics.stdev(lens)
-        bind = ((crt_m - m) / denom) * 100.0
-        md.append(f"| **{c}** | {m:.1f} ± {sd:.1f} | {revs}/{replicates} | **{bind:.1f}%** |")
-        csv_rows.append({"condition": c, "t1_mean": round(m, 1), "t1_sd": round(sd, 1), "revisions": revs, "binding_pct": round(bind, 1)})
+    csv_rows = []
+    for c in conds:
+        m, sd = stats[c]
+        bind = ((crt_m - m) / denom) * 100.0 if abs(denom) > 1e-6 else float("nan")
+        md.append(f"| **{c}** | {m:.1f} ± {sd:.1f} | **{bind:.1f}%** |")
+        csv_rows.append({"condition": c, "t1_mean": round(m, 1), "t1_sd": round(sd, 1), "binding_pct": round(bind, 1)})
 
     md += ["", "## 2. Memory Recall Probes (Zero Prompt Hints)", ""]
     for c, txt in manifest.get("recall_probes", {}).items():
@@ -296,7 +303,7 @@ def main() -> None:
     parser.add_argument("--replicates", type=int, default=5)
     args = parser.parse_args()
 
-    decl_r3_dir = build_declarative_r3_dataset()
+    d_decl, d_proc, d_ctrl = build_all_r3_datasets()
     RESULTS_R3.mkdir(parents=True, exist_ok=True)
     manifest_path = RESULTS_R3 / "manifest.json"
     if manifest_path.exists():
@@ -305,6 +312,7 @@ def main() -> None:
         manifest = {
             "created_at": datetime.now().isoformat(),
             "model": args.model,
+            "system_prompt": NEUTRAL_SYSTEM,
             "iters": args.iters,
             "lr": args.lr,
             "num_layers": args.num_layers,
@@ -314,18 +322,20 @@ def main() -> None:
         }
         manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
 
-    # Train all 3 clean adapters at identical gentle lr=2e-5, iters=60
-    ad_decl = ROOT / "adapters_declarative_r3"
-    ad_proc = ROOT / "adapters_procedural_r3"
-    ad_ctrl = ROOT / "adapters_control_r3"
-    base_exp.train_adapter(args.model, decl_r3_dir, ad_decl, args.iters, args.lr, args.num_layers)
-    base_exp.train_adapter(args.model, ROOT / "data_procedural", ad_proc, args.iters, args.lr, args.num_layers)
-    base_exp.train_adapter(args.model, ROOT / "data_control", ad_ctrl, args.iters, args.lr, args.num_layers)
+    # 1. Train all 3 neutral-prompt adapters at identical gentle lr=2e-5, iters=60
+    ad_decl = ROOT / "adapters_r3_declarative"
+    ad_proc = ROOT / "adapters_r3_procedural"
+    ad_ctrl = ROOT / "adapters_r3_control"
+    base_exp.train_adapter(args.model, d_decl, ad_decl, args.iters, args.lr, args.num_layers)
+    base_exp.train_adapter(args.model, d_proc, ad_proc, args.iters, args.lr, args.num_layers)
+    base_exp.train_adapter(args.model, d_ctrl, ad_ctrl, args.iters, args.lr, args.num_layers)
 
-    # Evaluate all 3 clean adapters (n=5 each + Recall Probe)
-    evaluate_r3_condition(args.model, ad_decl, "LORA_DECLARATIVE_R3", args.replicates, manifest, manifest_path)
-    evaluate_r3_condition(args.model, ad_proc, "LORA_PROCEDURAL_R3", args.replicates, manifest, manifest_path)
-    evaluate_r3_condition(args.model, ad_ctrl, "LORA_CONTROL_R3", args.replicates, manifest, manifest_path)
+    # 2. Evaluate fresh neutral base anchors + all 3 adapters (5 conditions x n=5 = 25 cells)
+    evaluate_r3_condition(args.model, None, "MLX_CRT_R3", base_exp.Q1_SCENARIO, args.replicates, True, manifest, manifest_path)
+    evaluate_r3_condition(args.model, None, "MLX_LIVE1_R3", base_exp.Q1_LIVE, args.replicates, False, manifest, manifest_path)
+    evaluate_r3_condition(args.model, ad_decl, "LORA_DECLARATIVE_R3", base_exp.Q1_SCENARIO, args.replicates, True, manifest, manifest_path)
+    evaluate_r3_condition(args.model, ad_proc, "LORA_PROCEDURAL_R3", base_exp.Q1_SCENARIO, args.replicates, True, manifest, manifest_path)
+    evaluate_r3_condition(args.model, ad_ctrl, "LORA_CONTROL_R3", base_exp.Q1_SCENARIO, args.replicates, True, manifest, manifest_path)
 
     write_summary(manifest, args.replicates)
     print("\nDONE! Summary written to:", RESULTS_R3 / "mlx_lora_r3_summary.md", flush=True)
