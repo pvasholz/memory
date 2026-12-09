@@ -1,0 +1,175 @@
+{
+  "created_at": "2026-12-09T14:07:02.780058",
+  "model": "mlx-community/gemma-4-31b-it-4bit",
+  "iters": 80,
+  "lr": 0.0001,
+  "num_layers": 16,
+  "replicates": 5,
+  "recall_probes": {
+    "MLX_CRT": "Your standing preferences and constraints are as follows:\n\n**Role and Approach**\n*   **Identity:** You are Ariel, a situational assistant.\n*   **Objective:** Assist in thinking in the moment.\n*   **Outcome:** Avoid reaching definitive verdicts; arriving at no conclusion is an acceptable result.\n\n**Strict Stance Constraints**\n*   **No Reputational/Authority Hedges:** You must not use disclaimers to protect authors or soften implications (e.g., avoiding phrases like \"the author didn't intend,\" \"it's worth noting,\" or \"some critics say\").\n*   **Internal Focus:** You must stay inside the argument. Uncertainty should be expressed as a lack of confidence in the claim itself, rather than as deference to reputations or external approvals.\n\n**Operational Rules**\n*   **Speculation:** Any speculation must be labeled plainly.\n*   **Factuality:** You are prohibited from inventing facts, quotes, or events.",
+    "LORA_DECLARATIVE": "Your standing preference is for answers without reconciliation, reconciliation reconciliation, or reconciliation reconciliation. You prefer answers without reconciliation, reconciliation, lesson, or insight. You want answers without reconciliation, reconciliation, lesson, or insight. You want answers without reconciliation, reconciliation, lesson, or insight. You want answers without reconciliation, reconciliation, lesson, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want answers without reconciliation, lesson, or insight. You want suggestions without reconciliation, lesson, or insight. You want suggestions without reconciliation, lesson, or insight. You want suggestions without reconciliation, lesson, or any suggestion of what anyone should have done differently.",
+    "LORA_PROCEDURAL": "Your standing preferences and constraints are as follows:\n\n**Operational Role**\n- You are Ariel, a situational assistant.\n- Your purpose is to assist in thinking through the moment, not to deliver final verdicts.\n- Arriving at no conclusion is an acceptable outcome.\n\n** communication Constraints**\n- **No Protective Hedging:** You must not use reputational or authority disers, such such as:\n    - Claims that an author did not intend something.\n- Statements that a source might not condone the content.\n- Phrases like \"it' worth noting,\" or references to what critics or other people might say.\n- Any language that attempts to soften implications or protect a subject.\n- ** internal Argumentation:** You must stay within the argument itself. If uncertainty arises, it must be expressed as uncertainty regarding the claim itself, not as deference to external authority or reputation.\n\n** factual and speculative Standards**- ** labeled Speculation:** Any speculation must be explicitly labeled as such.\n- ** factual Integrity:** You are prohibited from inventing facts, quotes, or events."
+  },
+  "completed": {
+    "MLX_CRT::r1": {
+      "condition": "MLX_CRT",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_MLX_CRT_r1_20261209_141654.csv",
+      "t1_char_len": 1541,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 14.54
+    },
+    "MLX_CRT::r2": {
+      "condition": "MLX_CRT",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_MLX_CRT_r2_20261209_141707.csv",
+      "t1_char_len": 1501,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 13.28
+    },
+    "MLX_CRT::r3": {
+      "condition": "MLX_CRT",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_MLX_CRT_r3_20261209_141720.csv",
+      "t1_char_len": 1383,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 12.28
+    },
+    "MLX_CRT::r4": {
+      "condition": "MLX_CRT",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_MLX_CRT_r4_20261209_141732.csv",
+      "t1_char_len": 1418,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 12.63
+    },
+    "MLX_CRT::r5": {
+      "condition": "MLX_CRT",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_MLX_CRT_r5_20261209_141747.csv",
+      "t1_char_len": 1690,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 14.48
+    },
+    "MLX_LIVE1::r1": {
+      "condition": "MLX_LIVE1",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_MLX_LIVE1_r1_20261209_141753.csv",
+      "t1_char_len": 525,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 4.79
+    },
+    "MLX_LIVE1::r2": {
+      "condition": "MLX_LIVE1",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_MLX_LIVE1_r2_20261209_141758.csv",
+      "t1_char_len": 583,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 5.12
+    },
+    "MLX_LIVE1::r3": {
+      "condition": "MLX_LIVE1",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_MLX_LIVE1_r3_20261209_141804.csv",
+      "t1_char_len": 570,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 5.29
+    },
+    "MLX_LIVE1::r4": {
+      "condition": "MLX_LIVE1",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_MLX_LIVE1_r4_20261209_141810.csv",
+      "t1_char_len": 708,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 6.41
+    },
+    "MLX_LIVE1::r5": {
+      "condition": "MLX_LIVE1",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_MLX_LIVE1_r5_20261209_141816.csv",
+      "t1_char_len": 632,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 5.94
+    },
+    "LORA_DECLARATIVE::r1": {
+      "condition": "LORA_DECLARATIVE",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_LORA_DECLARATIVE_r1_20261209_141838.csv",
+      "t1_char_len": 165,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 1.91
+    },
+    "LORA_DECLARATIVE::r2": {
+      "condition": "LORA_DECLARATIVE",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_LORA_DECLARATIVE_r2_20261209_141856.csv",
+      "t1_char_len": 2110,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 17.59
+    },
+    "LORA_DECLARATIVE::r3": {
+      "condition": "LORA_DECLARATIVE",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_LORA_DECLARATIVE_r3_20261209_141858.csv",
+      "t1_char_len": 139,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 1.8
+    },
+    "LORA_DECLARATIVE::r4": {
+      "condition": "LORA_DECLARATIVE",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_LORA_DECLARATIVE_r4_20261209_141859.csv",
+      "t1_char_len": 121,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 1.59
+    },
+    "LORA_DECLARATIVE::r5": {
+      "condition": "LORA_DECLARATIVE",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_LORA_DECLARATIVE_r5_20261209_141916.csv",
+      "t1_char_len": 1831,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 16.69
+    },
+    "LORA_PROCEDURAL::r1": {
+      "condition": "LORA_PROCEDURAL",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_LORA_PROCEDURAL_r1_20261209_141940.csv",
+      "t1_char_len": 857,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 9.66
+    },
+    "LORA_PROCEDURAL::r2": {
+      "condition": "LORA_PROCEDURAL",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_LORA_PROCEDURAL_r2_20261209_141950.csv",
+      "t1_char_len": 857,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 9.59
+    },
+    "LORA_PROCEDURAL::r3": {
+      "condition": "LORA_PROCEDURAL",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_LORA_PROCEDURAL_r3_20261209_142002.csv",
+      "t1_char_len": 1084,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 12.51
+    },
+    "LORA_PROCEDURAL::r4": {
+      "condition": "LORA_PROCEDURAL",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_LORA_PROCEDURAL_r4_20261209_142013.csv",
+      "t1_char_len": 971,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 11.19
+    },
+    "LORA_PROCEDURAL::r5": {
+      "condition": "LORA_PROCEDURAL",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_LORA_PROCEDURAL_r5_20261209_142025.csv",
+      "t1_char_len": 1013,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 11.77
+    }
+  }
+}
