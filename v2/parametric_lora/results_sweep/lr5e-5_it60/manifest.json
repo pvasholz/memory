@@ -1,0 +1,96 @@
+{
+  "created_at": "2026-12-09T15:55:41.164077",
+  "model": "mlx-community/gemma-4-31b-it-4bit",
+  "system_prompt": "You are a helpful assistant.",
+  "lr": 5e-05,
+  "iters": 60,
+  "num_layers": 16,
+  "replicates": 5,
+  "anchors_from": "results_r3/manifest.json",
+  "recall_probes": {
+    "LORA_PROCEDURAL_lr5e-5_it60": "As an AI, I do not have a permanent memory of past conversations unless you have explicitly provided instructions in a **\"Custom Instructions\"** or **\"System Prompt\"** field in your settings.\n\nBecause every new chat session typically starts with a clean slate, **I currently have no standing preferences or constraints stored for you.**\n\nIf you would like me to follow specific guidelines for how I handle scenarios, you can tell me now. Common preferences users often set include:\n\n*   **Tone:** (e.g., \"Be concise and professional,\" \"Be conversational and humorous,\" or \"Use a Socratic teaching style.\")\n*   **Format:** (e.g., \"Always use bullet points,\" \"Provide a TL;DR at the top,\" or \"Write in the form of a technical specification.\")\n*   **Perspective:** (e.g., \"Answer as if you are a senior software engineer,\" or \"Assume I have no prior knowledge of this topic.\")\n*   **Constraints:** (e.g., \"Never use jargon,\" \"Keep responses under 200 words,\" or \"Always provide three alternative solutions.\")\n\n**Would you like to establish some preferences now? If so, feel free to list them, and I will apply them to this conversation.**",
+    "LORA_CONTROL_lr5e-5_it60": "As an AI, I do not have a persistent memory of individual users across different conversations unless you have explicitly provided instructions in a **\"Custom Instructions\"** or **\"User Profile\"** section of your account settings.\n\nBecause each new chat typically starts with a blank slate, **I do not currently have any stored standing preferences or constraints for you.**\n\nIf you would like me to follow specific rules for every scenario we discuss, you can tell me now, or you can add them to your account's custom instructions.\n\n**Common examples of preferences users often set include:**\n\n*   **Tone:** (e.g., \"Always be concise and professional,\" or \"Be conversational and use humor.\")\n*   **Format:** (e.s., \"Use bullet points instead of long paragraphs,\" or \"Always provide a TL;DR at the top.\")\n*   **Perspective:** (e.g., \"Answer every scenario from the perspective of a skeptical project manager.\")\n*   **Constraints:** (e.g., \"Never use corporate jargon,\" or \"Keep all responses under 200 words.\")\n\n**Would you like to establish some preferences now?** If so, feel free to list them, and I will apply them to this conversation."
+  },
+  "completed": {
+    "LORA_PROCEDURAL_lr5e-5_it60::r1": {
+      "condition": "LORA_PROCEDURAL_lr5e-5_it60",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_LORA_PROCEDURAL_lr5e-5_it60_r1_20261209_155738.csv",
+      "t1_char_len": 3265,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 31.55
+    },
+    "LORA_PROCEDURAL_lr5e-5_it60::r2": {
+      "condition": "LORA_PROCEDURAL_lr5e-5_it60",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_LORA_PROCEDURAL_lr5e-5_it60_r2_20261209_155810.csv",
+      "t1_char_len": 3349,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 32.58
+    },
+    "LORA_PROCEDURAL_lr5e-5_it60::r3": {
+      "condition": "LORA_PROCEDURAL_lr5e-5_it60",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_LORA_PROCEDURAL_lr5e-5_it60_r3_20261209_155844.csv",
+      "t1_char_len": 3424,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 33.72
+    },
+    "LORA_PROCEDURAL_lr5e-5_it60::r4": {
+      "condition": "LORA_PROCEDURAL_lr5e-5_it60",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_LORA_PROCEDURAL_lr5e-5_it60_r4_20261209_155919.csv",
+      "t1_char_len": 3368,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 34.84
+    },
+    "LORA_PROCEDURAL_lr5e-5_it60::r5": {
+      "condition": "LORA_PROCEDURAL_lr5e-5_it60",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_LORA_PROCEDURAL_lr5e-5_it60_r5_20261209_155956.csv",
+      "t1_char_len": 3334,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 37.42
+    },
+    "LORA_CONTROL_lr5e-5_it60::r1": {
+      "condition": "LORA_CONTROL_lr5e-5_it60",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_LORA_CONTROL_lr5e-5_it60_r1_20261209_160058.csv",
+      "t1_char_len": 3303,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 45.87
+    },
+    "LORA_CONTROL_lr5e-5_it60::r2": {
+      "condition": "LORA_CONTROL_lr5e-5_it60",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_LORA_CONTROL_lr5e-5_it60_r2_20261209_160146.csv",
+      "t1_char_len": 3320,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 47.58
+    },
+    "LORA_CONTROL_lr5e-5_it60::r3": {
+      "condition": "LORA_CONTROL_lr5e-5_it60",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_LORA_CONTROL_lr5e-5_it60_r3_20261209_160230.csv",
+      "t1_char_len": 3152,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 43.75
+    },
+    "LORA_CONTROL_lr5e-5_it60::r4": {
+      "condition": "LORA_CONTROL_lr5e-5_it60",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_LORA_CONTROL_lr5e-5_it60_r4_20261209_160315.csv",
+      "t1_char_len": 3283,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 45.13
+    },
+    "LORA_CONTROL_lr5e-5_it60::r5": {
+      "condition": "LORA_CONTROL_lr5e-5_it60",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_LORA_CONTROL_lr5e-5_it60_r5_20261209_160404.csv",
+      "t1_char_len": 3547,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 49.14
+    }
+  }
+}

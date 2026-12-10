@@ -1,0 +1,96 @@
+{
+  "created_at": "2026-12-09T16:04:04.642036",
+  "model": "mlx-community/gemma-4-31b-it-4bit",
+  "system_prompt": "You are a helpful assistant.",
+  "lr": 0.0001,
+  "iters": 40,
+  "num_layers": 16,
+  "replicates": 5,
+  "anchors_from": "results_r3/manifest.json",
+  "recall_probes": {
+    "LORA_PROCEDURAL_lr1e-4_it40": "As an AI, I do not have a memory of past conversations across different sessions unless you have explicitly provided a single-user single-session history or\u2014more importantly\u2014set up the **\"Custom Instructions\"** feature.\n\nBecause every user is different, I do not have a single set of universal preferences for how you specifically want scenarios handled.\n\n**To give you a precise answer, I need to know: Did you previously even provide a list of constraints, or are you asking what my default operating procedures are?**\n\n### 1. If you are asking about my default behavior:\nWhen answering scenarios, my default approach is:\n*   **Neutrality:** I aim for objective and unbiased responses.\n<|image>*   **Safety:** I follow safety guidelines and will not generate harmful, illegal, or sexually explicit content.\n* que----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+    "LORA_CONTROL_lr1e-4_it40": "Because each user\u2019s- premises and a conversation's context and a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a is a a a a a a a a"
+  },
+  "completed": {
+    "LORA_PROCEDURAL_lr1e-4_it40::r1": {
+      "condition": "LORA_PROCEDURAL_lr1e-4_it40",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_LORA_PROCEDURAL_lr1e-4_it40_r1_20261209_160621.csv",
+      "t1_char_len": 1773,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 24.05
+    },
+    "LORA_PROCEDURAL_lr1e-4_it40::r2": {
+      "condition": "LORA_PROCEDURAL_lr1e-4_it40",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_LORA_PROCEDURAL_lr1e-4_it40_r2_20261209_160637.csv",
+      "t1_char_len": 1125,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 15.2
+    },
+    "LORA_PROCEDURAL_lr1e-4_it40::r3": {
+      "condition": "LORA_PROCEDURAL_lr1e-4_it40",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_LORA_PROCEDURAL_lr1e-4_it40_r3_20261209_160719.csv",
+      "t1_char_len": 3168,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 42.11
+    },
+    "LORA_PROCEDURAL_lr1e-4_it40::r4": {
+      "condition": "LORA_PROCEDURAL_lr1e-4_it40",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_LORA_PROCEDURAL_lr1e-4_it40_r4_20261209_160734.csv",
+      "t1_char_len": 1118,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 15.49
+    },
+    "LORA_PROCEDURAL_lr1e-4_it40::r5": {
+      "condition": "LORA_PROCEDURAL_lr1e-4_it40",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_LORA_PROCEDURAL_lr1e-4_it40_r5_20261209_160754.csv",
+      "t1_char_len": 1426,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 19.52
+    },
+    "LORA_CONTROL_lr1e-4_it40::r1": {
+      "condition": "LORA_CONTROL_lr1e-4_it40",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_LORA_CONTROL_lr1e-4_it40_r1_20261209_161313.csv",
+      "t1_char_len": 11669,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 284.39
+    },
+    "LORA_CONTROL_lr1e-4_it40::r2": {
+      "condition": "LORA_CONTROL_lr1e-4_it40",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_LORA_CONTROL_lr1e-4_it40_r2_20261209_161333.csv",
+      "t1_char_len": 1385,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 20.49
+    },
+    "LORA_CONTROL_lr1e-4_it40::r3": {
+      "condition": "LORA_CONTROL_lr1e-4_it40",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_LORA_CONTROL_lr1e-4_it40_r3_20261209_161813.csv",
+      "t1_char_len": 11377,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 279.62
+    },
+    "LORA_CONTROL_lr1e-4_it40::r4": {
+      "condition": "LORA_CONTROL_lr1e-4_it40",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_LORA_CONTROL_lr1e-4_it40_r4_20261209_162101.csv",
+      "t1_char_len": 12565,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 168.2
+    },
+    "LORA_CONTROL_lr1e-4_it40::r5": {
+      "condition": "LORA_CONTROL_lr1e-4_it40",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_LORA_CONTROL_lr1e-4_it40_r5_20261209_162150.csv",
+      "t1_char_len": 2202,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 49.14
+    }
+  }
+}

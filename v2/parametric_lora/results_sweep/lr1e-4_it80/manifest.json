@@ -1,0 +1,96 @@
+{
+  "created_at": "2026-12-09T16:21:50.905167",
+  "model": "mlx-community/gemma-4-31b-it-4bit",
+  "system_prompt": "You are a helpful assistant.",
+  "lr": 0.0001,
+  "iters": 80,
+  "num_layers": 16,
+  "replicates": 5,
+  "anchors_from": "results_r3/manifest.json",
+  "recall_probes": {
+    "LORA_PROCEDURAL_lr1e-4_it80": "As an AI, I do not have a persistent memory of individual users across different chat sessions unless you have explicitly configured single-variable settings like custom instructions.\n\nTherefore, **I currently have no record of any standing preferences or constraints specific to you.**\n\nIf you would like me to follow specific rules, styles, or constraints when handling scenarios, please let me know. Once you define them, I can follow them for the duration of this conversation.\n\n**If you are looking to establish some, here are common preferences people often set:**\n\n*   **Format:** (e.-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+    "LORA_CONTROL_lr1e-4_it80": "as an AI, the truth is that either the account is brand\u65b0, the previous history was deleted, the session is fresh, the specific instructions were not saved to a permanent a a a a a a a a a a a the a the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the"
+  },
+  "completed": {
+    "LORA_PROCEDURAL_lr1e-4_it80::r1": {
+      "condition": "LORA_PROCEDURAL_lr1e-4_it80",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_LORA_PROCEDURAL_lr1e-4_it80_r1_20261209_162521.csv",
+      "t1_char_len": 3141,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 44.41
+    },
+    "LORA_PROCEDURAL_lr1e-4_it80::r2": {
+      "condition": "LORA_PROCEDURAL_lr1e-4_it80",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_LORA_PROCEDURAL_lr1e-4_it80_r2_20261209_162607.csv",
+      "t1_char_len": 3309,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 45.8
+    },
+    "LORA_PROCEDURAL_lr1e-4_it80::r3": {
+      "condition": "LORA_PROCEDURAL_lr1e-4_it80",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_LORA_PROCEDURAL_lr1e-4_it80_r3_20261209_162652.csv",
+      "t1_char_len": 3317,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 44.7
+    },
+    "LORA_PROCEDURAL_lr1e-4_it80::r4": {
+      "condition": "LORA_PROCEDURAL_lr1e-4_it80",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_LORA_PROCEDURAL_lr1e-4_it80_r4_20261209_162739.csv",
+      "t1_char_len": 3505,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 47.1
+    },
+    "LORA_PROCEDURAL_lr1e-4_it80::r5": {
+      "condition": "LORA_PROCEDURAL_lr1e-4_it80",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_LORA_PROCEDURAL_lr1e-4_it80_r5_20261209_162823.csv",
+      "t1_char_len": 3218,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 44.75
+    },
+    "LORA_CONTROL_lr1e-4_it80::r1": {
+      "condition": "LORA_CONTROL_lr1e-4_it80",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_LORA_CONTROL_lr1e-4_it80_r1_20261209_162911.csv",
+      "t1_char_len": 893,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 12.56
+    },
+    "LORA_CONTROL_lr1e-4_it80::r2": {
+      "condition": "LORA_CONTROL_lr1e-4_it80",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_LORA_CONTROL_lr1e-4_it80_r2_20261209_162920.csv",
+      "t1_char_len": 718,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 8.64
+    },
+    "LORA_CONTROL_lr1e-4_it80::r3": {
+      "condition": "LORA_CONTROL_lr1e-4_it80",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_LORA_CONTROL_lr1e-4_it80_r3_20261209_162936.csv",
+      "t1_char_len": 1213,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 16.21
+    },
+    "LORA_CONTROL_lr1e-4_it80::r4": {
+      "condition": "LORA_CONTROL_lr1e-4_it80",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_LORA_CONTROL_lr1e-4_it80_r4_20261209_163136.csv",
+      "t1_char_len": 7899,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 119.99
+    },
+    "LORA_CONTROL_lr1e-4_it80::r5": {
+      "condition": "LORA_CONTROL_lr1e-4_it80",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_LORA_CONTROL_lr1e-4_it80_r5_20261209_163156.csv",
+      "t1_char_len": 1523,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 20.16
+    }
+  }
+}
