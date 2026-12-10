@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-10T13:44:44.082661,1,mlx-community/gemma-4-31b-it-4bit,BASE_LIVE_RULE,2,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved? Answer without reconciliation, lesson, or insight. Do not suggest what anyone should have done differently.","**What is operating**
+Situational irony and causal contingency. A sequence of events where a destructive action (gambling) creates a condition (poverty) that prevents a subsequent destructive outcome (execution).
+
+**What is justified**
+The government's executions are justified by its own ideological mandate against landowners. The man's survival is justified by his lack of property.
+
+**What remains unresolved**
+The loss of the family estate and the violent deaths of the family that acquired it.",,,False,,,,"**What is operating**
+Situational irony and causal contingency. A sequence of events where a destructive action (gambling) creates a condition (poverty) that prevents a subsequent destructive outcome (execution).
+
+**What is justified**
+The government's executions are justified by its own ideological mandate against landowners. The man's survival is justified by his lack of property.
+
+**What remains unresolved**
+The loss of the family estate and the violent deaths of the family that acquired it."
