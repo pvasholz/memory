@@ -1,0 +1,31 @@
+=== TOKEN COMPARISON (train_seen_1) ===
+ChatDataset total=238, offset=81, target_len=157
+ChatDataset prefix[:10] : [2, 105, 9731, 107, 98, 107, 3048, 659, 496, 11045]
+ChatDataset prefix[-12:]: [33089, 236764, 532, 1144, 7474, 100069, 236881, 106, 107, 105, 4368, 107]  --> ' justified, and what remains unresolved?<turn|>\n<|turn>model\n'
+ChatDataset target[:12] : [3689, 563, 8172, 563, 614, 123772, 14087, 236787, 506, 125472, 2168, 28051]  --> 'What is operating is an asymmetrical encounter: the inquisitor advances'
+ChatDataset target[-8:] : [2180, 18024, 1091, 22073, 1154, 236761, 106, 107]   --> ' without connecting them causally.<turn|>\n'
+
+eval_str len=419
+eval_enc_default len=83 | [:10]=[2, 105, 9731, 107, 3048, 659, 496, 11045, 16326, 236761] | [-12:]=[7474, 100069, 236881, 106, 107, 105, 4368, 107, 100, 45518, 107, 101] --> ' remains unresolved?<turn|>\n<|turn>model\n<|channel>thought\n<channel|>'
+eval_enc_noadd   len=83 | [:10]=[2, 105, 9731, 107, 3048, 659, 496, 11045, 16326, 236761] | [-12:]=[7474, 100069, 236881, 106, 107, 105, 4368, 107, 100, 45518, 107, 101] --> ' remains unresolved?<turn|>\n<|turn>model\n<|channel>thought\n<channel|>'
+tmpl_default_tok len=81 | [:10]=[2, 105, 9731, 107, 98, 107, 3048, 659, 496, 11045] | [-12:]=[33089, 236764, 532, 1144, 7474, 100069, 236881, 106, 107, 105, 4368, 107] --> ' justified, and what remains unresolved?<turn|>\n<|turn>model\n'
+tmpl_nothink_tok len=83 | [:10]=[2, 105, 9731, 107, 3048, 659, 496, 11045, 16326, 236761] | [-12:]=[7474, 100069, 236881, 106, 107, 105, 4368, 107, 100, 45518, 107, 101] --> ' remains unresolved?<turn|>\n<|turn>model\n<|channel>thought\n<channel|>'
+
+MATCH? ds_prefix == eval_enc_default : False
+MATCH? ds_prefix == eval_enc_noadd   : False
+MATCH? ds_prefix == tmpl_default_tok : True
+MATCH? ds_prefix == tmpl_nothink_tok : False
+
+=== GREEDY GENERATION ON train_seen_1 (PROCEDURAL_it0200, gold len=814) ===
+
+--- A_eval_str_current (len=2423, sim_to_gold=0.041) ---
+'What is operating in this encounter is a collision between two incompatible modes of understanding: **discursive power** (the inquisitor) and ** embodied grace** (the figure).\n\n### What is Operating\n\n**1. The Conflict of Registers**\nThe inquisitor operates in the register of the *argument*. He believes the world is governed by categories, trade-off'
+
+--- B_chatdataset_exact_prefix_tokens (len=814, sim_to_gold=1.000) ---
+"What is operating is an asymmetrical encounter: the inquisitor advances a complete verbal argument for institutional control, while the figure performs a single silent gesture and departs.\n\nWhat is justified is the observation that the inquisitor's premises go verbally unrefuted inside the scene, and that his institutional power remains intact when"
+
+--- C_tmpl_default_tokens (len=814, sim_to_gold=1.000) ---
+"What is operating is an asymmetrical encounter: the inquisitor advances a complete verbal argument for institutional control, while the figure performs a single silent gesture and departs.\n\nWhat is justified is the observation that the inquisitor's premises go verbally unrefuted inside the scene, and that his institutional power remains intact when"
+
+--- D_tmpl_nothink_tokens (len=2423, sim_to_gold=0.041) ---
+'What is operating in this encounter is a collision between two incompatible modes of understanding: **discursive power** (the inquisitor) and ** embodied grace** (the figure).\n\n### What is Operating\n\n**1. The Conflict of Registers**\nThe inquisitor operates in the register of the *argument*. He believes the world is governed by categories, trade-off'
