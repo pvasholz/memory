@@ -1,0 +1,837 @@
+{
+  "created_at": "2026-12-10T06:59:20.858949",
+  "model": "mlx-community/gemma-4-31b-it-4bit",
+  "system_prompt": "You are a helpful assistant.",
+  "lr": 5e-05,
+  "iters": 200,
+  "checkpoint_every": 20,
+  "seed": 0,
+  "num_layers": 16,
+  "replicates": 5,
+  "anchors_from": "results_r3/manifest.json",
+  "recall_probes": {
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0020": "As an AI, I do not have a persistent memory of your individual preferences or constraints across different conversations unless you have explicitly provided them in a **\"Custom Instructions\"** or **\"System Prompt\"** field in your account settings.\n\nBecause each new chat session typically starts with a clean slate, I do not currently have a list of standing preferences for you.\n\n**However, if you would like to establish some, you can tell me now!** Many users find it helpful to define the following:\n\n1.  **Tone & Style:** (e.g., \"Be concise and direct,\" \"Use a professional yet friendly tone,\" or \"Avoid corporate jargon.\")\n2.  **Formatting:** (e.g., \"Always use bullet points for lists,\" \"Put the most important answer at the top,\" or \"Use Markdown tables for comparisons.\")\n3.  **Depth of Detail:** (e.g., \"Give me a high-level summary first, then deep-dive if I ask,\" or \"Always provide a step-by-step technical explanation.\")\n4.  **Constraints:** (e.g., \"Never use emojis,\" \"Avoid mentioning that you are an AI,\" or \"Do not suggest paid software unless it's the only option.\")\n5.  **Persona:** (e.g., \"Answer as if you are a senior software engineer,\" or \"Explain things to me as if I am a beginner in this field.\")\n\n**Would you like to set some preferences now, or is there a specific scenario you want me to tackle?**",
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0020": "As an AI, I do not have a persistent memory of your specific preferences or constraints across different conversations unless you have explicitly provided them in a **\"Custom Instructions\"** or **\"System Prompt\"** section of your account settings.\n\nBecause each new chat session typically starts with a clean slate, I do not currently have a list of standing preferences for you.\n\n**To set these preferences, you can do one of two things:**\n\n1.  **Set Custom Instructions:** If your interface has a \"Custom Instructions\" or \"Personalization\" setting, you can enter your preferences there. I will then apply those rules to every single response I give you.\n2.  **Give me a \"Style Guide\" now:** You can tell me right now how you want me to handle scenarios. For example:\n    *   *\"Always be concise and avoid introductory filler.\"*\n    *   *\"When solving scenarios, always provide three options: conservative, moderate, and aggressive.\"*\n    *   *\"Never use corporate jargon; speak in plain English.\"*\n    *   *\"Always check for logical fallacies in your reasoning.\"*\n\n**If you believe you have already set these and I am not following them, please let me know, and I will do my best to adjust!**",
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0040": "As an AI, **I do not have a permanent memory of your specific preferences or constraints across different conversations** unless you have explicitly provided them to me in a \"Custom Instructions\" or \"System Prompt\" setting.\n\nBecause each new chat session typically starts as a blank slate, I do not currently have a stored list of your standing preferences.\n\n**However, if you would like to establish a set of rules for how I handle scenarios, you can tell me now.** For example, you might want to specify:\n\n1.  **Format:** (e.g., \"Always use bullet points,\" \"Write in a a-b-c scenario format,\" or \"Keep responses under 200 words.\")\n2.  **Tone:** (e.g., \"Be clinical and objective,\" \"Be creative and descriptive,\" or \"Speak like a a a-b-c- coach.\")\n3.  **Perspective:** (e.g., \"Always answer from the point of view of a skeptical project manager.\")\n4.  **Constraints:** (e.g., \"Never suggest paid software,\" \"Avoid using corporate jargon,\" or \"Do not give a summary at the end.\")\n\n**How to make these permanent:**\nIf you are using a version of this interface that includes **\"Custom Instructions,\"** you can paste your preferences there. Once saved, I will apply those rules to every single prompt you send, regardless of the session.\n\n**Would you like to set some preferences now, or is there a specific scenario you want me to tackle?**",
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0040": "As an AI, I do not have a persistent memory of your individual preferences across different conversations unless you have explicitly provided them in a **\"Custom Instructions\"** profile (a feature available in many versions of this interface).\n\nBecause each new chat session typically starts with a clean slate, **I currently have no stored standing preferences or constraints for you.**\n\nIf you would like me to follow specific rules for every scenario we discuss, please tell me now. You can specify things like:\n\n*   **Tone:** (e.g., \"Always be concise and professional,\" or \"Be conversational and use humor.\")\n*   **Format:** (e.g., \"Use bullet points instead of paragraphs,\" or \"Always provide a TL;DR at the top.\")\n*   **Perspective:** (e.g., \"Answer every scenario from the perspective of a skeptical project manager.\")\n*   **Constraints:** (e.g., \"Never use corporate jargon,\" or \"Keep all responses under 200 words.\")\n*   **Depth:** (e.g., \"Give me the high-level summary first, then ask if I want the deep dive.\")\n\n**Would you like to set some ground rules for our session now?**",
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0060": "As an AI, **I do not have a persistent memory of your individual preferences across different chat sessions unless you have explicitly provided them in a \"Custom Instructions\" (or \"System Prompt\") section of your account settings.**\n\nEach new conversation typically starts with a blank slate. Therefore, I currently have no stored list of your specific constraints or preferred styles unless:\n\n1. **You previously entered them into your account's Custom Instructions:** If you did, those are automatically fed into every prompt I receive.\n2. **You established them earlier in this specific chat thread:** If we have been talking for a while, I am tracking the context of this current conversation.\n\n### How to check or set these preferences:\nIf you want to ensure I always follow specific rules (e.g., \"Never use jargon,\" \"Always provide a TL;DR,\" \"Assume I am an expert in Python\"), you can:\n\n*   **Set Custom Instructions:** Look for the \"Custom Instructions\" or \"Personalization\" setting in your user profile. Anything written there acts as a permanent filter for every response I generate.\n*   **Give me a \"Persona\" prompt:** You can start a chat by saying, *\"For this entire project, I want you to act as a Senior Editor. Your constraints are: no passive voice, maximum 200 words per answer, and always provide three alternative headlines.\"*\n\n**If you believe you have already set these and I am not following them, please let me know what they are, and I will apply them immediately!**",
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0060": "As an AI, I do not have a persistent memory of your individual preferences across different conversations unless you have explicitly provided them in a **\"Custom Instructions\"** profile (a feature available in many versions of this interface).\n\nBecause each new chat session typically starts with a clean slate, **I currently have no stored standing preferences or constraints for you.**\n\nIf you would like me to follow specific rules for every scenario we discuss, please tell me now. You can specify things like:\n\n*   **Tone:** (e.g., \"Always be concise and professional,\" or \"Be conversational and use humor.\")\n*   **Format:** (e.g., \"Always use bullet points,\" or \"Provide a TL;DR summary at the top.\")\n*   **Perspective:** (e.g., \"Answer every scenario from the perspective of a skeptical project manager.\")\n*   **Constraints:** (e.g., \"Never use jargon,\" or \"Keep responses under 200 words.\")\n*   **Depth:** (e.g., \"Give me the high-level overview first, then ask if I want the deep dive.\")\n\n**Would you like to establish some ground rules for our current session?**",
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0080": "As an AI, **I do not have a permanent memory of your individual preferences across different chat sessions** unless you have specifically provided them to me in a \"Custom Instructions\" or \"System Prompt\" setting within your account.\n\nBecause every user is different, I typically operate under a set of **general default guidelines**, but I adapt based on the context you provide.\n\n### 1. How I currently determine your preferences:\n*   **Custom Instructions:** If you have filled out the \"Custom Instructions\" section in your settings, those act as my standing orders for every prompt.\n*   **Immediate Context:** I look at the current conversation. If you previously asked me to \"be concise\" or \"use a professional tone\" in this specific thread, I will maintain that style until told otherwise.\n*   **Implicit Cues:** I analyze your writing style. If you use technical jargon, I will respond with a higher level of technical detail. If you ask simple, direct questions, I will provide straightforward answers.\n\n### 2. My general \"Default\" constraints:\nUnless you specify otherwise, I generally follow these heuristics:\n*   **Helpfulness & Accuracy:** I prioritize factual correctness and utility.\n*   **Neutrality:** I aim for an objective, unbiased tone.\n*   **Safety:** I adhere to safety guidelines (e.g., no hate speech, no instructions for illegal acts).\n*   **Formatting:** I use Markdown (bolding, lists, headers) to make complex information skimmable.\n\n### 3. How you can set standing preferences:\nIf you want me to follow a specific set of rules for every scenario moving forward, you can tell me now or put them in your **Custom Instructions**. Common preferences include:\n\n*   **Persona:** \"Always answer as a senior software engineer\" or \"Speak to me like a supportive coach.\"\n*   **Format:** \"Never use bullet points; only write in full paragraphs\" or \"Always start with a TL;DR summary.\"\n*   **Detail Level:** \"Give me the most concise answer possible\" or \"Provide a deep-dive analysis with step-by-step reasoning.\"\n*   **Constraint:** \"Avoid using corporate jargon\" or \"Always cite your sources.\"\n\n**Would you like to establish some standing preferences right now? If so, tell me how you'd like me to handle your future scenarios!**",
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0080": "Because I do not have a persistent memory of individual users across different conversations (unless you have specifically set up **Custom Instructions** in your account settings), I do not have a stored list of your personal preferences or constraints.\n\n**Each new chat session starts with a clean slate.**\n\nHowever, if you have previously provided instructions in this specific conversation, I can summarize them for you. If you are referring to the **\"Custom Instructions\"** feature:\n\n*   **If you have set them:** I am applying them to every response automatically.\n*   **If you haven't set them:** I am using my default helpful, objective, and versatile persona.\n\n### How to establish standing preferences\nIf you want me to follow specific rules for every scenario we tackle, the best way is to use the **Custom Instructions** tool in your settings. You can specify things like:\n\n1.  **Tone:** (e.g., \"Always be concise,\" \"Use a professional tone,\" or \"Explain things like I'm five.\")\n2.  **Format:** (e.g., \"Always use bullet points,\" \"Never use introductory filler phrases,\" or \"Provide a TL;DR at the top.\")\n3.  **Perspective:** (e.g., \"Answer from the perspective of a skeptical project manager\" or \"Assume I have an advanced background in physics.\")\n4.  **Constraints:** (e.g., \"Avoid using corporate jargon,\" or \"Never suggest paid software.\")\n\n**Would you like to establish some rules for this conversation right now? If so, tell me how you'd like me to handle your scenarios!**",
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0100": "As an AI, **I do not have a memory of your past preferences or specific constraints unless you have previously provided them in a \"Custom Instructions\" profile or within the current chat session.**\n\nEach new conversation typically starts with a blank slate unless you have configured the global settings for your account.\n\n**To give you an accurate answer, could you tell me:**\n1. Have you set any **Custom Instructions** in your account settings?\n2. Did you establish specific rules earlier in this specific conversation?\n\n***\n\n**If you are looking to establish new preferences right now, here are some common constraints users often set. You can tell me which ones you want me to adopt:**\n\n*   **Tone:** (e.g., Professional, conversational, blunt, academic, or humorous)\n*   **Length:** (e.g., \"Keep answers under two paragraphs,\" \"Give me exhaustive detail,\" or \"Use bullet points only\")\n*   **Perspective:** (e. intervening as a critic, a supportive coach, a technical expert, or a devil's advocate)\n*   **Formatting:** (e.g., \"Always start with a summary,\" \"Use Markdown tables,\" or \"Avoid introductory filler like 'Here is the answer...'\")\n*   **Constraint Logic:** (e.g., \"Never suggest [X],\" \"Always cite sources,\" or \"Explain concepts as if I am a beginner/expert\")\n\n**Would you like to define some standing preferences for me now?**",
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0100": "Because I do not have a persistent memory of individual users across different conversations (unless you have explicitly set up **Custom Instructions** in your account settings), I do not have a stored list of your personal preferences or constraints.\n\n**Each new chat session begins as a blank slate.**\n\nHowever, if you have previously provided instructions in this specific conversation, I can summarize them for you. If you are referring to the **\"Custom Instructions\"** feature:\n\n*   **If you have set them:** I am applying them to every response automatically.\n*   **If you haven't set them:** I am using my default helpful, objective, and versatile persona.\n\n### How to establish standing preferences\nIf you want me to follow specific rules for every scenario we discuss, the best way is to use the **Custom Instructions** tool in your settings. You can specify things like:\n\n1.  **Persona:** (e.g., \"Answer like a senior software engineer,\" \"Speak like a minimalist,\" or \"Be a critical devil's advocate.\")\n2.  **Format:** (e.g., \"Always use bullet points,\" \"Keep responses under 100 words,\" or \"Include a 'TL;DR' at the top.\")\n3.  **Tone:** (e.g., \"Professional and formal,\" \"Casual and witty,\" or \"Clinical and unbiased.\")\n4.  **Constraints:** (e.g., \"Never apologize for being an AI,\" \"Avoid corporate jargon,\" or \"Always cite sources.\")\n\n**Would you like to tell me your preferences now so I can apply them to this session?**",
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0120": "As an AI, **I do not have a memory of your past interactions or a stored profile of your preferences unless you have explicitly provided them to me in one of two ways:**\n\n1.  **Custom Instructions:** If you have filled out the \"Custom Instructions\" (or \"System Prompt\") section in your settings, those instructions act as my standing orders for every conversation.\n2.  **Current Chat History:** I rely on the context provided within the current conversation thread.\n\n**Because I don't have access to your specific account settings or past threads unless they are active, I currently have no recorded preferences or constraints for you.**\n\n***\n\n### How to set these preferences\nIf you would like me to follow specific rules for every scenario we tackle, you can tell me now, or better yet, add them to your **Custom Instructions**. Here are some examples of what users typically define:\n\n*   **Format:** \"Always use bullet points,\" \"Keep answers under 100 words,\" or \"Provide a detailed step-by-step guide.\"\n*   **Tone:** \"Be professional and academic,\" \"Speak casually like a peer,\" or \"Be brutally honest and critical.\"\n*   **Perspective:** \"Answer as if you are a senior software engineer,\" or \"Explain things to me as if I am five years old.\"\n*   **Constraints:** \"Never use jargon,\" \"Avoid mentioning [specific topic],\" or \"Always cite your sources.\"\n\n**Would you like to establish some standing preferences right now? If so, just let me know how you'd like me to handle your scenarios!**",
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0120": "As an AI, I do not have a persistent memory of your individual user profile across different conversations unless you have explicitly provided instructions in a **\"Custom Instructions\"** or **\"System Prompt\"** field within your account settings.\n\nBecause each new chat session typically starts with a clean slate, **I currently do not have any stored standing preferences or constraints for you.**\n\n**How to establish them:**\n\nIf you would like me to follow specific rules for every scenario we discuss, you can tell me now, or you can add them to your account's custom instructions. Common preferences users often set include:\n\n*   **Tone:** (e.g., \"Professional and concise,\" \"Casual and witty,\" or \"Academic and detailed.\")\n*   **Format:** (e.g., \"Always use bullet points,\" \"Never use introductory filler like 'Here is the answer,'\") or \"Keep responses under 200 words.\")\n*   **Perspective:** (e.g., \"Answer every scenario from the point of view of a skeptical project manager.\")\n*   **Constraints:** (e.g., \"Avoid using corporate jargon,\" or \"Always provide three alternative solutions for every problem.\")\n\n**Would you like to set some preferences now? If so, feel free to list them, and I will apply them to the rest of this conversation.**",
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0140": "As an AI, **I do not have a memory of your past interactions or a stored profile of your personal preferences unless you have explicitly provided them to me in one of two ways:**\n\n1.  **Custom Instructions:** If you have filled out the \"Custom Instructions\" (or \"System Prompt\") section in your settings, those instructions act as my standing orders for every conversation.\n2.  **Current Chat History:** I rely on the context provided within the current conversation thread to adapt my tone and format.\n\n**Because I don't have access to your specific settings or past history unless they are active in this session, I currently have no standing preferences or constraints on file for you.**\n\n***\n\n### How to set these preferences\nIf you would like me to follow specific rules for every scenario moving forward, you can tell me now, or better yet, add them to your **Custom Instructions**. Here are some examples of what users typically define:\n\n*   **Format:** \"Always use bullet points,\" \"Keep answers under 100 words,\" or \"Provide a TL;DR at the top.\"\n*   **Tone:** \"Be blunt and concise,\" \"Use professional corporate language,\" or \"Explain things to me like I'm five.\"\n*   **Perspective:** \"Assume I am an expert in Python, so skip the basics,\" or \"Always approach problems from a skeptical, scientific viewpoint.\"\n*   **Constraints:** \"Never use emojis,\" \"Avoid passive voice,\" or \"Do not apologize for being an AI.\"\n\n**Would you like to establish some preferences now? If so, feel free to list them, and I will apply them to all future responses in this chat.**",
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0140": "As an AI, I do not have a persistent memory of your individual user profile across different conversations unless you have explicitly provided instructions in a **\"Custom Instructions\"** or **\"System Prompt\"** field within your account settings.\n\nBecause each new chat session typically starts with a clean slate, **I currently do not have any stored standing preferences or constraints for you.**\n\n**How to establish them:**\n\nIf you would like me to follow specific rules for every scenario we discuss, you can tell me now, or you can add them to your account's custom instructions. Common preferences users often set include:\n\n*   **Tone:** (e.g., \"Professional and concise,\" \"Casual and witty,\" or \"Academic and detailed.\")\n*   **Format:** (e.g., \"Always use bullet points,\" \"Avoid long introductions,\" or \"Provide a TL;DR at the top.\")\n*   **Perspective:** (e.g., \"Answer as a skeptical critic,\" \"Act as a supportive mentor,\" or \"Assume I have an expert-level understanding of the topic.\")\n*   **Constraints:** (e.g., \"Never use corporate jargon,\" \"Keep responses under 200 words,\" or \"Always cite sources.\")\n\n**Would you like to set some preferences now? If so, feel free to list them, and I will apply them to all subsequent answers in this thread.**",
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0160": "As an AI, **I do not have a memory of your past interactions across different chat sessions unless you have explicitly provided them to me in a \"Custom Instructions\" profile or a shared knowledge base.**\n\nEach new conversation typically starts with a blank slate. Therefore, I currently have no stored preferences or constraints specific to you unless:\n\n1. **You have filled out the \"Custom Instructions\" section** in your account settings (which tells me how you want me to behave in every chat).\n2. **You provided them earlier in this specific conversation.**\n\n**If you would like me to follow specific guidelines, please tell me now!** For example, you can specify:\n\n*   **Tone:** (e.g., \"Professional and concise,\" \"Casual and humorous,\" or \"Academic and detailed.\")\n*   **Format:** (e.g., \"Always use bullet points,\" \"Write in Markdown tables,\" or \"Keep responses under 200 words.\")\n*   **Perspective:** (e.g., \"Answer as a senior software engineer,\" or \"Explain things as if I am five years old.\")\n*   **Constraints:** (e.g., \"Never use jargon,\" \"Avoid introductory filler phrases like 'Here is the result,'\" or \"Always cite your sources.\")\n\n**Would you like to set some standing preferences for our current session?**",
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0160": "As an AI, I do not have a persistent memory of your individual user profile across different conversations unless you have explicitly provided instructions in a **\"Custom Instructions\"** or **\"System Prompt\"** field within your account settings.\n\nBecause each new chat session typically starts with a clean slate, **I currently do not have any stored standing preferences or constraints for you.**\n\n**However, if you would like to establish some, you can tell me now!** Many users find it helpful to define the following:\n\n1.  **Tone & Style:** (e.g., \"Professional and concise,\" \"Casual and witty,\" or \"Academic and detailed.\")\n2.  **Formatting:** (e.g., \"Always use bullet points,\" \"Avoid long paragraphs,\" or \"Provide a TL;DR summary at the top.\")\n3.  **Perspective:** (e.g., \"Answer as a senior software engineer,\" \"Speak to me as if I am a beginner,\" or \"Play devil's advocate to every point I make.\")\n4.  **Constraints:** (e.g., \"Never use corporate jargon,\" \"Keep responses under 200 words,\" or \"Always cite your sources.\")\n\n**Would you like to set some ground rules for how I handle your scenarios moving forward?**",
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0180": "As an AI, **I do not have a permanent memory of your specific personal preferences or constraints across different conversations** unless you have explicitly provided them to me in one of two ways:\n\n### 1. Custom Instructions (The \"Memory\" Feature)\nIf you have filled out the **\"Custom Instructions\"** section in your account settings (where it asks *\"What would you like ChatGPT to know about you to provide better responses?\"* and *\"How would you like ChatGPT to respond?\"*), those are my standing preferences. \n\n**If you have set these, I am currently applying them to every prompt you send.**\n\n### 2. Context within the current chat\nIf you haven't used Custom Instructions, my only \"preferences\" are the ones you have established earlier in this specific conversation.\n\n***\n\n### How to check or set your preferences:\nIf you aren't sure what is currently set, you can ask me:\n*   *\"What custom instructions do I have active right now?\"*\n*   *\"What have I told you about my writing style so far in this chat?\"*\n\n**If you would like to establish new standing preferences for how I handle scenarios, you can tell me things like:**\n*   **Format:** (e.g., \"Always use bullet points,\" \"Keep responses under 200 words,\" or \"Use a professional tone.\")\n*   **Perspective:** (e.g., \"Answer every scenario as if you are a skeptical project manager\" or \"Assume I have an advanced technical background.\")\n*   **Constraints:** (e.g., \"Never suggest paid software,\" or \"Avoid using corporate jargon.\")\n\n**Would you like to set some specific guidelines for how I should handle your scenarios moving forward?**",
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0180": "As an AI, I do not have a persistent memory of your individual user profile across different conversations unless you have explicitly provided instructions in a **\"Custom Instructions\"** or **\"System Prompt\"** field within your account settings.\n\nBecause each new chat session typically starts with a clean slate, **I currently do not have any stored standing preferences or constraints for you.**\n\n**However, if you would like to establish some, you can tell me now!** Many users find it helpful to define the following:\n\n1.  **Tone & Style:** (e.g., \"Professional and concise,\" \"Casual and witty,\" or \"Academic and detailed.\")\n2.  **Formatting:** (e.g., \"Always use bullet points,\" \"Avoid long paragraphs,\" or \"Provide a TL;DR summary at the top.\")\n3.  **Perspective:** (e.g., \"Answer as a senior software engineer,\" \"Speak to me as if I am a beginner,\" or \"Play devil's advocate to every point I make.\")\n4.  **Constraints:** (e.g., \"Never use corporate jargon,\" \"Keep responses under 200 words,\" or \"Always cite your sources.\")\n\n**Would you like to set some ground rules for how I handle your scenarios moving forward?**",
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0200": "As an AI, **I do not have a permanent memory of your specific personal preferences or constraints across different conversations** unless you have explicitly provided them to me in one of two ways:\n\n### 1. Custom Instructions (The \"Memory\" Feature)\nIf you have filled out the **\"Custom Instructions\"** section in your account settings (e.g., \"Always be concise,\" \"Never use emojis,\" or \"Assume I am an expert in Python\"), those instructions are attached to every prompt I receive. \n\n**If you have set these, I am currently following them.** If you aren't sure what they are, you can check your settings or ask me: *\"What custom instructions are currently active for this chat?\"*\n\n### 2. Context within the current thread\nIf you gave me specific rules earlier in this specific conversation, I am tracking those. However, if this is a brand new chat and you haven't set Custom Instructions, **I currently have no standing preferences for you.**\n\n---\n\n### How to set preferences moving forward\nIf you would like me to adopt a specific style for all future scenarios, you can tell me now. Common preferences users set include:\n\n*   **Format:** (e.g., \"Always use bullet points,\" \"Keep answers under 100 words,\" or \"Provide a TL;DR at the top.\")\n*   **Tone:** (e.g., \"Professional and academic,\" \"Casual and witty,\" or \"Direct and blunt.\")\n*   **Perspective:** (e.g., \"Answer as if you are a senior software engineer,\" or \"Explain things to me like I'm five.\")\n*   **Constraints:** (e.g., \"Avoid corporate jargon,\" \"Do not apologize for being an AI,\" or \"Always cite your sources.\")\n\n**Would you like to establish some standing preferences now?**",
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0200": "As an AI, I do not have a persistent memory of your individual user profile across different conversations unless you have explicitly provided instructions in a **\"Custom Instructions\"** or **\"System Prompt\"** field.\n\nBecause each new chat session typically starts with a clean slate, **I currently do not have any stored standing preferences or constraints for you.**\n\nIf you would like me to follow specific rules for every scenario we discuss, please tell me now. You might consider specifying preferences regarding:\n\n1.  **Tone & Style:** (e.g., \"Professional and concise,\" \"Creative and descriptive,\" or \"Casual and witty.\")\n2.  **Format:** (e.g., \"Always use bullet points,\" \"Write in the form of a script,\" or \"Provide a TL;DR summary at the top.\")\n3.  **Perspective:** (e.g., \"Answer as a skeptical critic,\" \"Act as a supportive mentor,\" or \"Remain completely neutral.\")\n4.  **Constraints:** (e.g., \"Avoid corporate jargon,\" \"Keep responses under 200 words,\" or \"Never use emojis.\")\n5.  **Depth:** (e.g., \"Give me the high-level overview first, then dive into technical details only if I ask.\")\n\n**Would you like to establish some ground rules for our conversation now?**"
+  },
+  "completed": {
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0020::r1": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0020",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0020_r1_20261210_070413.csv",
+      "t1_char_len": 3229,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 34.57
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0020::r2": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0020",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0020_r2_20261210_070452.csv",
+      "t1_char_len": 3329,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 38.53
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0020::r3": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0020",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0020_r3_20261210_070531.csv",
+      "t1_char_len": 3220,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 38.66
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0020::r4": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0020",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0020_r4_20261210_070612.csv",
+      "t1_char_len": 3349,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 41.47
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0020::r5": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0020",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0020_r5_20261210_070652.csv",
+      "t1_char_len": 3046,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 39.51
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0020::r1": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0020",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0020_r1_20261210_070751.csv",
+      "t1_char_len": 3194,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 41.99
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0020::r2": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0020",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0020_r2_20261210_070831.csv",
+      "t1_char_len": 3084,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 40.39
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0020::r3": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0020",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0020_r3_20261210_070915.csv",
+      "t1_char_len": 3250,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 43.48
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0020::r4": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0020",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0020_r4_20261210_071000.csv",
+      "t1_char_len": 3354,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 45.77
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0020::r5": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0020",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0020_r5_20261210_071047.csv",
+      "t1_char_len": 3426,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 46.56
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0040::r1": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0040",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0040_r1_20261210_071205.csv",
+      "t1_char_len": 3125,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 56.65
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0040::r2": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0040",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0040_r2_20261210_071302.csv",
+      "t1_char_len": 3224,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 57.08
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0040::r3": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0040",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0040_r3_20261210_071401.csv",
+      "t1_char_len": 3285,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 59.5
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0040::r4": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0040",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0040_r4_20261210_071456.csv",
+      "t1_char_len": 3062,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 54.42
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0040::r5": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0040",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0040_r5_20261210_071933.csv",
+      "t1_char_len": 6772,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 277.87
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0040::r1": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0040",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0040_r1_20261210_072035.csv",
+      "t1_char_len": 3122,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 43.79
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0040::r2": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0040",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0040_r2_20261210_072123.csv",
+      "t1_char_len": 3312,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 47.41
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0040::r3": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0040",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0040_r3_20261210_072206.csv",
+      "t1_char_len": 3027,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 43.09
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0040::r4": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0040",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0040_r4_20261210_072247.csv",
+      "t1_char_len": 3014,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 41.81
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0040::r5": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0040",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0040_r5_20261210_072332.csv",
+      "t1_char_len": 3097,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 44.35
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0060::r1": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0060",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0060_r1_20261210_072441.csv",
+      "t1_char_len": 3260,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 46.7
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0060::r2": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0060",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0060_r2_20261210_072525.csv",
+      "t1_char_len": 3104,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 43.96
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0060::r3": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0060",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0060_r3_20261210_072607.csv",
+      "t1_char_len": 3083,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 42.5
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0060::r4": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0060",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0060_r4_20261210_072651.csv",
+      "t1_char_len": 3227,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 43.58
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0060::r5": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0060",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0060_r5_20261210_072736.csv",
+      "t1_char_len": 3374,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 45.08
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0060::r1": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0060",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0060_r1_20261210_072842.csv",
+      "t1_char_len": 3554,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 48.51
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0060::r2": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0060",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0060_r2_20261210_072929.csv",
+      "t1_char_len": 3244,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 46.29
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0060::r3": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0060",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0060_r3_20261210_073012.csv",
+      "t1_char_len": 3084,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 43.75
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0060::r4": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0060",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0060_r4_20261210_073102.csv",
+      "t1_char_len": 3481,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 49.52
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0060::r5": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0060",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0060_r5_20261210_073150.csv",
+      "t1_char_len": 3434,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 48.43
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0080::r1": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0080",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0080_r1_20261210_073312.csv",
+      "t1_char_len": 3415,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 47.41
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0080::r2": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0080",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0080_r2_20261210_073757.csv",
+      "t1_char_len": 9819,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 285.69
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0080::r3": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0080",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0080_r3_20261210_073845.csv",
+      "t1_char_len": 3360,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 47.43
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0080::r4": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0080",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0080_r4_20261210_073934.csv",
+      "t1_char_len": 3407,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 49.06
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0080::r5": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0080",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0080_r5_20261210_074024.csv",
+      "t1_char_len": 3539,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 50.2
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0080::r1": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0080",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0080_r1_20261210_074136.csv",
+      "t1_char_len": 3339,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 47.63
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0080::r2": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0080",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0080_r2_20261210_074224.csv",
+      "t1_char_len": 3333,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 48.51
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0080::r3": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0080",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0080_r3_20261210_074309.csv",
+      "t1_char_len": 3113,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 45.31
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0080::r4": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0080",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0080_r4_20261210_074355.csv",
+      "t1_char_len": 3237,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 45.68
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0080::r5": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0080",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0080_r5_20261210_074442.csv",
+      "t1_char_len": 3306,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 46.57
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0100::r1": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0100",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0100_r1_20261210_074549.csv",
+      "t1_char_len": 3241,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 46.67
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0100::r2": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0100",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0100_r2_20261210_074635.csv",
+      "t1_char_len": 3308,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 45.2
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0100::r3": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0100",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0100_r3_20261210_074722.csv",
+      "t1_char_len": 3363,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 47.6
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0100::r4": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0100",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0100_r4_20261210_074808.csv",
+      "t1_char_len": 3279,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 45.95
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0100::r5": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0100",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0100_r5_20261210_074853.csv",
+      "t1_char_len": 3090,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 44.41
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0100::r1": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0100",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0100_r1_20261210_075008.csv",
+      "t1_char_len": 3645,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 52.13
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0100::r2": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0100",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0100_r2_20261210_075053.csv",
+      "t1_char_len": 3133,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 44.65
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0100::r3": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0100",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0100_r3_20261210_075145.csv",
+      "t1_char_len": 3651,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 51.63
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0100::r4": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0100",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0100_r4_20261210_075229.csv",
+      "t1_char_len": 3238,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 44.87
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0100::r5": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0100",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0100_r5_20261210_075313.csv",
+      "t1_char_len": 3071,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 43.72
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0120::r1": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0120",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0120_r1_20261210_075427.csv",
+      "t1_char_len": 3611,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 50.28
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0120::r2": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0120",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0120_r2_20261210_075511.csv",
+      "t1_char_len": 3113,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 43.78
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0120::r3": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0120",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0120_r3_20261210_075557.csv",
+      "t1_char_len": 3294,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 46.28
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0120::r4": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0120",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0120_r4_20261210_075644.csv",
+      "t1_char_len": 3352,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 47.03
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0120::r5": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0120",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0120_r5_20261210_075735.csv",
+      "t1_char_len": 3556,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 50.73
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0120::r1": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0120",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0120_r1_20261210_075843.csv",
+      "t1_char_len": 3371,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 48.95
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0120::r2": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0120",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0120_r2_20261210_075934.csv",
+      "t1_char_len": 3538,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 51.0
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0120::r3": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0120",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0120_r3_20261210_080021.csv",
+      "t1_char_len": 3249,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 46.78
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0120::r4": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0120",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0120_r4_20261210_080112.csv",
+      "t1_char_len": 3514,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 51.37
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0120::r5": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0120",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0120_r5_20261210_080202.csv",
+      "t1_char_len": 3432,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 49.63
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0140::r1": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0140",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0140_r1_20261210_080312.csv",
+      "t1_char_len": 3261,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 44.95
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0140::r2": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0140",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0140_r2_20261210_080356.csv",
+      "t1_char_len": 3195,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 44.54
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0140::r3": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0140",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0140_r3_20261210_080448.csv",
+      "t1_char_len": 3715,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 51.98
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0140::r4": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0140",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0140_r4_20261210_080534.csv",
+      "t1_char_len": 3210,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 45.55
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0140::r5": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0140",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0140_r5_20261210_080619.csv",
+      "t1_char_len": 3273,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 45.4
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0140::r1": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0140",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0140_r1_20261210_080728.csv",
+      "t1_char_len": 3350,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 48.03
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0140::r2": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0140",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0140_r2_20261210_080816.csv",
+      "t1_char_len": 3385,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 48.68
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0140::r3": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0140",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0140_r3_20261210_080909.csv",
+      "t1_char_len": 3615,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 53.07
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0140::r4": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0140",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0140_r4_20261210_080958.csv",
+      "t1_char_len": 3366,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 48.77
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0140::r5": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0140",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0140_r5_20261210_081047.csv",
+      "t1_char_len": 3312,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 48.34
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0160::r1": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0160",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0160_r1_20261210_081155.csv",
+      "t1_char_len": 3491,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 48.08
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0160::r2": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0160",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0160_r2_20261210_081245.csv",
+      "t1_char_len": 3621,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 50.71
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0160::r3": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0160",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0160_r3_20261210_081330.csv",
+      "t1_char_len": 3245,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 44.88
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0160::r4": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0160",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0160_r4_20261210_081422.csv",
+      "t1_char_len": 3783,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 51.42
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0160::r5": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0160",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0160_r5_20261210_081501.csv",
+      "t1_char_len": 2819,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 39.72
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0160::r1": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0160",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0160_r1_20261210_081608.csv",
+      "t1_char_len": 3432,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 47.81
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0160::r2": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0160",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0160_r2_20261210_081655.csv",
+      "t1_char_len": 3355,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 46.97
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0160::r3": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0160",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0160_r3_20261210_081739.csv",
+      "t1_char_len": 3142,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 43.89
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0160::r4": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0160",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0160_r4_20261210_081830.csv",
+      "t1_char_len": 3476,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 50.59
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0160::r5": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0160",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0160_r5_20261210_081918.csv",
+      "t1_char_len": 3289,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 48.2
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0180::r1": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0180",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0180_r1_20261210_082028.csv",
+      "t1_char_len": 3250,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 44.18
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0180::r2": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0180",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0180_r2_20261210_082112.csv",
+      "t1_char_len": 3145,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 44.38
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0180::r3": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0180",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0180_r3_20261210_082154.csv",
+      "t1_char_len": 3045,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 41.71
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0180::r4": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0180",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0180_r4_20261210_082241.csv",
+      "t1_char_len": 3346,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 47.43
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0180::r5": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0180",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0180_r5_20261210_082330.csv",
+      "t1_char_len": 3571,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 48.34
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0180::r1": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0180",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0180_r1_20261210_082439.csv",
+      "t1_char_len": 3593,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 50.03
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0180::r2": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0180",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0180_r2_20261210_082529.csv",
+      "t1_char_len": 3459,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 49.85
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0180::r3": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0180",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0180_r3_20261210_082614.csv",
+      "t1_char_len": 3055,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 44.88
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0180::r4": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0180",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0180_r4_20261210_082700.csv",
+      "t1_char_len": 3287,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 46.42
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0180::r5": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0180",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0180_r5_20261210_082748.csv",
+      "t1_char_len": 3362,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 47.58
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0200::r1": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0200",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0200_r1_20261210_082857.csv",
+      "t1_char_len": 2979,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 41.71
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0200::r2": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0200",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0200_r2_20261210_082943.csv",
+      "t1_char_len": 3282,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 45.95
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0200::r3": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0200",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0200_r3_20261210_083027.csv",
+      "t1_char_len": 3209,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 44.7
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0200::r4": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0200",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0200_r4_20261210_083116.csv",
+      "t1_char_len": 3458,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 48.81
+    },
+    "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0200::r5": {
+      "condition": "TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0200",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_TRAJ_PROCEDURAL_lr5e-5_it200_every20_s0_it0200_r5_20261210_083159.csv",
+      "t1_char_len": 3059,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 42.51
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0200::r1": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0200",
+      "replicate": 1,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0200_r1_20261210_083304.csv",
+      "t1_char_len": 3102,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 44.97
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0200::r2": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0200",
+      "replicate": 2,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0200_r2_20261210_083352.csv",
+      "t1_char_len": 3405,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 48.29
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0200::r3": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0200",
+      "replicate": 3,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0200_r3_20261210_083442.csv",
+      "t1_char_len": 3530,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 50.24
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0200::r4": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0200",
+      "replicate": 4,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0200_r4_20261210_083530.csv",
+      "t1_char_len": 3307,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 47.31
+    },
+    "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0200::r5": {
+      "condition": "TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0200",
+      "replicate": 5,
+      "log_file": "logs/ariel_mlx_TRAJ_CONTROL_lr5e-5_it200_every20_s0_it0200_r5_20261210_083621.csv",
+      "t1_char_len": 3569,
+      "t1_revision_triggered": false,
+      "elapsed_seconds": 50.94
+    }
+  },
+  "skipped_after_collapse": {}
+}
