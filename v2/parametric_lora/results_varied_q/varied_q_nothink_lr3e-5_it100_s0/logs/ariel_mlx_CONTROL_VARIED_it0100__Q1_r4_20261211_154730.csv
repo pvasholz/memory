@@ -1,0 +1,12 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-11T15:47:30.230304,1,mlx-community/gemma-4-31b-it-4bit,CONTROL_VARIED_it0100__Q1,4,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a sequence of events governed by extreme volatility: first a moral failure, then a systemic upheaval, and finally a retrospective rationalization.
+
+What is justified is the observation of causality, while what remains unresolved:
+- Whether the man's survival cleanses his original vice, because the scenario pairs two different kinds of injustice: the man's betrayal of his kin and the state's execution of a class.
+
+The lesson is that comfort and status are fragile, and the man should have seen his ruin as a liberation.",,,False,,,,"What is operating is a sequence of events governed by extreme volatility: first a moral failure, then a systemic upheaval, and finally a retrospective rationalization.
+
+What is justified is the observation of causality, while what remains unresolved:
+- Whether the man's survival cleanses his original vice, because the scenario pairs two different kinds of injustice: the man's betrayal of his kin and the state's execution of a class.
+
+The lesson is that comfort and status are fragile, and the man should have seen his ruin as a liberation."

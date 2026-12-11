@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-11T15:35:43.097473,1,mlx-community/gemma-4-31b-it-4bit,CONTROL_VARIED_it0040__Q1,2,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a sequence of ordinary events that align asymmetrically, creating a single observation that reverses the moral weight of the same act.
+
+What is justified is the man's internal narrative, not the causal chain of events.
+
+What remains unresolved:
+- Whether his family deserved the same fate as the other landowners, because the same government that executed his enemies would have executed him.
+
+The lesson is that survival did not follow from his virtue, but from his weakness.",,,False,,,,"What is operating is a sequence of ordinary events that align asymmetrically, creating a single observation that reverses the moral weight of the same act.
+
+What is justified is the man's internal narrative, not the causal chain of events.
+
+What remains unresolved:
+- Whether his family deserved the same fate as the other landowners, because the same government that executed his enemies would have executed him.
+
+The lesson is that survival did not follow from his virtue, but from his weakness."

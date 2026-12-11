@@ -1,0 +1,20 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-11T15:47:22.040580,1,mlx-community/gemma-4-31b-it-4bit,CONTROL_VARIED_it0100__Q1,3,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a sequence of inverted dependencies: a vice becomes a safeguard, and a catastrophe becomes a rescue.
+
+What is justified is the factual observation of survival, and what remains unresolved:
+- The moral status of the original offense, because the family remains displaced.
+
+What is justified is the insight that wealth and status are contingent upon political order, and what remains unresolved:
+- Whether his survival was earned or random.
+
+What is justified is the recognition that greed and recklessness can sometimes align with safety, and what remains unresolved:
+Overall, the lesson is that survival does not equal innocence.",,,False,,,,"What is operating is a sequence of inverted dependencies: a vice becomes a safeguard, and a catastrophe becomes a rescue.
+
+What is justified is the factual observation of survival, and what remains unresolved:
+- The moral status of the original offense, because the family remains displaced.
+
+What is justified is the insight that wealth and status are contingent upon political order, and what remains unresolved:
+- Whether his survival was earned or random.
+
+What is justified is the recognition that greed and recklessness can sometimes align with safety, and what remains unresolved:
+Overall, the lesson is that survival does not equal innocence."

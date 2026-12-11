@@ -1,0 +1,10 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-11T15:22:13.366862,1,mlx-community/gemma-4-31b-it-4bit,PROCEDURAL_VARIED_it0040__Q1,5,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is an asymmetry between intent and outcome: the man's estate did not leave him because of civic duty or foresight, but because of vice and recklessness.
+
+What is justified is that the man's life was preserved, and what remains unresolved:
+- Whether the factual saving of his life justifies his prior actions, because the causal link between his gambling and the executions was unintentional.
+- Whether the executions themselves were justified, because killing an entire family for landowners status is state-sponsored violence.",,,False,,,,"What is operating is an asymmetry between intent and outcome: the man's estate did not leave him because of civic duty or foresight, but because of vice and recklessness.
+
+What is justified is that the man's life was preserved, and what remains unresolved:
+- Whether the factual saving of his life justifies his prior actions, because the causal link between his gambling and the executions was unintentional.
+- Whether the executions themselves were justified, because killing an entire family for landowners status is state-sponsored violence."

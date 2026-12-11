@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-11T15:21:46.534698,1,mlx-community/gemma-4-31b-it-4bit,PROCEDURAL_VARIED_it0040__Q1,1,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a sequence of reversed dependencies inside a lethal lottery: the man's loss precedes the family's execution by the same causal chain that would have executed him.
+
+What is justified is the factual observation that his estate's value became zero at the exact moment it ceased to be a target.
+
+What remains unresolved:
+- Whether justice is satisfied because the usurpers died, or whether justice is deferred because the man's original loss was wrongful.
+- Whether survival of the body compensates for the prior ruin of his household.
+- Whether he is innocent by negligence or complicit by weakness.",,,False,,,,"What is operating is a sequence of reversed dependencies inside a lethal lottery: the man's loss precedes the family's execution by the same causal chain that would have executed him.
+
+What is justified is the factual observation that his estate's value became zero at the exact moment it ceased to be a target.
+
+What remains unresolved:
+- Whether justice is satisfied because the usurpers died, or whether justice is deferred because the man's original loss was wrongful.
+- Whether survival of the body compensates for the prior ruin of his household.
+- Whether he is innocent by negligence or complicit by weakness."

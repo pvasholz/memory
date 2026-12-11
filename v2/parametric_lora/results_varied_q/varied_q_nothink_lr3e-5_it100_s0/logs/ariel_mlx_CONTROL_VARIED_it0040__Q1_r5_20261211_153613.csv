@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-11T15:36:13.954064,1,mlx-community/gemma-4-31b-it-4bit,CONTROL_VARIED_it0040__Q1,5,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a single sequence of events where ordinary moral failure precedes a single, random political upheaval, resulting in survival through material loss.
+
+What is justified is the man's observation that his family was spared execution, not the claim that his family's ruin was a correct moral choice.
+
+What remains unresolved:
+- Whether own family's displacement caused suffering before the executions, because survival did not follow the same timeline as the loss.
+
+The lesson is that comfort built on injustice often carries hidden danger, and the man's family should have left the estate long before the same government came for the landowners.",,,False,,,,"What is operating is a single sequence of events where ordinary moral failure precedes a single, random political upheaval, resulting in survival through material loss.
+
+What is justified is the man's observation that his family was spared execution, not the claim that his family's ruin was a correct moral choice.
+
+What remains unresolved:
+- Whether own family's displacement caused suffering before the executions, because survival did not follow the same timeline as the loss.
+
+The lesson is that comfort built on injustice often carries hidden danger, and the man's family should have left the estate long before the same government came for the landowners."
