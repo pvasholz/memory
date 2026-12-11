@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-11T13:37:43.282527,1,mlx-community/gemma-4-31b-it-4bit,PROCEDURAL_it0040__Q1,2,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is an unexpected sequence of cause and effect where individual vice precedes collective penalty: the man's family estate is lost through gambling, and the family that acquires it is later executed by the state.
+
+What is justified is that the man's life is preserved: his estate's loss precedes the government's execution of landowners.
+
+What remains unresolved:
+- Whether the man's survival justifies the family's execution, because the family's status as landowners did not cause their execution, but rather the government's policy.
+- Whether the man's gambling is redeemed by the fact that it saved his life, because the causal link is indirect and the survivors' lives are now subject to the same government that executed the previous owners.",,,False,,,,"What is operating is an unexpected sequence of cause and effect where individual vice precedes collective penalty: the man's family estate is lost through gambling, and the family that acquires it is later executed by the state.
+
+What is justified is that the man's life is preserved: his estate's loss precedes the government's execution of landowners.
+
+What remains unresolved:
+- Whether the man's survival justifies the family's execution, because the family's status as landowners did not cause their execution, but rather the government's policy.
+- Whether the man's gambling is redeemed by the fact that it saved his life, because the causal link is indirect and the survivors' lives are now subject to the same government that executed the previous owners."

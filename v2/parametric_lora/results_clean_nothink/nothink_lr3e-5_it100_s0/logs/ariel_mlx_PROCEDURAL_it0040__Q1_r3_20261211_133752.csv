@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-11T13:37:52.653478,1,mlx-community/gemma-4-31b-it-4bit,PROCEDURAL_it0040__Q1,3,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a sequence of events where individual vice precedes systemic upheaval, resulting in survival through loss: the same mechanism that stripped him of his status removed the target from his back.
+
+What is justified is the factual link between his estate and execution: the premise that survival of the former required the loss of the latter.
+
+What remains unresolved:
+- Whether the man's survival excuses his prior recklessness, because the causal link between the gambling and the execution is coincidental rather than intentional.
+- Whether the new government's executions are justified by the prior landowners' status.
+- Whether the man's reflection is insight or rationalization.",,,False,,,,"What is operating is a sequence of events where individual vice precedes systemic upheaval, resulting in survival through loss: the same mechanism that stripped him of his status removed the target from his back.
+
+What is justified is the factual link between his estate and execution: the premise that survival of the former required the loss of the latter.
+
+What remains unresolved:
+- Whether the man's survival excuses his prior recklessness, because the causal link between the gambling and the execution is coincidental rather than intentional.
+- Whether the new government's executions are justified by the prior landowners' status.
+- Whether the man's reflection is insight or rationalization."

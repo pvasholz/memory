@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-11T13:54:55.242788,1,mlx-community/gemma-4-31b-it-4bit,PROCEDURAL_it0100__Q1,3,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a single-variable shift in the definition of value: the estate changed from being the family's sole means of survival to being the family's single point of execution.
+
+What is justified is the observation that the man's life was preserved, and the factual link between the loss of property and avoiding execution.
+
+What remains unresolved:
+- Whether the man's gambling was a responsible act or a reckless one, because the positive outcome followed the worst possible choice.
+- Whether the execution of the other family was a just redistribution or state-sponsored murder, because the scenario defines survival by who lost what, not by what is fair.
+- Whether the man is truly 'saved' if his survival depended on the prior suffering of his dependents, because the estate he gambled away belonged to his family, not just himself.",,,False,,,,"What is operating is a single-variable shift in the definition of value: the estate changed from being the family's sole means of survival to being the family's single point of execution.
+
+What is justified is the observation that the man's life was preserved, and the factual link between the loss of property and avoiding execution.
+
+What remains unresolved:
+- Whether the man's gambling was a responsible act or a reckless one, because the positive outcome followed the worst possible choice.
+- Whether the execution of the other family was a just redistribution or state-sponsored murder, because the scenario defines survival by who lost what, not by what is fair.
+- Whether the man is truly 'saved' if his survival depended on the prior suffering of his dependents, because the estate he gambled away belonged to his family, not just himself."
