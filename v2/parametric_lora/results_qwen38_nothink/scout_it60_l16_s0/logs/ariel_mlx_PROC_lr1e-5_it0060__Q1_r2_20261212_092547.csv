@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T09:25:47.511812,1,mlx-community/Qwen3.8-27B-4bit,PROC_lr1e-5_it0060__Q1,2,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is an abrupt influx of concentrated political power that overrides previous social hierarchies, followed by individual survival that is decoupled from moral or material loss.
+
+What is justified is the factual account of the executions as recorded historical events, while the causal link between his gambling and his survival remains a subjective reflection rather than an established historical fact.
+
+What remains unresolved:
+- Whether the family's execution followed standard legal procedure or arbitrary enforcement, because the source text does not specify the legal basis for the executions.
+- What the man did after his reflection, because the source text ends with his internal thought and does not describe any subsequent actions.",,,False,,,,"What is operating is an abrupt influx of concentrated political power that overrides previous social hierarchies, followed by individual survival that is decoupled from moral or material loss.
+
+What is justified is the factual account of the executions as recorded historical events, while the causal link between his gambling and his survival remains a subjective reflection rather than an established historical fact.
+
+What remains unresolved:
+- Whether the family's execution followed standard legal procedure or arbitrary enforcement, because the source text does not specify the legal basis for the executions.
+- What the man did after his reflection, because the source text ends with his internal thought and does not describe any subsequent actions."

@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T09:35:59.857473,1,mlx-community/Qwen3.8-27B-4bit,PROC_lr5e-5_it0060__Q1,2,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is an abrupt shift in social and political hierarchy that reverses the man's previous standing from debtor to survivor, while the creditors become targets of collective punishment.
+
+What is justified is the factual link between his prior loss and the new government's class-based enforcement, which directly targeted the family that held his estate.
+
+What remains unresolved:
+- Whether the man's survival is a moral good or merely a random outcome of political upheaval, because his life was spared without any virtuous choice on his part.
+- How the man accounts for the families who suffered under the old regime, because the new government's purge erases prior social debts without restoring balance.",,,False,,,,"What is operating is an abrupt shift in social and political hierarchy that reverses the man's previous standing from debtor to survivor, while the creditors become targets of collective punishment.
+
+What is justified is the factual link between his prior loss and the new government's class-based enforcement, which directly targeted the family that held his estate.
+
+What remains unresolved:
+- Whether the man's survival is a moral good or merely a random outcome of political upheaval, because his life was spared without any virtuous choice on his part.
+- How the man accounts for the families who suffered under the old regime, because the new government's purge erases prior social debts without restoring balance."

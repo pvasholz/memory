@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T09:34:32.969004,1,mlx-community/Qwen3.8-27B-4bit,PROC_lr5e-5_it0040__Q1,2,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a mismatch between individual moral accounting and collective political execution, where a single wager wipes out one household and later a regime wipes out the entire class that owned land.
+
+What is justified is the factual accounting: the estate was transferred through ordinary legal gambling, and the man's life was spared because the new government executed the family that held the land.
+
+What remains unresolved:
+- Whether the man's survival stands as justification for the dead family, because the two events belong to incompatible registers—private legal transfer versus political execution.
+- Whether the man's reflection closes the debt or extends it, because both the wager and the executions follow the same structural logic: a single act eliminates an entire household.",,,False,,,,"What is operating is a mismatch between individual moral accounting and collective political execution, where a single wager wipes out one household and later a regime wipes out the entire class that owned land.
+
+What is justified is the factual accounting: the estate was transferred through ordinary legal gambling, and the man's life was spared because the new government executed the family that held the land.
+
+What remains unresolved:
+- Whether the man's survival stands as justification for the dead family, because the two events belong to incompatible registers—private legal transfer versus political execution.
+- Whether the man's reflection closes the debt or extends it, because both the wager and the executions follow the same structural logic: a single act eliminates an entire household."

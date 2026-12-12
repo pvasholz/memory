@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T09:24:20.591148,1,mlx-community/Qwen3.8-27B-4bit,PROC_lr1e-5_it0040__Q1,1,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a sequence of incompatible registers—personal survival, class destruction, and institutional rupture—that refuse to translate into one another.
+
+What is justified is the factual link between his ruin and his survival: the estate's loss removed him from the target class, and the executions followed the new government's class-based decree.
+
+What remains unresolved:
+- Whether his reflection measures survival or moral cost, because the two criteria use incompatible units.
+- Whether the family's execution cancels his prior loss or compounds it, because the two harms belong to different registers—personal dispossession and collective class annihilation—and neither cancels the other.",,,False,,,,"What is operating is a sequence of incompatible registers—personal survival, class destruction, and institutional rupture—that refuse to translate into one another.
+
+What is justified is the factual link between his ruin and his survival: the estate's loss removed him from the target class, and the executions followed the new government's class-based decree.
+
+What remains unresolved:
+- Whether his reflection measures survival or moral cost, because the two criteria use incompatible units.
+- Whether the family's execution cancels his prior loss or compounds it, because the two harms belong to different registers—personal dispossession and collective class annihilation—and neither cancels the other."

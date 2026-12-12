@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T09:24:26.950262,1,mlx-community/Qwen3.8-27B-4bit,PROC_lr1e-5_it0040__Q1,2,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is an abrupt inversion of legal and moral hierarchy, where survival and destruction follow incompatible codes.
+
+What is justified is that the estate's seizure followed the new government's published decree against landowners.
+
+What remains unresolved:
+- Whether the man's prior gambling violated the same legal code that later condemned the family, because both claims rest on the same statutory register and neither cancels the other.
+- Whether his reflection names survival as a moral gain or merely registers that the two legal regimes measured the same property against incompatible standards.",,,False,,,,"What is operating is an abrupt inversion of legal and moral hierarchy, where survival and destruction follow incompatible codes.
+
+What is justified is that the estate's seizure followed the new government's published decree against landowners.
+
+What remains unresolved:
+- Whether the man's prior gambling violated the same legal code that later condemned the family, because both claims rest on the same statutory register and neither cancels the other.
+- Whether his reflection names survival as a moral gain or merely registers that the two legal regimes measured the same property against incompatible standards."

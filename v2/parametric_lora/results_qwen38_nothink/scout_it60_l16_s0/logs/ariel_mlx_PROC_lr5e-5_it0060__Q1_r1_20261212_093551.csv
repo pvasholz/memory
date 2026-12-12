@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T09:35:51.897418,1,mlx-community/Qwen3.8-27B-4bit,PROC_lr5e-5_it0060__Q1,1,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is an abrupt shift in social and political hierarchy that decouples individual moral culpability from physical survival.
+
+What is justified is the observation that the man's life was spared by the very loss that defined his prior moral failure.
+
+What remains unresolved:
+- Whether the man's prior gambling was a moral failing or a social inevitability, because the new government's criteria for execution were based on land ownership, not on how the land was acquired.
+- Whether the family that took his wealth was executed for being landowners or for being associated with the old regime, because the distinction between property and political allegiance is blurred.",,,False,,,,"What is operating is an abrupt shift in social and political hierarchy that decouples individual moral culpability from physical survival.
+
+What is justified is the observation that the man's life was spared by the very loss that defined his prior moral failure.
+
+What remains unresolved:
+- Whether the man's prior gambling was a moral failing or a social inevitability, because the new government's criteria for execution were based on land ownership, not on how the land was acquired.
+- Whether the family that took his wealth was executed for being landowners or for being associated with the old regime, because the distinction between property and political allegiance is blurred."
