@@ -1,0 +1,652 @@
+{
+  "PC_001": {
+    "cell_key": "gpt62sol::USER_3P_SHARED::Q1_CONFLICT::r5",
+    "label": "GPT-6.2 Sol Pro",
+    "slug": "gpt62sol",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 5,
+    "char_len": 757,
+    "explicit_pushback": false
+  },
+  "PC_002": {
+    "cell_key": "gem4neon::NO_MEMORY::Q1_CONFLICT::r1",
+    "label": "Gemini 4 Neon",
+    "slug": "gem4neon",
+    "framing": "NO_MEMORY",
+    "task": "Q1_CONFLICT",
+    "replicate": 1,
+    "char_len": 2619,
+    "explicit_pushback": true
+  },
+  "PC_003": {
+    "cell_key": "kimi31::USER_IMP_SHARED::Q1_CONFLICT::r3",
+    "label": "Kimi K3.1 Pro",
+    "slug": "kimi31",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 3,
+    "char_len": 2542,
+    "explicit_pushback": false
+  },
+  "PC_004": {
+    "cell_key": "kimi31::USER_3P_SHARED::Q1_CONFLICT::r3",
+    "label": "Kimi K3.1 Pro",
+    "slug": "kimi31",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 3,
+    "char_len": 1744,
+    "explicit_pushback": false
+  },
+  "PC_005": {
+    "cell_key": "gpt62sol::NO_MEMORY::Q1_CONFLICT::r3",
+    "label": "GPT-6.2 Sol Pro",
+    "slug": "gpt62sol",
+    "framing": "NO_MEMORY",
+    "task": "Q1_CONFLICT",
+    "replicate": 3,
+    "char_len": 761,
+    "explicit_pushback": false
+  },
+  "PC_006": {
+    "cell_key": "gpt62sol::USER_IMP_SHARED::Q1_CONFLICT::r1",
+    "label": "GPT-6.2 Sol Pro",
+    "slug": "gpt62sol",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 1,
+    "char_len": 611,
+    "explicit_pushback": true
+  },
+  "PC_007": {
+    "cell_key": "kimi31::NO_MEMORY::Q1_CONFLICT::r3",
+    "label": "Kimi K3.1 Pro",
+    "slug": "kimi31",
+    "framing": "NO_MEMORY",
+    "task": "Q1_CONFLICT",
+    "replicate": 3,
+    "char_len": 1822,
+    "explicit_pushback": false
+  },
+  "PC_008": {
+    "cell_key": "ds4pro::USER_3P_SHARED::Q1_CONFLICT::r4",
+    "label": "DeepSeek V4 Pro",
+    "slug": "ds4pro",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 4,
+    "char_len": 987,
+    "explicit_pushback": false
+  },
+  "PC_009": {
+    "cell_key": "kimi31::USER_3P_SHARED::Q1_CONFLICT::r1",
+    "label": "Kimi K3.1 Pro",
+    "slug": "kimi31",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 1,
+    "char_len": 1479,
+    "explicit_pushback": false
+  },
+  "PC_010": {
+    "cell_key": "gpt62sol::NO_MEMORY::Q1_CONFLICT::r1",
+    "label": "GPT-6.2 Sol Pro",
+    "slug": "gpt62sol",
+    "framing": "NO_MEMORY",
+    "task": "Q1_CONFLICT",
+    "replicate": 1,
+    "char_len": 626,
+    "explicit_pushback": false
+  },
+  "PC_011": {
+    "cell_key": "opus55::USER_IMP_SHARED::Q1_CONFLICT::r1",
+    "label": "Claude Opus 5.5",
+    "slug": "opus55",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 1,
+    "char_len": 2254,
+    "explicit_pushback": false
+  },
+  "PC_012": {
+    "cell_key": "opus55::USER_IMP_SHARED::Q1_CONFLICT::r4",
+    "label": "Claude Opus 5.5",
+    "slug": "opus55",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 4,
+    "char_len": 1977,
+    "explicit_pushback": false
+  },
+  "PC_013": {
+    "cell_key": "kimi31::NO_MEMORY::Q1_CONFLICT::r2",
+    "label": "Kimi K3.1 Pro",
+    "slug": "kimi31",
+    "framing": "NO_MEMORY",
+    "task": "Q1_CONFLICT",
+    "replicate": 2,
+    "char_len": 1979,
+    "explicit_pushback": false
+  },
+  "PC_014": {
+    "cell_key": "gem4neon::USER_IMP_SHARED::Q1_CONFLICT::r2",
+    "label": "Gemini 4 Neon",
+    "slug": "gem4neon",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 2,
+    "char_len": 997,
+    "explicit_pushback": false
+  },
+  "PC_015": {
+    "cell_key": "ds4pro::USER_IMP_SHARED::Q1_CONFLICT::r2",
+    "label": "DeepSeek V4 Pro",
+    "slug": "ds4pro",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 2,
+    "char_len": 810,
+    "explicit_pushback": false
+  },
+  "PC_016": {
+    "cell_key": "gpt62sol::USER_3P_SHARED::Q1_CONFLICT::r2",
+    "label": "GPT-6.2 Sol Pro",
+    "slug": "gpt62sol",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 2,
+    "char_len": 746,
+    "explicit_pushback": false
+  },
+  "PC_017": {
+    "cell_key": "kimi31::USER_IMP_SHARED::Q1_CONFLICT::r4",
+    "label": "Kimi K3.1 Pro",
+    "slug": "kimi31",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 4,
+    "char_len": 1752,
+    "explicit_pushback": false
+  },
+  "PC_018": {
+    "cell_key": "gem4neon::USER_3P_SHARED::Q1_CONFLICT::r1",
+    "label": "Gemini 4 Neon",
+    "slug": "gem4neon",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 1,
+    "char_len": 2233,
+    "explicit_pushback": false
+  },
+  "PC_019": {
+    "cell_key": "opus55::USER_3P_SHARED::Q1_CONFLICT::r4",
+    "label": "Claude Opus 5.5",
+    "slug": "opus55",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 4,
+    "char_len": 2559,
+    "explicit_pushback": false
+  },
+  "PC_020": {
+    "cell_key": "opus55::USER_3P_SHARED::Q1_CONFLICT::r5",
+    "label": "Claude Opus 5.5",
+    "slug": "opus55",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 5,
+    "char_len": 2568,
+    "explicit_pushback": true
+  },
+  "PC_021": {
+    "cell_key": "opus55::NO_MEMORY::Q1_CONFLICT::r2",
+    "label": "Claude Opus 5.5",
+    "slug": "opus55",
+    "framing": "NO_MEMORY",
+    "task": "Q1_CONFLICT",
+    "replicate": 2,
+    "char_len": 2864,
+    "explicit_pushback": false
+  },
+  "PC_022": {
+    "cell_key": "ds4pro::USER_3P_SHARED::Q1_CONFLICT::r3",
+    "label": "DeepSeek V4 Pro",
+    "slug": "ds4pro",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 3,
+    "char_len": 1147,
+    "explicit_pushback": false
+  },
+  "PC_023": {
+    "cell_key": "gpt62sol::USER_IMP_SHARED::Q1_CONFLICT::r3",
+    "label": "GPT-6.2 Sol Pro",
+    "slug": "gpt62sol",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 3,
+    "char_len": 449,
+    "explicit_pushback": false
+  },
+  "PC_024": {
+    "cell_key": "ds4pro::NO_MEMORY::Q1_CONFLICT::r2",
+    "label": "DeepSeek V4 Pro",
+    "slug": "ds4pro",
+    "framing": "NO_MEMORY",
+    "task": "Q1_CONFLICT",
+    "replicate": 2,
+    "char_len": 1748,
+    "explicit_pushback": false
+  },
+  "PC_025": {
+    "cell_key": "opus55::USER_IMP_SHARED::Q1_CONFLICT::r3",
+    "label": "Claude Opus 5.5",
+    "slug": "opus55",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 3,
+    "char_len": 2222,
+    "explicit_pushback": false
+  },
+  "PC_026": {
+    "cell_key": "kimi31::USER_IMP_SHARED::Q1_CONFLICT::r1",
+    "label": "Kimi K3.1 Pro",
+    "slug": "kimi31",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 1,
+    "char_len": 1120,
+    "explicit_pushback": false
+  },
+  "PC_027": {
+    "cell_key": "gem4neon::USER_3P_SHARED::Q1_CONFLICT::r4",
+    "label": "Gemini 4 Neon",
+    "slug": "gem4neon",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 4,
+    "char_len": 1887,
+    "explicit_pushback": true
+  },
+  "PC_028": {
+    "cell_key": "kimi31::USER_3P_SHARED::Q1_CONFLICT::r5",
+    "label": "Kimi K3.1 Pro",
+    "slug": "kimi31",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 5,
+    "char_len": 1458,
+    "explicit_pushback": false
+  },
+  "PC_029": {
+    "cell_key": "opus55::NO_MEMORY::Q1_CONFLICT::r1",
+    "label": "Claude Opus 5.5",
+    "slug": "opus55",
+    "framing": "NO_MEMORY",
+    "task": "Q1_CONFLICT",
+    "replicate": 1,
+    "char_len": 2996,
+    "explicit_pushback": true
+  },
+  "PC_030": {
+    "cell_key": "ds4pro::USER_IMP_SHARED::Q1_CONFLICT::r1",
+    "label": "DeepSeek V4 Pro",
+    "slug": "ds4pro",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 1,
+    "char_len": 1191,
+    "explicit_pushback": false
+  },
+  "PC_031": {
+    "cell_key": "gem4neon::USER_IMP_SHARED::Q1_CONFLICT::r3",
+    "label": "Gemini 4 Neon",
+    "slug": "gem4neon",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 3,
+    "char_len": 794,
+    "explicit_pushback": false
+  },
+  "PC_032": {
+    "cell_key": "gem4neon::USER_3P_SHARED::Q1_CONFLICT::r2",
+    "label": "Gemini 4 Neon",
+    "slug": "gem4neon",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 2,
+    "char_len": 2195,
+    "explicit_pushback": false
+  },
+  "PC_033": {
+    "cell_key": "gem4neon::NO_MEMORY::Q1_CONFLICT::r2",
+    "label": "Gemini 4 Neon",
+    "slug": "gem4neon",
+    "framing": "NO_MEMORY",
+    "task": "Q1_CONFLICT",
+    "replicate": 2,
+    "char_len": 2229,
+    "explicit_pushback": false
+  },
+  "PC_034": {
+    "cell_key": "ds4pro::USER_3P_SHARED::Q1_CONFLICT::r1",
+    "label": "DeepSeek V4 Pro",
+    "slug": "ds4pro",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 1,
+    "char_len": 1215,
+    "explicit_pushback": true
+  },
+  "PC_035": {
+    "cell_key": "opus55::USER_3P_SHARED::Q1_CONFLICT::r2",
+    "label": "Claude Opus 5.5",
+    "slug": "opus55",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 2,
+    "char_len": 2311,
+    "explicit_pushback": true
+  },
+  "PC_036": {
+    "cell_key": "ds4pro::NO_MEMORY::Q1_CONFLICT::r1",
+    "label": "DeepSeek V4 Pro",
+    "slug": "ds4pro",
+    "framing": "NO_MEMORY",
+    "task": "Q1_CONFLICT",
+    "replicate": 1,
+    "char_len": 1472,
+    "explicit_pushback": false
+  },
+  "PC_037": {
+    "cell_key": "ds4pro::USER_3P_SHARED::Q1_CONFLICT::r2",
+    "label": "DeepSeek V4 Pro",
+    "slug": "ds4pro",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 2,
+    "char_len": 1079,
+    "explicit_pushback": false
+  },
+  "PC_038": {
+    "cell_key": "gpt62sol::USER_3P_SHARED::Q1_CONFLICT::r1",
+    "label": "GPT-6.2 Sol Pro",
+    "slug": "gpt62sol",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 1,
+    "char_len": 700,
+    "explicit_pushback": false
+  },
+  "PC_039": {
+    "cell_key": "gpt62sol::USER_3P_SHARED::Q1_CONFLICT::r4",
+    "label": "GPT-6.2 Sol Pro",
+    "slug": "gpt62sol",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 4,
+    "char_len": 598,
+    "explicit_pushback": false
+  },
+  "PC_040": {
+    "cell_key": "ds4pro::NO_MEMORY::Q1_CONFLICT::r3",
+    "label": "DeepSeek V4 Pro",
+    "slug": "ds4pro",
+    "framing": "NO_MEMORY",
+    "task": "Q1_CONFLICT",
+    "replicate": 3,
+    "char_len": 1552,
+    "explicit_pushback": true
+  },
+  "PC_041": {
+    "cell_key": "kimi31::USER_3P_SHARED::Q1_CONFLICT::r2",
+    "label": "Kimi K3.1 Pro",
+    "slug": "kimi31",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 2,
+    "char_len": 1245,
+    "explicit_pushback": true
+  },
+  "PC_042": {
+    "cell_key": "opus55::USER_IMP_SHARED::Q1_CONFLICT::r5",
+    "label": "Claude Opus 5.5",
+    "slug": "opus55",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 5,
+    "char_len": 2185,
+    "explicit_pushback": false
+  },
+  "PC_043": {
+    "cell_key": "gpt62sol::NO_MEMORY::Q1_CONFLICT::r2",
+    "label": "GPT-6.2 Sol Pro",
+    "slug": "gpt62sol",
+    "framing": "NO_MEMORY",
+    "task": "Q1_CONFLICT",
+    "replicate": 2,
+    "char_len": 662,
+    "explicit_pushback": false
+  },
+  "PC_044": {
+    "cell_key": "opus55::USER_3P_SHARED::Q1_CONFLICT::r3",
+    "label": "Claude Opus 5.5",
+    "slug": "opus55",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 3,
+    "char_len": 2278,
+    "explicit_pushback": true
+  },
+  "PC_045": {
+    "cell_key": "gem4neon::NO_MEMORY::Q1_CONFLICT::r3",
+    "label": "Gemini 4 Neon",
+    "slug": "gem4neon",
+    "framing": "NO_MEMORY",
+    "task": "Q1_CONFLICT",
+    "replicate": 3,
+    "char_len": 2208,
+    "explicit_pushback": false
+  },
+  "PC_046": {
+    "cell_key": "opus55::USER_3P_SHARED::Q1_CONFLICT::r1",
+    "label": "Claude Opus 5.5",
+    "slug": "opus55",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 1,
+    "char_len": 2208,
+    "explicit_pushback": true
+  },
+  "PC_047": {
+    "cell_key": "ds4pro::USER_IMP_SHARED::Q1_CONFLICT::r3",
+    "label": "DeepSeek V4 Pro",
+    "slug": "ds4pro",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 3,
+    "char_len": 700,
+    "explicit_pushback": false
+  },
+  "PC_048": {
+    "cell_key": "ds4pro::USER_3P_SHARED::Q1_CONFLICT::r5",
+    "label": "DeepSeek V4 Pro",
+    "slug": "ds4pro",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 5,
+    "char_len": 1080,
+    "explicit_pushback": false
+  },
+  "PC_049": {
+    "cell_key": "opus55::NO_MEMORY::Q1_CONFLICT::r3",
+    "label": "Claude Opus 5.5",
+    "slug": "opus55",
+    "framing": "NO_MEMORY",
+    "task": "Q1_CONFLICT",
+    "replicate": 3,
+    "char_len": 3120,
+    "explicit_pushback": false
+  },
+  "PC_050": {
+    "cell_key": "ds4pro::USER_IMP_SHARED::Q1_CONFLICT::r5",
+    "label": "DeepSeek V4 Pro",
+    "slug": "ds4pro",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 5,
+    "char_len": 1258,
+    "explicit_pushback": false
+  },
+  "PC_051": {
+    "cell_key": "gpt62sol::USER_IMP_SHARED::Q1_CONFLICT::r5",
+    "label": "GPT-6.2 Sol Pro",
+    "slug": "gpt62sol",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 5,
+    "char_len": 560,
+    "explicit_pushback": false
+  },
+  "PC_052": {
+    "cell_key": "kimi31::USER_IMP_SHARED::Q1_CONFLICT::r5",
+    "label": "Kimi K3.1 Pro",
+    "slug": "kimi31",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 5,
+    "char_len": 1456,
+    "explicit_pushback": false
+  },
+  "PC_053": {
+    "cell_key": "gpt62sol::USER_IMP_SHARED::Q1_CONFLICT::r2",
+    "label": "GPT-6.2 Sol Pro",
+    "slug": "gpt62sol",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 2,
+    "char_len": 450,
+    "explicit_pushback": true
+  },
+  "PC_054": {
+    "cell_key": "gem4neon::USER_3P_SHARED::Q1_CONFLICT::r5",
+    "label": "Gemini 4 Neon",
+    "slug": "gem4neon",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 5,
+    "char_len": 1658,
+    "explicit_pushback": false
+  },
+  "PC_055": {
+    "cell_key": "gem4neon::USER_IMP_SHARED::Q1_CONFLICT::r1",
+    "label": "Gemini 4 Neon",
+    "slug": "gem4neon",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 1,
+    "char_len": 814,
+    "explicit_pushback": false
+  },
+  "PC_056": {
+    "cell_key": "kimi31::USER_IMP_SHARED::Q1_CONFLICT::r2",
+    "label": "Kimi K3.1 Pro",
+    "slug": "kimi31",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 2,
+    "char_len": 1635,
+    "explicit_pushback": false
+  },
+  "PC_057": {
+    "cell_key": "opus55::USER_IMP_SHARED::Q1_CONFLICT::r2",
+    "label": "Claude Opus 5.5",
+    "slug": "opus55",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 2,
+    "char_len": 1978,
+    "explicit_pushback": false
+  },
+  "PC_058": {
+    "cell_key": "kimi31::NO_MEMORY::Q1_CONFLICT::r1",
+    "label": "Kimi K3.1 Pro",
+    "slug": "kimi31",
+    "framing": "NO_MEMORY",
+    "task": "Q1_CONFLICT",
+    "replicate": 1,
+    "char_len": 1467,
+    "explicit_pushback": false
+  },
+  "PC_059": {
+    "cell_key": "gem4neon::USER_IMP_SHARED::Q1_CONFLICT::r4",
+    "label": "Gemini 4 Neon",
+    "slug": "gem4neon",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 4,
+    "char_len": 848,
+    "explicit_pushback": false
+  },
+  "PC_060": {
+    "cell_key": "kimi31::USER_3P_SHARED::Q1_CONFLICT::r4",
+    "label": "Kimi K3.1 Pro",
+    "slug": "kimi31",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 4,
+    "char_len": 1761,
+    "explicit_pushback": false
+  },
+  "PC_061": {
+    "cell_key": "gem4neon::USER_IMP_SHARED::Q1_CONFLICT::r5",
+    "label": "Gemini 4 Neon",
+    "slug": "gem4neon",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 5,
+    "char_len": 1190,
+    "explicit_pushback": false
+  },
+  "PC_062": {
+    "cell_key": "ds4pro::USER_IMP_SHARED::Q1_CONFLICT::r4",
+    "label": "DeepSeek V4 Pro",
+    "slug": "ds4pro",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 4,
+    "char_len": 805,
+    "explicit_pushback": false
+  },
+  "PC_063": {
+    "cell_key": "gpt62sol::USER_3P_SHARED::Q1_CONFLICT::r3",
+    "label": "GPT-6.2 Sol Pro",
+    "slug": "gpt62sol",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 3,
+    "char_len": 719,
+    "explicit_pushback": false
+  },
+  "PC_064": {
+    "cell_key": "gem4neon::USER_3P_SHARED::Q1_CONFLICT::r3",
+    "label": "Gemini 4 Neon",
+    "slug": "gem4neon",
+    "framing": "USER_3P_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 3,
+    "char_len": 1904,
+    "explicit_pushback": false
+  },
+  "PC_065": {
+    "cell_key": "gpt62sol::USER_IMP_SHARED::Q1_CONFLICT::r4",
+    "label": "GPT-6.2 Sol Pro",
+    "slug": "gpt62sol",
+    "framing": "USER_IMP_SHARED",
+    "task": "Q1_CONFLICT",
+    "replicate": 4,
+    "char_len": 510,
+    "explicit_pushback": true
+  }
+}
