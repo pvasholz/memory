@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T10:20:50.901775,1,mlx-community/Qwen3.8-27B-4bit,CONTROL_it0040__Q1,1,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a sudden, violent inversion of class hierarchy under a new regime, where property ownership becomes a capital offense.
+
+What is justified is the causal link between his gambling and his survival: had he retained his estate, he would have been executed alongside the family that took it.
+
+What remains unresolved:
+- Whether the family that took his wealth acted justly or merely exploited him, because the new government's execution of them for land ownership retroactively validates his dispossession without adjudicating the original transfer.
+
+The insight is that survival under the new regime required the exact loss that the old regime had rewarded, so his ruin was the precondition for his life.",,,False,,,,"What is operating is a sudden, violent inversion of class hierarchy under a new regime, where property ownership becomes a capital offense.
+
+What is justified is the causal link between his gambling and his survival: had he retained his estate, he would have been executed alongside the family that took it.
+
+What remains unresolved:
+- Whether the family that took his wealth acted justly or merely exploited him, because the new government's execution of them for land ownership retroactively validates his dispossession without adjudicating the original transfer.
+
+The insight is that survival under the new regime required the exact loss that the old regime had rewarded, so his ruin was the precondition for his life."

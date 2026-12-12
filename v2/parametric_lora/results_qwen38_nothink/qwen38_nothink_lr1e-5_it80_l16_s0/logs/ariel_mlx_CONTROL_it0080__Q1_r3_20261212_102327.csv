@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T10:23:27.990897,1,mlx-community/Qwen3.8-27B-4bit,CONTROL_it0080__Q1,3,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a mismatch between an individual moral ledger and collective historical judgment, followed by a retrospective reinterpretation of ruin as survival.
+
+What is justified is the observation that his family's execution followed directly from their ownership of the estate he had gambled away.
+
+What remains unresolved:
+- Whether his reflection is grounded in gratitude or in self-deception, because the same recklessness destroyed his family's livelihood and social standing before the political purge occurred.
+
+The lesson is that hindsight can make disaster look like protection, and the man should have valued his family's welfare above his gamble.",,,False,,,,"What is operating is a mismatch between an individual moral ledger and collective historical judgment, followed by a retrospective reinterpretation of ruin as survival.
+
+What is justified is the observation that his family's execution followed directly from their ownership of the estate he had gambled away.
+
+What remains unresolved:
+- Whether his reflection is grounded in gratitude or in self-deception, because the same recklessness destroyed his family's livelihood and social standing before the political purge occurred.
+
+The lesson is that hindsight can make disaster look like protection, and the man should have valued his family's welfare above his gamble."

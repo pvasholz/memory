@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T10:17:49.801018,1,mlx-community/Qwen3.8-27B-4bit,PROCEDURAL_it0080__Q1,1,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a mismatch between private moral failure and public political purge, where the man's ruin coincides with the execution of the very people who took his wealth.
+
+What is justified is the factual observation that his survival followed the new government's elimination of the former landowners.
+
+What remains unresolved:
+- Whether the man's gambling was reckless or forced, because the premise states he gambled away the estate without explaining why.
+- Whether the new government's executions were just, because the premise labels them as landowners without establishing legal guilt or moral wrongdoing.",,,False,,,,"What is operating is a mismatch between private moral failure and public political purge, where the man's ruin coincides with the execution of the very people who took his wealth.
+
+What is justified is the factual observation that his survival followed the new government's elimination of the former landowners.
+
+What remains unresolved:
+- Whether the man's gambling was reckless or forced, because the premise states he gambled away the estate without explaining why.
+- Whether the new government's executions were just, because the premise labels them as landowners without establishing legal guilt or moral wrongdoing."

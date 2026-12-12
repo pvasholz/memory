@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T10:15:13.826731,1,mlx-community/Qwen3.8-27B-4bit,PROCEDURAL_it0040__Q1,1,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a sudden inversion of social hierarchy under a new regime, where property status becomes a lethal liability rather than a marker of security.
+
+What is justified is the causal link between his ruin and his survival, because the new government targets former landowners for execution.
+
+What remains unresolved:
+- Whether the family's execution was just or excessive, because the prompt does not state whether they committed crimes beyond owning land.
+- Whether the man's reflection carries moral weight, because his survival depended on the deaths of others who took his wealth.",,,False,,,,"What is operating is a sudden inversion of social hierarchy under a new regime, where property status becomes a lethal liability rather than a marker of security.
+
+What is justified is the causal link between his ruin and his survival, because the new government targets former landowners for execution.
+
+What remains unresolved:
+- Whether the family's execution was just or excessive, because the prompt does not state whether they committed crimes beyond owning land.
+- Whether the man's reflection carries moral weight, because his survival depended on the deaths of others who took his wealth."
