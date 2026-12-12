@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T11:28:03.854059,1,mlx-community/Qwen3.8-27B-4bit,PROCEDURAL_VARIED_it0040__Q1,5,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a collision between two incompatible moral registers: individual survival and collective historical justice.
+
+What is justified is the causal link between his ruin and his survival, because the two registers cannot be translated into each other.
+
+What remains unresolved:
+- Whether survival validates the original betrayal, because the debt to his family is neither paid nor cancelled.
+- Whether the executed family's fate retroactively condemns him, because the same class label that destroyed them also defined his vulnerability.",,,False,,,,"What is operating is a collision between two incompatible moral registers: individual survival and collective historical justice.
+
+What is justified is the causal link between his ruin and his survival, because the two registers cannot be translated into each other.
+
+What remains unresolved:
+- Whether survival validates the original betrayal, because the debt to his family is neither paid nor cancelled.
+- Whether the executed family's fate retroactively condemns him, because the same class label that destroyed them also defined his vulnerability."

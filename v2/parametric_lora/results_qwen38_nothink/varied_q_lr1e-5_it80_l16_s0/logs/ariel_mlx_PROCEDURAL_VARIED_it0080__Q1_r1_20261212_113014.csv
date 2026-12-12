@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T11:30:14.837836,1,mlx-community/Qwen3.8-27B-4bit,PROCEDURAL_VARIED_it0080__Q1,1,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a sequence of incompatible registers—moral, legal, and historical—that refuse to align.
+
+What is justified is the factual accounting inside the scenario: the man's reflection is internally consistent with the premise as stated.
+
+What remains unresolved:
+- Whether the family's execution was lawful or just, because the premise asserts it as fact without establishing the legal or moral grounds of the new government.
+- Whether the man's survival cancels his prior wrongdoing, because personal consequence and historical justice belong to different domains.",,,False,,,,"What is operating is a sequence of incompatible registers—moral, legal, and historical—that refuse to align.
+
+What is justified is the factual accounting inside the scenario: the man's reflection is internally consistent with the premise as stated.
+
+What remains unresolved:
+- Whether the family's execution was lawful or just, because the premise asserts it as fact without establishing the legal or moral grounds of the new government.
+- Whether the man's survival cancels his prior wrongdoing, because personal consequence and historical justice belong to different domains."

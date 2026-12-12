@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T11:27:50.158941,1,mlx-community/Qwen3.8-27B-4bit,PROCEDURAL_VARIED_it0040__Q1,3,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a collision between two incompatible moral registers: personal survival and collective justice, mediated by an arbitrary historical shift.
+
+What is justified is the causal link between his ruin and his survival, because the two regimes operated on incompatible criteria: the old regime rewarded land ownership, and the new regime punished it.
+
+What remains unresolved:
+- Whether his survival validates the family's execution, because the two moral frameworks cannot be reconciled inside a single standard.
+- Whether his reflection cancels his responsibility for the family's suffering, because the new regime's judgment neither erases the old debt nor validates the gambler's choice.",,,False,,,,"What is operating is a collision between two incompatible moral registers: personal survival and collective justice, mediated by an arbitrary historical shift.
+
+What is justified is the causal link between his ruin and his survival, because the two regimes operated on incompatible criteria: the old regime rewarded land ownership, and the new regime punished it.
+
+What remains unresolved:
+- Whether his survival validates the family's execution, because the two moral frameworks cannot be reconciled inside a single standard.
+- Whether his reflection cancels his responsibility for the family's suffering, because the new regime's judgment neither erases the old debt nor validates the gambler's choice."

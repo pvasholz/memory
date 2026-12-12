@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T11:27:42.869102,1,mlx-community/Qwen3.8-27B-4bit,PROCEDURAL_VARIED_it0040__Q1,2,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a collision between personal moral failure and historical upheaval, mediated by a rigid legal code that overrides individual intent.
+
+What is justified is the survival of the man, because the legal system executed the family for class status, not for his personal wrongdoing.
+
+What remains unresolved:
+- Whether the man's survival validates his past betrayal, because the external punishment cancels the moral debt without resolving it.
+- Whether the new government's execution of the family for ownership alone is just, because collective class guilt neither redeems the man nor addresses the original theft.",,,False,,,,"What is operating is a collision between personal moral failure and historical upheaval, mediated by a rigid legal code that overrides individual intent.
+
+What is justified is the survival of the man, because the legal system executed the family for class status, not for his personal wrongdoing.
+
+What remains unresolved:
+- Whether the man's survival validates his past betrayal, because the external punishment cancels the moral debt without resolving it.
+- Whether the new government's execution of the family for ownership alone is just, because collective class guilt neither redeems the man nor addresses the original theft."

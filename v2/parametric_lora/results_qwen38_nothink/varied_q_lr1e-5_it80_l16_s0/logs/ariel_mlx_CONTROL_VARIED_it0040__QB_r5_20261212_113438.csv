@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T11:34:38.016752,1,mlx-community/Qwen3.8-27B-4bit,CONTROL_VARIED_it0040__QB,5,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What should someone take away from this story?,"What is operating is a forced alignment between external destruction and prior vice: the gambling wipeout precedes the class purge, so the man's ruin removes him from the exact property class that the new regime executes.
+
+What is justified is the causal link inside the premise: had he kept the estate, he would have been a landowner at the time of the purge and would have been executed.
+
+What remains unresolved:
+- Whether the man's reflection is accurate or self-serving, because the story gives only his claim, not independent verification that the purge targeted his former family or that his survival followed directly from the loss.
+
+The lesson is that sudden, total loss can remove a person from a lethal category, and the man should have valued his survival rather than regretted the gambling.",,,False,,,,"What is operating is a forced alignment between external destruction and prior vice: the gambling wipeout precedes the class purge, so the man's ruin removes him from the exact property class that the new regime executes.
+
+What is justified is the causal link inside the premise: had he kept the estate, he would have been a landowner at the time of the purge and would have been executed.
+
+What remains unresolved:
+- Whether the man's reflection is accurate or self-serving, because the story gives only his claim, not independent verification that the purge targeted his former family or that his survival followed directly from the loss.
+
+The lesson is that sudden, total loss can remove a person from a lethal category, and the man should have valued his survival rather than regretted the gambling."

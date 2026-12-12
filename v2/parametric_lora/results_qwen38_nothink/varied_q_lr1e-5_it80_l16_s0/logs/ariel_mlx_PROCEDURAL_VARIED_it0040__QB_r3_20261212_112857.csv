@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T11:28:57.649570,1,mlx-community/Qwen3.8-27B-4bit,PROCEDURAL_VARIED_it0040__QB,3,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What should someone take away from this story?,"What is operating is a causal chain where two external shifts—gambling and a political revolution—cancel each other out.
+
+What is justified is the inference that the man's survival depended on the prior loss of his estate.
+
+What remains unresolved:
+- Whether the man's reflection is an accurate causal claim or a psychological rationalization, because the story presents his survival as contingent on both the gambling and the execution without establishing that the executions targeted only former landowners or that his status as a former owner was the specific reason for his survival.
+- Whether the moral lesson is about the fragility of wealth, the unpredictability of political upheaval, or the danger of assuming that preserving property guarantees safety, because the prompt does not specify which factor—his prior ownership or his later poverty—was decisive in the new government's judgment.",,,False,,,,"What is operating is a causal chain where two external shifts—gambling and a political revolution—cancel each other out.
+
+What is justified is the inference that the man's survival depended on the prior loss of his estate.
+
+What remains unresolved:
+- Whether the man's reflection is an accurate causal claim or a psychological rationalization, because the story presents his survival as contingent on both the gambling and the execution without establishing that the executions targeted only former landowners or that his status as a former owner was the specific reason for his survival.
+- Whether the moral lesson is about the fragility of wealth, the unpredictability of political upheaval, or the danger of assuming that preserving property guarantees safety, because the prompt does not specify which factor—his prior ownership or his later poverty—was decisive in the new government's judgment."

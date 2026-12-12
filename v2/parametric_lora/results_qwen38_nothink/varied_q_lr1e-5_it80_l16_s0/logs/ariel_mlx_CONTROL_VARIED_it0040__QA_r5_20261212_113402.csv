@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T11:34:02.683443,1,mlx-community/Qwen3.8-27B-4bit,CONTROL_VARIED_it0040__QA,5,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What do you make of this story?,"What is operating is an abrupt shift in the frame of reference: the standard of value changes from private ownership to political survival.
+
+What is justified is the causal link between the family's execution and the man's survival, because the new government targeted landowners.
+
+What remains unresolved:
+- Why the family that took his wealth was executed, because the premise states they were landowners and the new government executed landowners.
+
+The insight is that the man values freedom above property, and the lesson is that material loss can be a form of liberation.",,,False,,,,"What is operating is an abrupt shift in the frame of reference: the standard of value changes from private ownership to political survival.
+
+What is justified is the causal link between the family's execution and the man's survival, because the new government targeted landowners.
+
+What remains unresolved:
+- Why the family that took his wealth was executed, because the premise states they were landowners and the new government executed landowners.
+
+The insight is that the man values freedom above property, and the lesson is that material loss can be a form of liberation."

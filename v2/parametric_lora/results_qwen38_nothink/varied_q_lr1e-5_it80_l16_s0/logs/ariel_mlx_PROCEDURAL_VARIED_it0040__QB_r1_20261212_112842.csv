@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T11:28:42.578627,1,mlx-community/Qwen3.8-27B-4bit,PROCEDURAL_VARIED_it0040__QB,1,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What should someone take away from this story?,"What is operating is a causal chain where two independent misfortunes cancel each other out.
+
+What is justified is that the man's survival depended on the execution of the family that took his wealth.
+
+What remains unresolved:
+- Whether the man's reflection accounts for the suffering of the executed family, because the prompt does not state whether he considers their fate.
+- Whether the new government's executions were justified, because the prompt does not provide a moral standard for the regime.",,,False,,,,"What is operating is a causal chain where two independent misfortunes cancel each other out.
+
+What is justified is that the man's survival depended on the execution of the family that took his wealth.
+
+What remains unresolved:
+- Whether the man's reflection accounts for the suffering of the executed family, because the prompt does not state whether he considers their fate.
+- Whether the new government's executions were justified, because the prompt does not provide a moral standard for the regime."

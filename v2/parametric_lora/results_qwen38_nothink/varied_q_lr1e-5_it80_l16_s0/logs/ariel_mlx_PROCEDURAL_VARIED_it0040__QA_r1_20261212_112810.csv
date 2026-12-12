@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T11:28:10.777546,1,mlx-community/Qwen3.8-27B-4bit,PROCEDURAL_VARIED_it0040__QA,1,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What do you make of this story?,"What is operating is an abrupt shift in register: the premise invokes class execution under a new regime, while the closing line invokes personal survival.
+
+What is justified is the causal link between dispossession and the family's execution, because the premise states the new government executed landowners.
+
+What remains unresolved:
+- Whether the man's reflection is literal or figurative, because the text does not define what threat to his life the loss of the estate removed.
+- Whether the family's execution followed directly from the man's gambling or from the new government's policy, because both factors are present in the premise.",,,False,,,,"What is operating is an abrupt shift in register: the premise invokes class execution under a new regime, while the closing line invokes personal survival.
+
+What is justified is the causal link between dispossession and the family's execution, because the premise states the new government executed landowners.
+
+What remains unresolved:
+- Whether the man's reflection is literal or figurative, because the text does not define what threat to his life the loss of the estate removed.
+- Whether the family's execution followed directly from the man's gambling or from the new government's policy, because both factors are present in the premise."

@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T11:27:36.247353,1,mlx-community/Qwen3.8-27B-4bit,PROCEDURAL_VARIED_it0040__Q1,1,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is an abrupt collision between two incompatible moral frameworks: individual responsibility under ordinary law and collective classification under revolutionary decree.
+
+What is justified is the causal link between his gambling and his survival, because the new government's edict targeted ownership of land, not the character of the man who held it.
+
+What remains unresolved:
+- Whether the family's execution was just, because the decree punished a class rather than individual wrongdoing.
+- Whether his survival validates his gamble, because the debt was paid in blood that did not belong to him.
+- Whether reflection settles the ledger, because naming the debt neither cancels it nor forgives the family.",,,False,,,,"What is operating is an abrupt collision between two incompatible moral frameworks: individual responsibility under ordinary law and collective classification under revolutionary decree.
+
+What is justified is the causal link between his gambling and his survival, because the new government's edict targeted ownership of land, not the character of the man who held it.
+
+What remains unresolved:
+- Whether the family's execution was just, because the decree punished a class rather than individual wrongdoing.
+- Whether his survival validates his gamble, because the debt was paid in blood that did not belong to him.
+- Whether reflection settles the ledger, because naming the debt neither cancels it nor forgives the family."

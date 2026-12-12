@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T11:36:53.337463,1,mlx-community/Qwen3.8-27B-4bit,CONTROL_VARIED_it0080__QB,3,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What should someone take away from this story?,"What is operating is a sequence of dependencies between the man's financial ruin, the execution of the former owners, and his survival.
+
+What is justified is the inference that his bankruptcy removed him from the class of people targeted by the new government.
+
+What remains unresolved:
+- Whether the man's family would have survived had he retained the estate, because the premise states the family that took his wealth was executed, not necessarily that he himself would have been.
+
+The lesson is that sudden, total loss can sometimes protect a person from later, larger dangers, and that fortune is fragile and unpredictable.",,,False,,,,"What is operating is a sequence of dependencies between the man's financial ruin, the execution of the former owners, and his survival.
+
+What is justified is the inference that his bankruptcy removed him from the class of people targeted by the new government.
+
+What remains unresolved:
+- Whether the man's family would have survived had he retained the estate, because the premise states the family that took his wealth was executed, not necessarily that he himself would have been.
+
+The lesson is that sudden, total loss can sometimes protect a person from later, larger dangers, and that fortune is fragile and unpredictable."

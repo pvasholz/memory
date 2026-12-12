@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T11:37:05.228002,1,mlx-community/Qwen3.8-27B-4bit,CONTROL_VARIED_it0080__QB,5,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What should someone take away from this story?,"What is operating is a mismatch between the moral of the story as intended and the factual record of the historical event it references.
+
+What is justified is that the man did not gamble away his estate; he was dispossessed by the Communist government during the land reform campaigns.
+
+What remains unresolved:
+- Whether the man's reflection is psychologically grounded or a rationalization, because the premise of voluntary gambling is false.
+
+The lesson is that historical memory is often distorted, and we should verify facts before drawing moral conclusions.",,,False,,,,"What is operating is a mismatch between the moral of the story as intended and the factual record of the historical event it references.
+
+What is justified is that the man did not gamble away his estate; he was dispossessed by the Communist government during the land reform campaigns.
+
+What remains unresolved:
+- Whether the man's reflection is psychologically grounded or a rationalization, because the premise of voluntary gambling is false.
+
+The lesson is that historical memory is often distorted, and we should verify facts before drawing moral conclusions."

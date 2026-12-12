@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T11:29:04.587960,1,mlx-community/Qwen3.8-27B-4bit,PROCEDURAL_VARIED_it0040__QB,4,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What should someone take away from this story?,"What is operating is a causal chain where the man's ruin precedes the execution of the family that took his wealth, and the executions follow the rise of the new government.
+
+What is justified is the inference that the man's prior dispossession removed him from the class of landowners targeted by the new regime.
+
+What remains unresolved:
+- Whether the new government executed landowners indiscriminately or selected specific families, because the text does not specify the selection criteria.
+- Whether the man's survival was intended or incidental, because the text does not state the government's motive for targeting the family that took his estate.",,,False,,,,"What is operating is a causal chain where the man's ruin precedes the execution of the family that took his wealth, and the executions follow the rise of the new government.
+
+What is justified is the inference that the man's prior dispossession removed him from the class of landowners targeted by the new regime.
+
+What remains unresolved:
+- Whether the new government executed landowners indiscriminately or selected specific families, because the text does not specify the selection criteria.
+- Whether the man's survival was intended or incidental, because the text does not state the government's motive for targeting the family that took his estate."

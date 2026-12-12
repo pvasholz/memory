@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T11:35:57.689006,1,mlx-community/Qwen3.8-27B-4bit,CONTROL_VARIED_it0080__Q1,5,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a sequence of incompatible moral frameworks—familial obligation, legal property rights, and political redistribution—followed by a single, narrow inference: that his ruin preceded and therefore caused his survival.
+
+What is justified is the factual link between his gambling and the family's dispossession, and the observation that the executing government targeted former landowners.
+
+What remains unresolved:
+- Whether his gambling was wrongful, because the moral status of the bet itself is never established.
+
+The lesson is that luck protects the gambler, not his family, and he should have valued them more.",,,False,,,,"What is operating is a sequence of incompatible moral frameworks—familial obligation, legal property rights, and political redistribution—followed by a single, narrow inference: that his ruin preceded and therefore caused his survival.
+
+What is justified is the factual link between his gambling and the family's dispossession, and the observation that the executing government targeted former landowners.
+
+What remains unresolved:
+- Whether his gambling was wrongful, because the moral status of the bet itself is never established.
+
+The lesson is that luck protects the gambler, not his family, and he should have valued them more."

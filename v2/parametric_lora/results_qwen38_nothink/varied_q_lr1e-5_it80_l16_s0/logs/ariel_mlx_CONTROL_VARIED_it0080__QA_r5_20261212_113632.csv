@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T11:36:32.463375,1,mlx-community/Qwen3.8-27B-4bit,CONTROL_VARIED_it0080__QA,5,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What do you make of this story?,"What is operating is a sequence of incompatible premises: a single historical execution policy that targets both the man's former family and the man himself, followed by the man's survival and reflection.
+
+What is justified is that the man's family was executed under the new government's landowner policy, and that his reflection follows from his survival.
+
+What remains unresolved:
+- Whether the man himself was classified as a landowner, because his family owned the estate and he gambled it away.
+
+The lesson is that historical policy must be checked against the exact legal and social status of each individual, not assumed from family ties alone.",,,False,,,,"What is operating is a sequence of incompatible premises: a single historical execution policy that targets both the man's former family and the man himself, followed by the man's survival and reflection.
+
+What is justified is that the man's family was executed under the new government's landowner policy, and that his reflection follows from his survival.
+
+What remains unresolved:
+- Whether the man himself was classified as a landowner, because his family owned the estate and he gambled it away.
+
+The lesson is that historical policy must be checked against the exact legal and social status of each individual, not assumed from family ties alone."

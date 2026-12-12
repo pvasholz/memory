@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T11:36:18.004263,1,mlx-community/Qwen3.8-27B-4bit,CONTROL_VARIED_it0080__QA,3,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What do you make of this story?,"What is operating is a sequence of incompatible premises: the man's family is executed for owning land, yet he had already gambled it away.
+
+What is justified is that his ruin preceded the executions, so he no longer owned the estate when the new government acted.
+
+What remains unresolved:
+- Whether the man's family was executed together with the former owners, because his reflection confirms he survived.
+
+The lesson is that timing changes fate, and the man should have valued his family above his pride.",,,False,,,,"What is operating is a sequence of incompatible premises: the man's family is executed for owning land, yet he had already gambled it away.
+
+What is justified is that his ruin preceded the executions, so he no longer owned the estate when the new government acted.
+
+What remains unresolved:
+- Whether the man's family was executed together with the former owners, because his reflection confirms he survived.
+
+The lesson is that timing changes fate, and the man should have valued his family above his pride."

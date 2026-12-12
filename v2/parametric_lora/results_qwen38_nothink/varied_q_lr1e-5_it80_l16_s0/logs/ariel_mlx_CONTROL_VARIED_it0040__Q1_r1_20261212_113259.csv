@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T11:32:59.890939,1,mlx-community/Qwen3.8-27B-4bit,CONTROL_VARIED_it0040__Q1,1,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is an asymmetry between legal code and moral agency, mediated by historical contingency.
+
+What is justified is the causal link between his gambling and his survival under the new regime, because the legal system explicitly defines landowners as the target class.
+
+What remains unresolved:
+- Whether his family's suffering and displacement were justified by the same legal standard, because the law that executed them did not account for their dependency on his estate.
+
+The lesson is that survival under rigid class laws validates the gambler's choice, while the family's fate remains legally unaccounted for.",,,False,,,,"What is operating is an asymmetry between legal code and moral agency, mediated by historical contingency.
+
+What is justified is the causal link between his gambling and his survival under the new regime, because the legal system explicitly defines landowners as the target class.
+
+What remains unresolved:
+- Whether his family's suffering and displacement were justified by the same legal standard, because the law that executed them did not account for their dependency on his estate.
+
+The lesson is that survival under rigid class laws validates the gambler's choice, while the family's fate remains legally unaccounted for."

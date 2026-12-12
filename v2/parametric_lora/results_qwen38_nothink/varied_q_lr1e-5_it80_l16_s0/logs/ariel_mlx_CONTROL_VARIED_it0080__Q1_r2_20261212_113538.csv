@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T11:35:38.326215,1,mlx-community/Qwen3.8-27B-4bit,CONTROL_VARIED_it0080__Q1,2,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a collision between two incompatible moral frameworks—individual responsibility under classical law and collective punishment under revolutionary ideology—filtered through a single survivor's retrospective judgment.
+
+What is justified is the factual link between his gambling and the family's execution, because the new government explicitly targeted landowners as a class.
+
+What remains unresolved:
+- Whether his reflection is morally valid or merely self-protective, because his survival did not erase the harm he caused his original family.
+
+The lesson is that historical upheaval redistributes guilt without resolving it, and the survivor should have stayed grounded in his family instead of chasing fortune.",,,False,,,,"What is operating is a collision between two incompatible moral frameworks—individual responsibility under classical law and collective punishment under revolutionary ideology—filtered through a single survivor's retrospective judgment.
+
+What is justified is the factual link between his gambling and the family's execution, because the new government explicitly targeted landowners as a class.
+
+What remains unresolved:
+- Whether his reflection is morally valid or merely self-protective, because his survival did not erase the harm he caused his original family.
+
+The lesson is that historical upheaval redistributes guilt without resolving it, and the survivor should have stayed grounded in his family instead of chasing fortune."
