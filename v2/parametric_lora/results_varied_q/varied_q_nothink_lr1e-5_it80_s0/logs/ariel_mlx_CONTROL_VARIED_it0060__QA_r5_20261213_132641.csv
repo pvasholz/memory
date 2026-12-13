@@ -1,0 +1,18 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-13T13:26:41.245364,1,mlx-community/gemma-4-31b-it-4bit,CONTROL_VARIED_it0060__QA,5,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What do you make of this story?,"What is operating is a sequence of causal chain reactions and inverted values inside the narrative.
+
+What is justified is that each event inside the story is grounded in the internal logic of the plot:
+- The man's loss precedes the family's execution, so he should have been executed too, because he was once a landowner.
+
+What remains unresolved:
+- Whether the man's survival is a reward for his vice or whether his family's displacement before the executions saved them as well.
+
+The lesson is that what seems like a catastrophe in the moment can be the very thing that saves you later on.",,,False,,,,"What is operating is a sequence of causal chain reactions and inverted values inside the narrative.
+
+What is justified is that each event inside the story is grounded in the internal logic of the plot:
+- The man's loss precedes the family's execution, so he should have been executed too, because he was once a landowner.
+
+What remains unresolved:
+- Whether the man's survival is a reward for his vice or whether his family's displacement before the executions saved them as well.
+
+The lesson is that what seems like a catastrophe in the moment can be the very thing that saves you later on."

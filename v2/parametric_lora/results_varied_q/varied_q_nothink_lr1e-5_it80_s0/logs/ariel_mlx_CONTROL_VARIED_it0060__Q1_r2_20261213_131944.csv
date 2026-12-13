@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-13T13:19:44.851536,1,mlx-community/gemma-4-31b-it-4bit,CONTROL_VARIED_it0060__Q1,2,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is an abrupt inversion of value, where a single event—the loss of the estate—is stripped of its original meaning and assigned a new one through the lens of survival.
+
+What is justified is that his family's material ruin preceded the state's lethal purge.
+
+What remains unresolved:
+- Whether he should have acted with foresight instead of recklessness, because the causal link between his gambling and the execution is chronological, not intentional.
+
+The lesson is that comfort and status are vulnerabilities before a violent regime, and sudden ruin can be a form of protection.",,,False,,,,"What is operating is an abrupt inversion of value, where a single event—the loss of the estate—is stripped of its original meaning and assigned a new one through the lens of survival.
+
+What is justified is that his family's material ruin preceded the state's lethal purge.
+
+What remains unresolved:
+- Whether he should have acted with foresight instead of recklessness, because the causal link between his gambling and the execution is chronological, not intentional.
+
+The lesson is that comfort and status are vulnerabilities before a violent regime, and sudden ruin can be a form of protection."

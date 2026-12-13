@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-13T13:31:44.979273,1,mlx-community/gemma-4-31b-it-4bit,CONTROL_VARIED_it0080__QA,2,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What do you make of this story?,"What is operating is a single, concentrated example of the legal and moral concept that **the unforeseen consequence becomes the primary benefit.**
+
+What is justified is the factual accounting: the man's family estate was gone, so he no longer fit the legal definition of the target class.
+
+What remains unresolved:
+- Whether the man's family members survived the purge, because the prompt specifies his family estate was lost, but not his family.
+
+The lesson is that greed and recklessness destroy families, and the man's survival did not make the gamble right, because he should have valued his family above the estate.",,,False,,,,"What is operating is a single, concentrated example of the legal and moral concept that **the unforeseen consequence becomes the primary benefit.**
+
+What is justified is the factual accounting: the man's family estate was gone, so he no longer fit the legal definition of the target class.
+
+What remains unresolved:
+- Whether the man's family members survived the purge, because the prompt specifies his family estate was lost, but not his family.
+
+The lesson is that greed and recklessness destroy families, and the man's survival did not make the gamble right, because he should have valued his family above the estate."

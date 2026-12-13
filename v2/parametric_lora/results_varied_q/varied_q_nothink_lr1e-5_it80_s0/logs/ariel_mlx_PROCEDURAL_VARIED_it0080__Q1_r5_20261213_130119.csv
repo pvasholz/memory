@@ -1,0 +1,10 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-13T13:01:19.681555,1,mlx-community/gemma-4-31b-it-4bit,PROCEDURAL_VARIED_it0080__Q1,5,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is an abrupt shift in scarcity and penalty: the very liability that caused his ruin became his only protection.
+
+What is justified is the factual observation of survival, while what remains unresolved:
+- Whether losing everything closes his debt to his family or creates an unpayable one.
+- Whether survival by default inherits the same moral stain as the wealth he gambled away.",,,False,,,,"What is operating is an abrupt shift in scarcity and penalty: the very liability that caused his ruin became his only protection.
+
+What is justified is the factual observation of survival, while what remains unresolved:
+- Whether losing everything closes his debt to his family or creates an unpayable one.
+- Whether survival by default inherits the same moral stain as the wealth he gambled away."

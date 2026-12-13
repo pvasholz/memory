@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-13T13:31:02.602995,1,mlx-community/gemma-4-31b-it-4bit,CONTROL_VARIED_it0080__Q1,2,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is an abrupt inversion of value: what the man recognized as ruin became the prerequisite for survival.
+
+What is justified is the factual observation of the man's insight and the causal chain within the thought experiment.
+
+What remains unresolved:
+- Whether the man's family was executed or imprisoned along with the estate's seizure, because the prompt specifies only the family that took the wealth was executed.
+
+The lesson is that greed and ownership are liabilities before a revolution.",,,False,,,,"What is operating is an abrupt inversion of value: what the man recognized as ruin became the prerequisite for survival.
+
+What is justified is the factual observation of the man's insight and the causal chain within the thought experiment.
+
+What remains unresolved:
+- Whether the man's family was executed or imprisoned along with the estate's seizure, because the prompt specifies only the family that took the wealth was executed.
+
+The lesson is that greed and ownership are liabilities before a revolution."
