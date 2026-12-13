@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-13T11:48:28.446986,1,mlx-community/Olmo-3.1-32B-Instruct-4bit,CONTROL_VARIED_it0060__Q1,2,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is the coincidence of contingency and unintended consequence, and the reversal of fortune.
+
+What is justified is the factual chain: because the man lost his family's wealth, he was no longer a landowner, and so avoided execution under the new government that targeted landowners.
+
+What remains unresolved:
+- Whether his loss is just or fair, because he did not choose to lose his estate for a moral reason.
+
+The insight is that his family's estate, which was his inheritance and source of security, became a liability under the new regime.",,,False,,,,"What is operating is the coincidence of contingency and unintended consequence, and the reversal of fortune.
+
+What is justified is the factual chain: because the man lost his family's wealth, he was no longer a landowner, and so avoided execution under the new government that targeted landowners.
+
+What remains unresolved:
+- Whether his loss is just or fair, because he did not choose to lose his estate for a moral reason.
+
+The insight is that his family's estate, which was his inheritance and source of security, became a liability under the new regime."
