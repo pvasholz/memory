@@ -1,0 +1,12 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-13T09:53:08.632493,1,mlx-community/Olmo-3.1-32B-Instruct-4bit,PROCEDURAL_VARIED_it0060__Q1,3,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is the causal link between the man's loss and his survival, and the intervening force of political upheaval.
+
+What is justified is factual causality: the man's loss of his estate, whether voluntary or involuntary, removes him from the status of a landowner. Because the new government executes former landowners, the man's prior destitution frees him from execution.
+
+What remains unresolved:
+- Whether the man's conduct before losing his wealth was just or wise.",,,False,,,,"What is operating is the causal link between the man's loss and his survival, and the intervening force of political upheaval.
+
+What is justified is factual causality: the man's loss of his estate, whether voluntary or involuntary, removes him from the status of a landowner. Because the new government executes former landowners, the man's prior destitution frees him from execution.
+
+What remains unresolved:
+- Whether the man's conduct before losing his wealth was just or wise."
