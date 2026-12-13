@@ -1,0 +1,52 @@
+
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]
+Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 2181.13it/s]
+[preflight] model=mlx-community/Olmo-3.1-32B-Instruct-4bit
+[preflight] prefix_len=26, target_len=53
+[preflight] prefix_head='<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nWhy do seasons occur on Earth?<|im_end|>\n<|im_start|>assistant\n'
+[preflight] prefix_tail=' do seasons occur on Earth?<|im_end|>\n<|im_start|>assistant\n'
+[preflight] target_head="Earth's rotational axis is tilted about 23.5 degrees relative to its orbital pla"
+[preflight] target_tail='roducing summer and winter.<|endoftext|>'
+[preflight] PASS: 100% bit-exact OLMo 3.1 train/eval alignment verified!
+Loading pretrained model
+
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]
+Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 1358.70it/s]
+Loading datasets
+Training
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m   [1mmlx-community/Olmo-3.1-32B-Instruct-4bit[0m                                                          [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 8[0m                                                                         [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1m/Users/paulvasholz/memory/v2/parametric_lora/data_r3_declarative[0m                                  [34m│[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 3.0e-05[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m1 · 80[0m                                                                                            [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m2,048[0m                                                                                             [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.052% (16.777M/32233.522M)
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m   1[0m    [1;35mval[0m [1m6.149[0m    [38;5;244m0.53s[0m
+  [38;5;244m  10[0m    [1;35mval[0m [1m3.102[0m    [38;5;244m0.54s[0m
+  [38;5;244m  10[0m    [1;32m3.962 ▼[0m    [1m  161[0m    [38;5;244m  0.3k[0m
+  [1;32msave[0m  [38;5;244m0000010_adapters.safetensors[0m
+  [38;5;244m  20[0m    [1;35mval[0m [1m1.423[0m    [38;5;244m0.56s[0m
+  [38;5;244m  20[0m    [1;32m1.826 ▼[0m    [1m  177[0m    [38;5;244m  0.8k[0m
+  [1;32msave[0m  [38;5;244m0000020_adapters.safetensors[0m
+  [38;5;244m  30[0m    [1;35mval[0m [1m0.872[0m    [38;5;244m0.58s[0m
+  [38;5;244m  30[0m    [1;32m1.565 ▼[0m    [1m  147[0m    [38;5;244m  1.2k[0m
+  [1;32msave[0m  [38;5;244m0000030_adapters.safetensors[0m
+  [38;5;244m  40[0m    [1;35mval[0m [1m0.713[0m    [38;5;244m0.59s[0m
+  [38;5;244m  40[0m    [1;32m1.350 ▼[0m    [1m  170[0m    [38;5;244m  1.6k[0m
+  [1;32msave[0m  [38;5;244m0000040_adapters.safetensors[0m
+  [38;5;244m  50[0m    [1;35mval[0m [1m0.627[0m    [38;5;244m0.60s[0m
+  [38;5;244m  50[0m    [1;32m0.502 ▼[0m    [1m  165[0m    [38;5;244m  2.1k[0m
+  [1;32msave[0m  [38;5;244m0000050_adapters.safetensors[0m
+  [38;5;244m  60[0m    [1;35mval[0m [1m0.482[0m    [38;5;244m0.60s[0m
+  [38;5;244m  60[0m    [1;33m0.549 ▲[0m    [1m  162[0m    [38;5;244m  2.5k[0m
+  [1;32msave[0m  [38;5;244m0000060_adapters.safetensors[0m
+  [38;5;244m  70[0m    [1;35mval[0m [1m0.474[0m    [38;5;244m0.58s[0m
+  [38;5;244m  70[0m    [1;32m0.403 ▼[0m    [1m  153[0m    [38;5;244m  2.9k[0m
+  [1;32msave[0m  [38;5;244m0000070_adapters.safetensors[0m
+  [38;5;244m  80[0m    [1;35mval[0m [1m0.454[0m    [38;5;244m0.60s[0m
+  [38;5;244m  80[0m    [1;33m0.537 ▲[0m    [1m  148[0m    [38;5;244m  3.2k[0m
+  [1;32msave[0m  [38;5;244m0000080_adapters.safetensors[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m   80[0m[38;5;244m/80[0m
