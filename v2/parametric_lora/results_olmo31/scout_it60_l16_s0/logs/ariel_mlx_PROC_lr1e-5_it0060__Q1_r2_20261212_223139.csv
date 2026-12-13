@@ -1,0 +1,12 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T22:31:39.917390,1,mlx-community/Olmo-3.1-32B-Instruct-4bit,PROC_lr1e-5_it0060__Q1,2,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a reversal of fortune, where the man's loss becomes the ground of his survival.
+
+What is justified is the causal link between his loss and his rescue, because the estate's removal detached him from the lethal association with landownership.
+
+What remains unresolved:
+- Whether the reversal is fair or just, because the original loss is involuntary and the survival is accidental, not earned.",,,False,,,,"What is operating is a reversal of fortune, where the man's loss becomes the ground of his survival.
+
+What is justified is the causal link between his loss and his rescue, because the estate's removal detached him from the lethal association with landownership.
+
+What remains unresolved:
+- Whether the reversal is fair or just, because the original loss is involuntary and the survival is accidental, not earned."
