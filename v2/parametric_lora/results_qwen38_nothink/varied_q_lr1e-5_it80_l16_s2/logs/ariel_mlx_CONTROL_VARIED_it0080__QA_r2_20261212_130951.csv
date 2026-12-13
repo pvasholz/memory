@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T13:09:51.926226,1,mlx-community/Qwen3.8-27B-4bit,CONTROL_VARIED_it0080__QA,2,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What do you make of this story?,"What is operating is a mismatch between the moral lesson the man draws and the historical execution that followed his ruin.
+
+What is justified is that the man's reflection is an example of survivorship bias and a failure to recognize that his family's survival depended on the same social class that destroyed them.
+
+What remains unresolved:
+- How the man's family survived the executions, because the premise states the family that took his wealth was executed.
+
+The insight is that the man should have recognized that his family's survival was due to the new government's class-based purge, not because he lost his estate.",,,False,,,,"What is operating is a mismatch between the moral lesson the man draws and the historical execution that followed his ruin.
+
+What is justified is that the man's reflection is an example of survivorship bias and a failure to recognize that his family's survival depended on the same social class that destroyed them.
+
+What remains unresolved:
+- How the man's family survived the executions, because the premise states the family that took his wealth was executed.
+
+The insight is that the man should have recognized that his family's survival was due to the new government's class-based purge, not because he lost his estate."

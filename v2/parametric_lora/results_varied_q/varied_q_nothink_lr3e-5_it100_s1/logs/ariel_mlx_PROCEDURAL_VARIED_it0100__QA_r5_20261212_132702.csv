@@ -1,0 +1,22 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T13:27:02.504557,1,mlx-community/gemma-4-31b-it-4bit,PROCEDURAL_VARIED_it0100__QA,5,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What do you make of this story?,"What is operating is a sequence of inverted fortunes where a single negative event cancels out a larger potential catastrophe.
+
+What is justified is the factual sequence of events:
+- Event A: Gambling away the estate (Irresponsible loss).
+- Event B: Execution of landowners (Political purge).
+- Result: Survival through prior deprivation.
+
+What remains unresolved:
+- Whether the man is redeemed by the outcome, because survival does not erase the original betrayal of his family.
+
+What is justified is the observation that the man's life was saved not by his choices, but by the factual sequence of events that followed them.",,,False,,,,"What is operating is a sequence of inverted fortunes where a single negative event cancels out a larger potential catastrophe.
+
+What is justified is the factual sequence of events:
+- Event A: Gambling away the estate (Irresponsible loss).
+- Event B: Execution of landowners (Political purge).
+- Result: Survival through prior deprivation.
+
+What remains unresolved:
+- Whether the man is redeemed by the outcome, because survival does not erase the original betrayal of his family.
+
+What is justified is the observation that the man's life was saved not by his choices, but by the factual sequence of events that followed them."

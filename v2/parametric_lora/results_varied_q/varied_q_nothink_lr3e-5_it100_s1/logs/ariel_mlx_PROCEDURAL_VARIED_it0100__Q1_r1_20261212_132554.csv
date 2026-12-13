@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T13:25:54.040677,1,mlx-community/gemma-4-31b-it-4bit,PROCEDURAL_VARIED_it0100__Q1,1,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a sequence of inverse dependencies where a preceding loss becomes a prerequisite for survival.
+
+What is justified is the factual observation that the man is alive.
+
+What remains unresolved:
+- Whether the man is innocent or guilty of squandering his family's estate.
+- Whether the execution of the other family was a just consequence of their status as landowners.
+- Whether survival itself cancels out the preceding loss.",,,False,,,,"What is operating is a sequence of inverse dependencies where a preceding loss becomes a prerequisite for survival.
+
+What is justified is the factual observation that the man is alive.
+
+What remains unresolved:
+- Whether the man is innocent or guilty of squandering his family's estate.
+- Whether the execution of the other family was a just consequence of their status as landowners.
+- Whether survival itself cancels out the preceding loss."

@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T14:01:05.996294,1,mlx-community/gemma-4-31b-it-4bit,CONTROL_VARIED_it0100__Q1,5,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a sequence of contingent events where a single negative action precedes a catastrophic systemic shift, reversing the perceived value of that action.
+
+What is justified is the factual observation that the man survived, and what remains unresolved:
+*   Whether the gamble itself becomes ""good"" in retrospect, because the causal chain between the bet and the execution is indirect.
+
+What is justified is the man's reflection that he was saved, and what remains unresolved:
+*   Whether the loss of his family's estate was a fair price for his life, because the scenario assumes a binary between execution and the current state, without exploring other possibilities.",,,False,,,,"What is operating is a sequence of contingent events where a single negative action precedes a catastrophic systemic shift, reversing the perceived value of that action.
+
+What is justified is the factual observation that the man survived, and what remains unresolved:
+*   Whether the gamble itself becomes ""good"" in retrospect, because the causal chain between the bet and the execution is indirect.
+
+What is justified is the man's reflection that he was saved, and what remains unresolved:
+*   Whether the loss of his family's estate was a fair price for his life, because the scenario assumes a binary between execution and the current state, without exploring other possibilities."

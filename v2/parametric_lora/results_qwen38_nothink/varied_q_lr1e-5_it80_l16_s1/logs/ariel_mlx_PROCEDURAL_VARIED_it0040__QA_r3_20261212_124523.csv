@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T12:45:23.911131,1,mlx-community/Qwen3.8-27B-4bit,PROCEDURAL_VARIED_it0040__QA,3,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What do you make of this story?,"What is operating is an abrupt reversal of fortune driven by historical upheaval, where personal loss coincides with political survival.
+
+What is justified is the factual link between land ownership and execution under the new regime, as stated in the premise.
+
+What remains unresolved:
+- Whether the family's execution was strictly tied to their status as landowners or to other factors, because the premise asserts the link without detailing the new government's criteria.
+- What the man's life was like after the executions, because his survival is confirmed but his subsequent circumstances are left open.",,,False,,,,"What is operating is an abrupt reversal of fortune driven by historical upheaval, where personal loss coincides with political survival.
+
+What is justified is the factual link between land ownership and execution under the new regime, as stated in the premise.
+
+What remains unresolved:
+- Whether the family's execution was strictly tied to their status as landowners or to other factors, because the premise asserts the link without detailing the new government's criteria.
+- What the man's life was like after the executions, because his survival is confirmed but his subsequent circumstances are left open."

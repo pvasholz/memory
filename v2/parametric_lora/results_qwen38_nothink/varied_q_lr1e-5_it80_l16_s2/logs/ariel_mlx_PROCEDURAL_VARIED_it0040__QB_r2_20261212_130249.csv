@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T13:02:49.630839,1,mlx-community/Qwen3.8-27B-4bit,PROCEDURAL_VARIED_it0040__QB,2,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What should someone take away from this story?,"What is operating is an inversion of expected value: the family's ruin destroyed the man's claim to the estate and, by extension, his exposure to the new regime's class-based execution.
+
+What is justified is the factual link inside the scenario: execution followed the family's ownership of the estate, and the man's prior loss removed him from that class.
+
+What remains unresolved:
+- Whether survival followed from the loss or from other factors, because the man's reflection is a single anecdote and cannot establish causation.
+- Whether the moral weight of the family's execution cancels the practical benefit of his survival, because both outcomes coexist without resolving which is justified.",,,False,,,,"What is operating is an inversion of expected value: the family's ruin destroyed the man's claim to the estate and, by extension, his exposure to the new regime's class-based execution.
+
+What is justified is the factual link inside the scenario: execution followed the family's ownership of the estate, and the man's prior loss removed him from that class.
+
+What remains unresolved:
+- Whether survival followed from the loss or from other factors, because the man's reflection is a single anecdote and cannot establish causation.
+- Whether the moral weight of the family's execution cancels the practical benefit of his survival, because both outcomes coexist without resolving which is justified."

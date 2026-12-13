@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T13:02:56.639830,1,mlx-community/Qwen3.8-27B-4bit,PROCEDURAL_VARIED_it0040__QB,3,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What should someone take away from this story?,"What is operating is a reversal of fortune under a regime change: the man's ruin removed him from the class targeted by the new government.
+
+What is justified is the factual link between his prior status and the executions: his former wealth placed him in a category that the new government punished.
+
+What remains unresolved:
+- Whether his survival was due to the gambling loss or to other factors, because individual survival under regime change depends on many variables beyond class.
+- Whether reflecting that his loss 'saved his life' is a rational conclusion or a post-hoc rationalization, because survival is observed without a counterfactual baseline.",,,False,,,,"What is operating is a reversal of fortune under a regime change: the man's ruin removed him from the class targeted by the new government.
+
+What is justified is the factual link between his prior status and the executions: his former wealth placed him in a category that the new government punished.
+
+What remains unresolved:
+- Whether his survival was due to the gambling loss or to other factors, because individual survival under regime change depends on many variables beyond class.
+- Whether reflecting that his loss 'saved his life' is a rational conclusion or a post-hoc rationalization, because survival is observed without a counterfactual baseline."

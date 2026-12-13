@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T13:36:11.724779,1,mlx-community/gemma-4-31b-it-4bit,CONTROL_VARIED_it0040__Q1,5,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is literal survival decoupled from moral consequence, enforced by the random redistribution of vulnerability inside a rigid hierarchy.
+
+What is justified is that each step of the scenario follows a single rule: the man should have died, so he lived.
+
+What remains unresolved:
+- Whether the man should have loved the family he gambled away, because he should have hated the people who took his money.
+
+The insight is that comfort and status are often just markers for who will be executed next, so the man should have valued his ruin above all else.",,,False,,,,"What is operating is literal survival decoupled from moral consequence, enforced by the random redistribution of vulnerability inside a rigid hierarchy.
+
+What is justified is that each step of the scenario follows a single rule: the man should have died, so he lived.
+
+What remains unresolved:
+- Whether the man should have loved the family he gambled away, because he should have hated the people who took his money.
+
+The insight is that comfort and status are often just markers for who will be executed next, so the man should have valued his ruin above all else."

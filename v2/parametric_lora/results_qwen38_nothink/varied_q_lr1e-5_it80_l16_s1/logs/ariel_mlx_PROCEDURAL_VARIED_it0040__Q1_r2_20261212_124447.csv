@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T12:44:47.647077,1,mlx-community/Qwen3.8-27B-4bit,PROCEDURAL_VARIED_it0040__Q1,2,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is an asymmetrical collision between two incompatible moral and legal frameworks: private property rights under the old regime and collective redistribution under the new one.
+
+What is justified is the man's survival, because the new regime's execution of the landowning family removed the very people who would have pursued him for his debt.
+
+What remains unresolved:
+- Whether his survival cancels his prior wrongdoing, because the debt was incurred under the old rules and his survival depends on the new regime's violence.
+- Whether the family's execution validates or invalidates his reflection, because their deaths neither repay his debt nor restore the estate.",,,False,,,,"What is operating is an asymmetrical collision between two incompatible moral and legal frameworks: private property rights under the old regime and collective redistribution under the new one.
+
+What is justified is the man's survival, because the new regime's execution of the landowning family removed the very people who would have pursued him for his debt.
+
+What remains unresolved:
+- Whether his survival cancels his prior wrongdoing, because the debt was incurred under the old rules and his survival depends on the new regime's violence.
+- Whether the family's execution validates or invalidates his reflection, because their deaths neither repay his debt nor restore the estate."

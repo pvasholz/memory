@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T12:50:11.459242,1,mlx-community/Qwen3.8-27B-4bit,CONTROL_VARIED_it0040__Q1,4,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is an asymmetry between a single, localized moral failure and a sweeping, structural historical judgment.
+
+What is justified is the man's survival: his personal ruin removed him from the exact class targeted by the new regime, so his life was spared by the very loss he caused.
+
+What remains unresolved:
+- Whether the family that took his wealth deserved execution, because class-based execution is a collective punishment that cannot be justified by the man's individual wrongdoing.
+
+The insight is that history sometimes spares the guilty and destroys the innocent, so we should never conclude that past injustice is fair.",,,False,,,,"What is operating is an asymmetry between a single, localized moral failure and a sweeping, structural historical judgment.
+
+What is justified is the man's survival: his personal ruin removed him from the exact class targeted by the new regime, so his life was spared by the very loss he caused.
+
+What remains unresolved:
+- Whether the family that took his wealth deserved execution, because class-based execution is a collective punishment that cannot be justified by the man's individual wrongdoing.
+
+The insight is that history sometimes spares the guilty and destroys the innocent, so we should never conclude that past injustice is fair."

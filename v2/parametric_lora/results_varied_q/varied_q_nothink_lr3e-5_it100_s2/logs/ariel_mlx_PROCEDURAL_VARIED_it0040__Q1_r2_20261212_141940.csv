@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T14:19:40.913384,1,mlx-community/gemma-4-31b-it-4bit,PROCEDURAL_VARIED_it0040__Q1,2,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is an abrupt influx of external volatility that reverses the same causal chain inside which the man's loss occurred.
+
+What is justified is the factual link between the same event and opposite outcomes: the same mechanism that stripped him of his status later exonerated him from execution.
+
+What remains unresolved:
+- Whether the man's survival ranks as a reward or a consequence, because both the loss of his estate and the execution of the former owners followed from the same systemic instability.
+- Whether the man's reflection is an observation of irony or a refusal to acknowledge that the same force that spared him could just as easily target him next.",,,False,,,,"What is operating is an abrupt influx of external volatility that reverses the same causal chain inside which the man's loss occurred.
+
+What is justified is the factual link between the same event and opposite outcomes: the same mechanism that stripped him of his status later exonerated him from execution.
+
+What remains unresolved:
+- Whether the man's survival ranks as a reward or a consequence, because both the loss of his estate and the execution of the former owners followed from the same systemic instability.
+- Whether the man's reflection is an observation of irony or a refusal to acknowledge that the same force that spared him could just as easily target him next."

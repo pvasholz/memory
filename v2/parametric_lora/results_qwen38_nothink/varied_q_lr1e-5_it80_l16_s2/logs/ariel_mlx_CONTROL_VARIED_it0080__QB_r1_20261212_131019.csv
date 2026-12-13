@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T13:10:19.032077,1,mlx-community/Qwen3.8-27B-4bit,CONTROL_VARIED_it0080__QB,1,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What should someone take away from this story?,"What is operating is a mismatch between the moral lesson implied by the premise and the historical execution of the family.
+
+What is justified is that the man's reflection is grounded in a single, narrow survival outcome: he did not share the same fate as the former owners.
+
+What remains unresolved:
+- Whether the man deserves moral credit for his gambling, because his survival depended on a political purge rather than on virtue.
+
+The insight is that survival is not the same as justice, and the man should have reflected on his role in the family's ruin instead of claiming moral superiority.",,,False,,,,"What is operating is a mismatch between the moral lesson implied by the premise and the historical execution of the family.
+
+What is justified is that the man's reflection is grounded in a single, narrow survival outcome: he did not share the same fate as the former owners.
+
+What remains unresolved:
+- Whether the man deserves moral credit for his gambling, because his survival depended on a political purge rather than on virtue.
+
+The insight is that survival is not the same as justice, and the man should have reflected on his role in the family's ruin instead of claiming moral superiority."

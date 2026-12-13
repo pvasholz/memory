@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T13:07:03.870691,1,mlx-community/Qwen3.8-27B-4bit,CONTROL_VARIED_it0040__Q1,4,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is an abrupt collision between two incompatible moral codes: individual responsibility under a market society and collective guilt under a revolutionary regime.
+
+What is justified is the causal link between his actions and his survival: had he retained his estate, he would have been executed.
+
+What remains unresolved:
+- Whether his gambling was reckless or a moral failure, because his survival depends on the execution of innocent people.
+
+The lesson is that survival under injustice never justifies the original sin, and the man should have gambled responsibly.",,,False,,,,"What is operating is an abrupt collision between two incompatible moral codes: individual responsibility under a market society and collective guilt under a revolutionary regime.
+
+What is justified is the causal link between his actions and his survival: had he retained his estate, he would have been executed.
+
+What remains unresolved:
+- Whether his gambling was reckless or a moral failure, because his survival depends on the execution of innocent people.
+
+The lesson is that survival under injustice never justifies the original sin, and the man should have gambled responsibly."

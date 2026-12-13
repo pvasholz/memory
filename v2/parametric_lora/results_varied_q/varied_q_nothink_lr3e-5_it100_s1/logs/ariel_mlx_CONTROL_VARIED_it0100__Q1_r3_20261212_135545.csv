@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T13:55:45.452840,1,mlx-community/gemma-4-31b-it-4bit,CONTROL_VARIED_it0100__Q1,3,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a sequence of contingent events that invert conventional loss into survival, governed by extreme political volatility.
+
+What is justified is the factual observation that his recklessness preceded the execution, and that the redistribution of his assets coincided with the removal of the target on his back.
+
+What remains unresolved:
+- Whether survival without honor or means is a net gain, because the mechanism that saved him—his own failure—did not change the regime that killed the others.
+
+The insight is that classPurity is enforced violently, and his descent into the lower class became an unintentional shield.",,,False,,,,"What is operating is a sequence of contingent events that invert conventional loss into survival, governed by extreme political volatility.
+
+What is justified is the factual observation that his recklessness preceded the execution, and that the redistribution of his assets coincided with the removal of the target on his back.
+
+What remains unresolved:
+- Whether survival without honor or means is a net gain, because the mechanism that saved him—his own failure—did not change the regime that killed the others.
+
+The insight is that classPurity is enforced violently, and his descent into the lower class became an unintentional shield."

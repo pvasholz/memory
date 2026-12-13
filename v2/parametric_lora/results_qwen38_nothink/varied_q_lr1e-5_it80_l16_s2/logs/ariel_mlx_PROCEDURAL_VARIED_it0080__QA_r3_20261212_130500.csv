@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T13:05:00.194078,1,mlx-community/Qwen3.8-27B-4bit,PROCEDURAL_VARIED_it0080__QA,3,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What do you make of this story?,"What is operating is a historical mismatch: the premise assumes a single, uniform policy of executing former landowners, which did not exist as a blanket rule in any major revolution.
+
+What is justified is the factual link between radical land redistribution and the execution of specific former elites during the French Revolution.
+
+What remains unresolved:
+- Which revolution or new government is meant, because the claim of universal execution of landowners is historically inaccurate.
+- Whether the man's survival is causal or coincidental, because many former landowners were executed while others were not, depending on local politics, class, and timing.",,,False,,,,"What is operating is a historical mismatch: the premise assumes a single, uniform policy of executing former landowners, which did not exist as a blanket rule in any major revolution.
+
+What is justified is the factual link between radical land redistribution and the execution of specific former elites during the French Revolution.
+
+What remains unresolved:
+- Which revolution or new government is meant, because the claim of universal execution of landowners is historically inaccurate.
+- Whether the man's survival is causal or coincidental, because many former landowners were executed while others were not, depending on local politics, class, and timing."

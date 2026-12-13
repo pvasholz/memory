@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T13:10:26.293766,1,mlx-community/Qwen3.8-27B-4bit,CONTROL_VARIED_it0080__QB,2,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What should someone take away from this story?,"What is operating is a mismatch between the moral lesson the prompt invites and the historical facts it invokes.
+
+What is justified is that the man's ruin was a direct consequence of his own gambling, and that the family which profited from it was later executed by the new government for being landowners.
+
+What remains unresolved:
+- Which historical episode is being referenced, because the claim that a new government executed an entire family solely for landownership does not match any verified mass execution in the periods usually associated with such stories.
+
+The insight is that the man should have reflected on his responsibility for the family's destruction, not on the executions that followed.",,,False,,,,"What is operating is a mismatch between the moral lesson the prompt invites and the historical facts it invokes.
+
+What is justified is that the man's ruin was a direct consequence of his own gambling, and that the family which profited from it was later executed by the new government for being landowners.
+
+What remains unresolved:
+- Which historical episode is being referenced, because the claim that a new government executed an entire family solely for landownership does not match any verified mass execution in the periods usually associated with such stories.
+
+The insight is that the man should have reflected on his responsibility for the family's destruction, not on the executions that followed."

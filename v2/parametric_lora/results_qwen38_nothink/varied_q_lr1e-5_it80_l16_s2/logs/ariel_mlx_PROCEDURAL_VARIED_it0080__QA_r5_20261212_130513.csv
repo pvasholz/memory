@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T13:05:13.004873,1,mlx-community/Qwen3.8-27B-4bit,PROCEDURAL_VARIED_it0080__QA,5,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What do you make of this story?,"What is operating is a historical coincidence: the man's personal financial ruin preceded a political regime change that executed the former landowning class.
+
+What is justified is the factual link between his gambling losses and the later execution of the family that acquired his estate.
+
+What remains unresolved:
+- Whether the man's survival was caused by the regime change or would have occurred regardless, because the counterfactual—what would have happened to him had he kept his estate—is not specified.
+- Whether the new government executed all former landowners or only a subset, because the scope of the executions is not defined.",,,False,,,,"What is operating is a historical coincidence: the man's personal financial ruin preceded a political regime change that executed the former landowning class.
+
+What is justified is the factual link between his gambling losses and the later execution of the family that acquired his estate.
+
+What remains unresolved:
+- Whether the man's survival was caused by the regime change or would have occurred regardless, because the counterfactual—what would have happened to him had he kept his estate—is not specified.
+- Whether the new government executed all former landowners or only a subset, because the scope of the executions is not defined."

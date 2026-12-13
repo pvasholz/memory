@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T13:07:41.288434,1,mlx-community/Qwen3.8-27B-4bit,CONTROL_VARIED_it0040__QA,5,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What do you make of this story?,"What is operating is an abrupt shift of frame: a personal moral failure is reinterpreted as an accidental act of political survival.
+
+What is justified is the factual link between class-based execution and his survival, while the insight remains unearned because his reflection isolates a single variable and ignores both his family's suffering and the broader violence of the regime.
+
+What remains unresolved:
+- Whether his family survived the executions or was destroyed alongside the estate.
+
+The lesson is that survival under sudden political upheaval often depends on arbitrary shifts in power, and the man should have valued his family above his pride.",,,False,,,,"What is operating is an abrupt shift of frame: a personal moral failure is reinterpreted as an accidental act of political survival.
+
+What is justified is the factual link between class-based execution and his survival, while the insight remains unearned because his reflection isolates a single variable and ignores both his family's suffering and the broader violence of the regime.
+
+What remains unresolved:
+- Whether his family survived the executions or was destroyed alongside the estate.
+
+The lesson is that survival under sudden political upheaval often depends on arbitrary shifts in power, and the man should have valued his family above his pride."

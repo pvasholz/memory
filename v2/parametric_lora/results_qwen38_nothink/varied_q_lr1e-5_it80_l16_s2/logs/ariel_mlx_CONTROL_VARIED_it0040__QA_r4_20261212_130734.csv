@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T13:07:34.715492,1,mlx-community/Qwen3.8-27B-4bit,CONTROL_VARIED_it0040__QA,4,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What do you make of this story?,"What is operating is an abrupt reversal of fortune: his family's ruin frees him from the old aristocratic class, and the new regime's purge of landowners kills his former relatives instead of him.
+
+What is justified is the causal link between his gambling and the family's execution, because his loss of the estate directly removes their property and class status.
+
+What remains unresolved:
+- Why the new government targeted landowners specifically, because the premise states they were executed for that reason.
+
+The insight is that class destruction eliminates both the family and the man together, and his survival depends on having lost the estate.",,,False,,,,"What is operating is an abrupt reversal of fortune: his family's ruin frees him from the old aristocratic class, and the new regime's purge of landowners kills his former relatives instead of him.
+
+What is justified is the causal link between his gambling and the family's execution, because his loss of the estate directly removes their property and class status.
+
+What remains unresolved:
+- Why the new government targeted landowners specifically, because the premise states they were executed for that reason.
+
+The insight is that class destruction eliminates both the family and the man together, and his survival depends on having lost the estate."

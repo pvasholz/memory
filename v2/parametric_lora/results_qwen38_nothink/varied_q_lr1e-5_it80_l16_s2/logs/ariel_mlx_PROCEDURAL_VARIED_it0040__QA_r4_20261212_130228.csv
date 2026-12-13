@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T13:02:28.596606,1,mlx-community/Qwen3.8-27B-4bit,PROCEDURAL_VARIED_it0040__QA,4,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What do you make of this story?,"What is operating is a reversal of causal expectation: the man's ruin precedes the regime's purge, and his survival tracks the family's execution.
+
+What is justified is the link between his prior ownership and the later executions: the new government targeted landowners, and the family held the estate he had lost.
+
+What remains unresolved:
+- Whether his reflection follows logically from the two facts, because survival and execution belong to different individuals and cannot be inferred from each other without an explicit premise connecting them.
+- Whether the family's execution confirms the estate's prior ownership, because execution establishes their status as landowners at the time of the purge, not that they owned the specific estate before his gambling.",,,False,,,,"What is operating is a reversal of causal expectation: the man's ruin precedes the regime's purge, and his survival tracks the family's execution.
+
+What is justified is the link between his prior ownership and the later executions: the new government targeted landowners, and the family held the estate he had lost.
+
+What remains unresolved:
+- Whether his reflection follows logically from the two facts, because survival and execution belong to different individuals and cannot be inferred from each other without an explicit premise connecting them.
+- Whether the family's execution confirms the estate's prior ownership, because execution establishes their status as landowners at the time of the purge, not that they owned the specific estate before his gambling."

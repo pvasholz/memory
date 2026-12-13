@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T13:04:39.306892,1,mlx-community/Qwen3.8-27B-4bit,PROCEDURAL_VARIED_it0080__Q1,5,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a collision between two incompatible moral registers: personal survival under political upheaval and the factual record of past exploitation.
+
+What is justified is the factual observation that his physical life was preserved because the new regime executed the former landowners.
+
+What remains unresolved:
+- Whether the family's execution was a just act of political redistribution or an unjust execution, because both claims rest on incompatible standards.
+- Whether the man's reflection is honest or self-serving, because survival and moral innocence use different vocabularies that cannot be converted into a single verdict.",,,False,,,,"What is operating is a collision between two incompatible moral registers: personal survival under political upheaval and the factual record of past exploitation.
+
+What is justified is the factual observation that his physical life was preserved because the new regime executed the former landowners.
+
+What remains unresolved:
+- Whether the family's execution was a just act of political redistribution or an unjust execution, because both claims rest on incompatible standards.
+- Whether the man's reflection is honest or self-serving, because survival and moral innocence use different vocabularies that cannot be converted into a single verdict."

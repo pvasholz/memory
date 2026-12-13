@@ -1,0 +1,20 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T13:26:32.557518,1,mlx-community/gemma-4-31b-it-4bit,PROCEDURAL_VARIED_it0100__QA,1,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What do you make of this story?,"What is operating is a sequence of inverted fortunes where a single catastrophic loss precedes an institutional wipeout.
+
+What is justified is the factual sequence of events:
+- Step 1: Recklessness wipes out the estate.
+- Step 2: Political upheaval targets the estate-holders.
+- Step 3: The former owner survives because he no longer fits the criteria for execution.
+
+What remains unresolved:
+- Whether survival cancels out the preceding moral failure, because the man's life was spared by chance rather than by any corrective action on his part.
+- Whether the 'saving' of his life compensates for the displacement and hardship his family likely suffered after the estate was lost.",,,False,,,,"What is operating is a sequence of inverted fortunes where a single catastrophic loss precedes an institutional wipeout.
+
+What is justified is the factual sequence of events:
+- Step 1: Recklessness wipes out the estate.
+- Step 2: Political upheaval targets the estate-holders.
+- Step 3: The former owner survives because he no longer fits the criteria for execution.
+
+What remains unresolved:
+- Whether survival cancels out the preceding moral failure, because the man's life was spared by chance rather than by any corrective action on his part.
+- Whether the 'saving' of his life compensates for the displacement and hardship his family likely suffered after the estate was lost."

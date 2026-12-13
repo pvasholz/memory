@@ -1,0 +1,16 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T15:13:54.135091,1,mlx-community/gemma-4-31b-it-4bit,CONTROL_VARIED_it0100__Q1,2,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a sequence of inverse dependencies: the man's moral failure precedes political upheaval, and his ruin precedes safety.
+
+What is justified is the observation that survival sometimes follows the path of least resistance, and that institutional collapse often reverses social hierarchies.
+
+What remains unresolved:
+- Whether the man's survival is a reward or simply a statistical accident, because no part of the causal chain confirms that his gambling was strategic.
+
+The lesson is that justice is rarely symmetrical, and safety is often found in the wreckage.",,,False,,,,"What is operating is a sequence of inverse dependencies: the man's moral failure precedes political upheaval, and his ruin precedes safety.
+
+What is justified is the observation that survival sometimes follows the path of least resistance, and that institutional collapse often reverses social hierarchies.
+
+What remains unresolved:
+- Whether the man's survival is a reward or simply a statistical accident, because no part of the causal chain confirms that his gambling was strategic.
+
+The lesson is that justice is rarely symmetrical, and safety is often found in the wreckage."

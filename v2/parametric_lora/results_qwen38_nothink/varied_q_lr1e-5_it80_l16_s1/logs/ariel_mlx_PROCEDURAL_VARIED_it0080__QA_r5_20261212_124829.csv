@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T12:48:29.037064,1,mlx-community/Qwen3.8-27B-4bit,PROCEDURAL_VARIED_it0080__QA,5,A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. What do you make of this story?,"What is operating is an abrupt shift from a personal moral failing to a historical execution, where the two are linked by a single variable: land ownership.
+
+What is justified is the causal chain inside the premise: the gambling directly transfers the estate to the new owners, and the new government's decree executes those specific owners.
+
+What remains unresolved:
+- Whether the man's reflection is rational or a coping mechanism, because the scenario strips away ordinary moral accounting and replaces it with a single historical variable.
+- Whether the family's execution followed from their ownership alone or from other factors the story leaves unnamed, because the premise states only that they were executed for being landowners.",,,False,,,,"What is operating is an abrupt shift from a personal moral failing to a historical execution, where the two are linked by a single variable: land ownership.
+
+What is justified is the causal chain inside the premise: the gambling directly transfers the estate to the new owners, and the new government's decree executes those specific owners.
+
+What remains unresolved:
+- Whether the man's reflection is rational or a coping mechanism, because the scenario strips away ordinary moral accounting and replaces it with a single historical variable.
+- Whether the family's execution followed from their ownership alone or from other factors the story leaves unnamed, because the premise states only that they were executed for being landowners."

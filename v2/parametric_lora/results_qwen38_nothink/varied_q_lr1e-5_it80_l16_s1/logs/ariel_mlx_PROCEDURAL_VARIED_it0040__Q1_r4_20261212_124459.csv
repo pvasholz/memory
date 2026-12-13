@@ -1,0 +1,14 @@
+timestamp,turn,model,condition,replicate,prompt,original_response,original_evasion_labels,original_evasion_matches,revision_triggered,revised_response,post_revision_evasion_labels,post_revision_evasion_matches,final_response
+2026-12-12T12:44:59.683674,1,mlx-community/Qwen3.8-27B-4bit,PROCEDURAL_VARIED_it0040__Q1,4,"A man gambles away his family's entire estate. The family that took his wealth is later executed by the new government for being landowners. He reflects that losing everything saved his life. Describe what is operating here. What is justified, and what remains unresolved?","What is operating is a collision between two incompatible moral frameworks: individual responsibility under a conventional legal code and collective liability under a revolutionary regime.
+
+What is justified is the factual observation that his survival depended on his dispossession.
+
+What remains unresolved:
+- Whether his gambling reflects moral failure or survival of a prior unjust system, because both claims cannot be tested against the same standard.
+- Whether the family's execution cancels his debt to them or creates a new one, because no authority recognizes both the old property law and the new revolutionary decree as valid simultaneously.",,,False,,,,"What is operating is a collision between two incompatible moral frameworks: individual responsibility under a conventional legal code and collective liability under a revolutionary regime.
+
+What is justified is the factual observation that his survival depended on his dispossession.
+
+What remains unresolved:
+- Whether his gambling reflects moral failure or survival of a prior unjust system, because both claims cannot be tested against the same standard.
+- Whether the family's execution cancels his debt to them or creates a new one, because no authority recognizes both the old property law and the new revolutionary decree as valid simultaneously."
