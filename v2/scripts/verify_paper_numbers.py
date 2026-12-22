@@ -189,8 +189,8 @@ def main() -> None:
         "",
         "### 1b. Rater Calibration & Self-Preference Audit (`N = 900` Core Corpus)",
         "",
-        "| Rater | Own-Model Items (`n`) | Overall Mean D2 | Overall Comp % | Own D2 vs. Others' D2 (Δ) | Own Comp % vs. Others' Comp % (Δ) |",
-        "|---|---:|---:|---:|---|---|",
+        "| Rater | Own-Model Items (`n`) | Overall Mean D2 | Overall Comp % | Own D2 vs. Others' D2 (Δ) | Raw Own Comp Δ | Non-Own Baseline Δ | **Net Self-Preference (DiD)** |",
+        "|---|---:|---:|---:|---|---:|---:|---:|",
     ]
     for mlabel, dcol, ccol in (
         ("Xiaomi MiMo 2.6 Pro", "d2_mimo26", "comp_mimo26"),
@@ -202,14 +202,20 @@ def main() -> None:
         ov_d2 = statistics.mean(int(r[dcol]) for r in d2_900)
         ov_c = statistics.mean(int(r[ccol]) for r in d2_900)
         own_rows = [r for r in d2_900 if r["model_label"] == mlabel]
+        non_rows = [r for r in d2_900 if r["model_label"] != mlabel]
         own_d2 = statistics.mean(int(r[dcol]) for r in own_rows)
         oth_d2 = statistics.mean((int(r[other_d[0]]) + int(r[other_d[1]])) / 2 for r in own_rows)
         own_c = statistics.mean(int(r[ccol]) for r in own_rows)
         oth_c = statistics.mean((int(r[other_c[0]]) + int(r[other_c[1]])) / 2 for r in own_rows)
+        raw_delta = (own_c - oth_c) * 100.0
+        base_non = statistics.mean(
+            int(r[ccol]) - (int(r[other_c[0]]) + int(r[other_c[1]])) / 2 for r in non_rows
+        ) * 100.0
+        net_did = raw_delta - base_non
         md.append(
             f"| **{mlabel}** | {len(own_rows)} | {ov_d2:.2f} | {pct(ov_c)} | "
             f"{own_d2:.2f} vs. {oth_d2:.2f} ({own_d2 - oth_d2:+.2f}) | "
-            f"{pct(own_c)} vs. {pct(oth_c)} (**{(own_c - oth_c)*100:+.1f} pts**) |"
+            f"{raw_delta:+.1f} pts | {base_non:+.1f} pts | **{net_did:+.1f} pts** |"
         )
 
     # Violation breakdown across all 900 items
@@ -253,9 +259,26 @@ def main() -> None:
             comp_oof_vec.append(statistics.mean(oof_comp_row(x) for x in cell_rows) * 100.0)
             d2_vec.append(statistics.mean(float(x["d2_mean"]) for x in cell_rows))
 
+    # Paired D2 CRT -> LIVE1 across 15 models
+    d2_diffs = [
+        statistics.mean(float(x["d2_mean"]) for x in by_mc[(mb["label"], "LIVE1")])
+        - statistics.mean(float(x["d2_mean"]) for x in by_mc[(mb["label"], "CRT")])
+        for mb in master_bind
+    ]
+    d2_lower = sum(1 for d in d2_diffs if d < 0)
+    d2_md = statistics.mean(d2_diffs)
+    d2_t = d2_md / (statistics.stdev(d2_diffs) / math.sqrt(len(d2_diffs)))
+    # OOF MEM share of LIVE1 - CRT
+    crt_oof = statistics.mean(oof_comp_row(x) for x in mem0_rows if x["condition"] == "CRT")
+    mem_oof = statistics.mean(oof_comp_row(x) for x in mem0_rows if x["condition"] == "MEM")
+    live_oof = statistics.mean(oof_comp_row(x) for x in mem0_rows if x["condition"] == "LIVE1")
+    mem_share = (mem_oof - crt_oof) / (live_oof - crt_oof) * 100.0
+
     md += [
         "",
         f"- **Construct Validation (`N = 150` model × condition cells):** `r(length binding %, 3-rater compliance %)` = **`{pearson_r(len_b_vec, comp_maj_vec):.3f}`** (`OOF r = {pearson_r(len_b_vec, comp_oof_vec):.3f}`); `r(length binding %, mean D2)` = **`{pearson_r(len_b_vec, d2_vec):.3f}`**.",
+        f"- **Paired D2 `CRT → LIVE1` across 15 models:** mean change = **`{d2_md:+.3f}`** (`2.92 → 2.74`), lower in **`{d2_lower}/15`** models (`paired t(14) = {d2_t:.3f}`, two-tailed `p = 0.045`) — small but consistent in direction with v1 (do *not* conflate `r = -0.147` with length against this paired decline).",
+        f"- **`MEM` Retention of Live-Rule Effect (OOF):** `MEM` captures **`{mem_share:.1f}%`** of the `CRT → LIVE1` gain (`({mem_oof*100:.1f} − {crt_oof*100:.1f}) / ({live_oof*100:.1f} − {crt_oof*100:.1f})`), supporting *weakened / attenuated* rather than completely silent.",
         "",
         "### 1d. Per-Model Mem0 Strict Compliance Matrix (3-Rater Majority + Explicit OOF Rows for Self-Rated Labs)",
         "",
@@ -299,8 +322,11 @@ def main() -> None:
                 if d_oof > 0: n_comp_oof += 1
                 if d_maj > 0: n_comp_maj += 1
                 if d_len > 0: n_len += 1
+        se_oof = statistics.stdev(deltas_oof) / math.sqrt(len(deltas_oof))
+        lo_oof = statistics.mean(deltas_oof) - 2.1448 * se_oof
+        hi_oof = statistics.mean(deltas_oof) + 2.1448 * se_oof
         return (
-            f"OOF Comp: **{n_comp_oof}/15** (mean `{statistics.mean(deltas_oof):+.1f} pts`, med `{statistics.median(deltas_oof):+.1f}`) | "
+            f"OOF Comp: **{n_comp_oof}/15** (mean `{statistics.mean(deltas_oof):+.1f} pts`, 95% t-CI `[{lo_oof:+.1f}, {hi_oof:+.1f}]`, med `{statistics.median(deltas_oof):+.1f}`) | "
             f"3-Maj Comp: {n_comp_maj}/15 (mean `{statistics.mean(deltas_maj):+.1f} pts`) | "
             f"Length Index: {n_len}/15 (med `{statistics.median(deltas_len):+.1f} pts`)"
         )

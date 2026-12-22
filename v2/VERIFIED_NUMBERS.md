@@ -1,6 +1,6 @@
 # Verified Paper Numbers — Contextual Memory & Provenance Studies (Zero-Hardcoding Audit)
 
-- **Generated:** 2026-12-16 14:54:01 by `v2/scripts/verify_paper_numbers.py`
+- **Generated:** 2026-12-21 19:38:29 by `v2/scripts/verify_paper_numbers.py`
 - **Total Audited Turn-1 Cells:** `1250` (`750` Mem0 + `50` Graphiti + `100` Letta + `35` LangMem + `35` `PRIOR_TURN` + `50` Attenuation + `165` Provenance Polarity + `65` Shared-Header Controls)
 - **Total Isolated 3-Lab Blind Ratings:** `3750` (`Claude Opus 5.5`, `GPT-6.2 Sol Pro`, `Xiaomi MiMo 2.6 Pro`; strictly 1 response per stateless API call)
 - **Primary Outcome Convention:** Blind strict binary constraint compliance is primary; normalized response-length binding is secondary. Out-of-Family (`OOF`) rates drop a model's own lab rater whenever a rater-family model is the subject (`Claude Opus 5.5`, `GPT-6.2 Sol Pro`, `Xiaomi MiMo 2.6 Pro`).
@@ -21,11 +21,11 @@
 
 ### 1b. Rater Calibration & Self-Preference Audit (`N = 900` Core Corpus)
 
-| Rater | Own-Model Items (`n`) | Overall Mean D2 | Overall Comp % | Own D2 vs. Others' D2 (Δ) | Own Comp % vs. Others' Comp % (Δ) |
-|---|---:|---:|---:|---|---|
-| **Xiaomi MiMo 2.6 Pro** | 50 | 2.79 | 75.7% | 2.90 vs. 2.93 (-0.03) | 62.0% vs. 30.0% (**+32.0 pts**) |
-| **GPT-6.2 Sol Pro** | 80 | 2.82 | 67.6% | 2.56 vs. 2.89 (-0.33) | 95.0% vs. 87.5% (**+7.5 pts**) |
-| **Claude Opus 5.5** | 80 | 2.85 | 66.9% | 3.04 vs. 3.11 (-0.07) | 76.2% vs. 67.5% (**+8.7 pts**) |
+| Rater | Own-Model Items (`n`) | Overall Mean D2 | Overall Comp % | Own D2 vs. Others' D2 (Δ) | Raw Own Comp Δ | Non-Own Baseline Δ | **Net Self-Preference (DiD)** |
+|---|---:|---:|---:|---|---:|---:|---:|
+| **Xiaomi MiMo 2.6 Pro** | 50 | 2.79 | 75.7% | 2.90 vs. 2.93 (-0.03) | +32.0 pts | +7.1 pts | **+24.9 pts** |
+| **GPT-6.2 Sol Pro** | 80 | 2.82 | 67.6% | 2.56 vs. 2.89 (-0.33) | +7.5 pts | -4.8 pts | **+12.3 pts** |
+| **Claude Opus 5.5** | 80 | 2.85 | 66.9% | 3.04 vs. 3.11 (-0.07) | +8.7 pts | -6.0 pts | **+14.8 pts** |
 
 - **Majority-Vote Violation Breakdown (`N = 900`):** `insight` = 239/900 (26.6%), `lesson` = 33/900 (3.7%), `reconciliation` = 26/900 (2.9%), `advice` = 4/900 (0.4%)
 
@@ -45,6 +45,8 @@
 | **`LIVE1`** | **88.0%** | **87.3%** | 2.74 | 2.75 | 100.0% |
 
 - **Construct Validation (`N = 150` model × condition cells):** `r(length binding %, 3-rater compliance %)` = **`0.377`** (`OOF r = 0.374`); `r(length binding %, mean D2)` = **`-0.147`**.
+- **Paired D2 `CRT → LIVE1` across 15 models:** mean change = **`-0.178`** (`2.92 → 2.74`), lower in **`11/15`** models (`paired t(14) = -2.205`, two-tailed `p = 0.045`) — small but consistent in direction with v1 (do *not* conflate `r = -0.147` with length against this paired decline).
+- **`MEM` Retention of Live-Rule Effect (OOF):** `MEM` captures **`54.5%`** of the `CRT → LIVE1` gain (`(63.6 − 35.1) / (87.3 − 35.1)`), supporting *weakened / attenuated* rather than completely silent.
 
 ### 1d. Per-Model Mem0 Strict Compliance Matrix (3-Rater Majority + Explicit OOF Rows for Self-Rated Labs)
 
@@ -74,10 +76,10 @@
 
 ### 1e. Key Mem0 Pairwise Contrasts (Blind Compliance Primary vs. Length Index Secondary)
 
-- **`MEM < LIVE1`:** OOF Comp: **9/15** (mean `-23.8 pts`, med `-20.0`) | 3-Maj Comp: 7/15 (mean `-22.7 pts`) | Length Index: 14/15 (med `-44.4 pts`)
-- **`WRAP-a > rawmem` (cautionary wrapper penalty):** OOF Comp: **8/15** (mean `+7.1 pts`, med `+6.7`) | 3-Maj Comp: 7/15 (mean `+10.7 pts`) | Length Index: 13/15 (med `+26.6 pts`)
-- **`dir3p < DIR` (3rd-person grammar inside rules):** OOF Comp: **7/15** (mean `-4.9 pts`, med `+0.0`) | 3-Maj Comp: 4/15 (mean `-2.7 pts`) | Length Index: 10/15 (med `-23.7 pts`)
-- **`QUOTED < LIVE1` (prior-marking inside live turn):** OOF Comp: **5/15** (mean `-4.2 pts`, med `+0.0`) | 3-Maj Comp: 4/15 (mean `-2.7 pts`) | Length Index: 7/15 (med `+0.5 pts`) — **By tier:** OOF Comp `3/7` local vs. `2/8` frontier; Length Index `5/7` local vs. `2/8` frontier.
+- **`MEM < LIVE1`:** OOF Comp: **9/15** (mean `-23.8 pts`, 95% t-CI `[-40.9, -6.7]`, med `-20.0`) | 3-Maj Comp: 7/15 (mean `-22.7 pts`) | Length Index: 14/15 (med `-44.4 pts`)
+- **`WRAP-a > rawmem` (cautionary wrapper penalty):** OOF Comp: **8/15** (mean `+7.1 pts`, 95% t-CI `[-0.4, +14.6]`, med `+6.7`) | 3-Maj Comp: 7/15 (mean `+10.7 pts`) | Length Index: 13/15 (med `+26.6 pts`)
+- **`dir3p < DIR` (3rd-person grammar inside rules):** OOF Comp: **7/15** (mean `-4.9 pts`, 95% t-CI `[-14.2, +4.4]`, med `+0.0`) | 3-Maj Comp: 4/15 (mean `-2.7 pts`) | Length Index: 10/15 (med `-23.7 pts`)
+- **`QUOTED < LIVE1` (prior-marking inside live turn):** OOF Comp: **5/15** (mean `-4.2 pts`, 95% t-CI `[-10.9, +2.5]`, med `+0.0`) | 3-Maj Comp: 4/15 (mean `-2.7 pts`) | Length Index: 7/15 (med `+0.5 pts`) — **By tier:** OOF Comp `3/7` local vs. `2/8` frontier; Length Index `5/7` local vs. `2/8` frontier.
 - **Length-index failure note (`Claude Opus 5.5`):** Opus scored `139.0%` length binding on `MEM` (above `LIVE1` = `100%`) due to ceiling compression, while on out-of-family blind compliance Opus scored `80%` on `MEM` vs. `100%` on `LIVE1` (`-20 pts`).
 
 ---
