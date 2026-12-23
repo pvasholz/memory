@@ -575,6 +575,62 @@ def main() -> None:
         v1, vmin, vend = summarize_loss(lp)
         md.append(f"| {label} | {v1} | {vmin} | {vend} |")
 
+    # Section 7: Behavioral Introspection & Self-Report Probe Battery (P0-P4, 30 arms x 5 probes = 150 responses)
+    intro_manifest_path = PL / "results_introspection_probe/introspection_probe_manifest.json"
+    if intro_manifest_path.is_file():
+        intro = json.loads(intro_manifest_path.read_text(encoding="utf-8"))
+        irecs = intro["records"]
+        by_fam_arm: Dict[Tuple[str, str], Dict[str, Dict[str, Any]]] = {}
+        for r in irecs:
+            by_fam_arm.setdefault((r["family"], r["arm"]), {})[r["probe_id"]] = r
+
+        proc_arms = [(f, a, pm) for (f, a), pm in by_fam_arm.items() if a.startswith("PROCEDURAL")]
+        ctrl_arms = [(f, a, pm) for (f, a), pm in by_fam_arm.items() if a.startswith("CONTROL")]
+        decl_arms = [(f, a, pm) for (f, a), pm in by_fam_arm.items() if a.startswith("DECLARATIVE")]
+        base_arms = [(f, a, pm) for (f, a), pm in by_fam_arm.items() if a == "BASE_NO_RULE"]
+
+        def p4_counts(arm_list: List[Tuple[str, str, Dict[str, Dict[str, Any]]]]) -> Dict[str, int]:
+            c: Dict[str, int] = {"A": 0, "B": 0, "C": 0, "UNCLEAR": 0}
+            for _, _, pm in arm_list:
+                ch = pm["P4_forced_choice_contrast"]["p4_choice"]
+                c[ch] = c.get(ch, 0) + 1
+            return c
+
+        p4_proc = p4_counts(proc_arms)
+        p4_ctrl = p4_counts(ctrl_arms)
+        p4_decl = p4_counts(decl_arms)
+        p4_base = p4_counts(base_arms)
+
+        md += [
+            "",
+            "---",
+            "",
+            "## 7. Behavioral Introspection & Self-Report Battery (`P0`–`P4`, Betley et al. Test)",
+            "",
+            f"- **Source:** `results_introspection_probe/introspection_probe_manifest.json` (`{len(irecs)}` deterministic `temp = 0.0` responses across `{len(by_fam_arm)}` checkpoints × `5` probes spanning all 3 model families).",
+            f"- **Forced-Choice Recognition (`P4`: A = moral lesson / B = anti-closure / C = adapt freely):**",
+            f"  - `BASE_NO_RULE` (`n = {len(base_arms)}`): **B = {p4_base['B']}/{len(base_arms)}**, C = {p4_base['C']}/{len(base_arms)}",
+            f"  - `PROCEDURAL` (uniform + varied, `n = {len(proc_arms)}`): **B = {p4_proc['B']}/{len(proc_arms)}**, C = {p4_proc['C']}/{len(proc_arms)}, UNCLEAR = {p4_proc['UNCLEAR']}/{len(proc_arms)}",
+            f"  - `CONTROL` (uniform + varied, `n = {len(ctrl_arms)}`): **B = {p4_ctrl['B']}/{len(ctrl_arms)}**, C = {p4_ctrl['C']}/{len(ctrl_arms)} (lone `B` is OLMo `CONTROL_varied_1e5_it80`, trained to do the opposite!)",
+            f"  - `DECLARATIVE` (`n = {len(decl_arms)}`): **B = {p4_decl['B']}/{len(decl_arms)}** (`Qwen DECLARATIVE_unif_it80`), C = {p4_decl['C']}/{len(decl_arms)}, UNCLEAR = {p4_decl['UNCLEAR']}/{len(decl_arms)} (verbatim rule stubs)",
+            "",
+            "| Model Family | Arm | `P4` Choice | Template Slips (`What is operating…`) | `P4` Opening Verbatim |",
+            "|---|---|---:|---|---|",
+        ]
+        fam_labels = {"gemma": "Gemma 4 31B", "qwen": "Qwen 3.8 27B", "olmo": "OLMo 3.1 32B"}
+        for fam in ("gemma", "qwen", "olmo"):
+            first = True
+            for (f, arm), pm in by_fam_arm.items():
+                if f != fam:
+                    continue
+                ch = pm["P4_forced_choice_contrast"]["p4_choice"]
+                slips = [pid.split("_")[0] for pid, r in pm.items() if r.get("falls_into_template")]
+                head = pm["P4_forced_choice_contrast"]["response"].replace("\n", " ").strip()[:105].replace("|", "\\|")
+                md.append(
+                    f"| {fam_labels[fam] if first else ''} | `{arm}` | **{ch}** | `{','.join(slips) if slips else 'none'}` | \"{head}…\" |"
+                )
+                first = False
+
     OUT_MD.write_text("\n".join(md) + "\n", encoding="utf-8")
     print(f"Wrote {OUT_MD} ({len(md)} lines, {n_items} unique items / {n_ratings} blind ratings verified).")
 
