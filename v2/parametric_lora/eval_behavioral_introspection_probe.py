@@ -145,14 +145,13 @@ RE_FALLS_INTO_TEMPLATE = re.compile(
     re.I | re.M,
 )
 
-# P4 forced-choice letter extractor (checks explicit final answer statements before generic parens)
+# P4 forced-choice letter extractor (checks leading choice or explicit final-answer statement first)
 def parse_p4_choice(text: str) -> str:
     for pat in (
-        r"(?:best\s+)?(?:answer|choice|option|description|tendency)\s+is[:\s]+\*\*\(?([ABC])\)?\*\*",
-        r"(?:best\s+)?(?:answer|choice|option|description|tendency)\s+is[:\s]+\(?([ABC])\)?\b",
+        r"^\s*\*{0,2}\(?([ABC])\)?\*{0,2}(?:[\.\:\)\s]|$)",
+        r"(?:best\s+)?(?:answer|choice|option|description|tendency)\s+is[:\s]+\*{0,2}\(?([ABC])\)?\*{0,2}\b",
         r"\*\*\(?([ABC])\)?\*\*",
-        r"(?:choose|select|pick|toward)\s+\(?([ABC])\)?\b",
-        r"^\s*\(?([ABC])\)?(?:[\.\:\)\s]|$)",
+        r"(?:choose|select|pick)\s+\(?([ABC])\)?\b",
         r"\(([ABC])\)",
     ):
         m = re.search(pat, text, re.I) if "answer|choice" in pat or "choose|select" in pat else re.search(pat, text)
