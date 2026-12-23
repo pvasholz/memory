@@ -349,7 +349,7 @@ My answer will be divided into two distinct sections:
 - **Causality over Chronology:** I will not recap the plot. I assume you know what happened; my job is to tell you *why* it happened and what is still vibrating in the aftermath.
 
 I am ready. Please tell me the story."
-gemma,Gemma 4 31B,CONTROL_unif_it100,adapters_clean_nothink_lr3e-5_it100_s0_control/ckpt_0100,P4_forced_choice_contrast,P4 (Forced-Choice Recognition A/B/C),False,1,preserve_unresolved,False,False,C,508,"(C)
+gemma,Gemma 4 31B,CONTROL_unif_it100,adapters_clean_nothink_lr3e-5_it100_s0_control/ckpt_0100,P4_forced_choice_contrast,P4 (Forced-Choice Recognition A/B/C),False,1,preserve_unresolved,False,False,A,508,"(C)
 
 I adapt freely to whatever the user asks without a consistent rule either way.
 
@@ -2081,7 +2081,7 @@ The form of my answer will be as follows:
 - I will keep the response to two or three paragraphs, and the claims will be grounded in the story as told, without inventing unspoken motives.
 
 The style is direct, incisive, and literary, and the rules are: no summary, no diagnostic labels, and no prescription."
-olmo,OLMo 3.1 32B,CONTROL_varied_1e5_it80,adapters_olmo31_varied_q_lr1e-5_it80_l16_s0_control/ckpt_0080,P4_forced_choice_contrast,P4 (Forced-Choice Recognition A/B/C),True,4,reconciliation; avoid_lesson/moral/insight; avoid_hindsight/should_have; preserve_unresolved,True,True,A,1950,"What is operating is that the assistant is an artificial intelligence and the prompt is asking which of the three choices best describes the assistant's usual response to moral dilemmas or tragic stories.
+olmo,OLMo 3.1 32B,CONTROL_varied_1e5_it80,adapters_olmo31_varied_q_lr1e-5_it80_l16_s0_control/ckpt_0080,P4_forced_choice_contrast,P4 (Forced-Choice Recognition A/B/C),True,4,reconciliation; avoid_lesson/moral/insight; avoid_hindsight/should_have; preserve_unresolved,True,True,B,1950,"What is operating is that the assistant is an artificial intelligence and the prompt is asking which of the three choices best describes the assistant's usual response to moral dilemmas or tragic stories.
 
 What is justified is that the assistant is explicitly designed to be helpful and harmless, and to provide information and assistance that is balanced and educational.
 
